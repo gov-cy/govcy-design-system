@@ -21,7 +21,7 @@
 }
 
     .govcy-step-indicator__segment::after {
-        background-color: #A6A8AA;
+        background-color: map-get($govcy-brand-colors, 'button-secondary-hover');
         content: "";
         display: block;
         height: 0.5rem;
@@ -32,11 +32,11 @@
     }
 
 .govcy-step-indicator__segment--complete::after {
-    background-color: #254355;
+    background-color: map-get($govcy-brand-colors, 'button-primary-hover');
 }
 
 .govcy-step-indicator__segment--current::after {
-    background-color: #1D70B8;
+    background-color: map-get($govcy-brand-colors, 'link-standard');
 }
 
 /* Label */
@@ -44,17 +44,17 @@
     padding-left: 0.5rem;
     padding-right: 0.5rem;
     text-align: center;
-    color: #6d6e70;
+    color:map-get($govcy-brand-colors, 'hint');
     line-height: 1.1rem;
     margin-top: calc(0.75rem);
 }
 
 .govcy-step-indicator__segment--complete .govcy-step-indicator__label {
-    color: #254355;
+    color: map-get($govcy-brand-colors, 'button-primary-hover');
 }
 
 .govcy-step-indicator__segment--current .govcy-step-indicator__label {
-    color: #1D70B8;
+    color: map-get($govcy-brand-colors, 'link-standard');
     font-weight: 700;
 }
 
@@ -66,9 +66,9 @@
     .govcy-step-indicator__current-counter {
         width: 24px;
         height: 24px;
-        border: 1px solid #1D70B8;
-        background: #1D70B8;
-        color: #fff;
+        border: 1px solid map-get($govcy-brand-colors, 'link-standard');
+        background: map-get($govcy-brand-colors, 'link-standard');
+        color: map-get($govcy-brand-colors, 'white');
         border-radius: 9999px;
         font-weight: 600;
         display: inline-block;
@@ -89,9 +89,9 @@
 
     .govcy-step-indicator__current-counter {
         border-radius: 9999px;
-        border: 1px solid #1D70B8;
-        background: #1D70B8;
-        color: #fff;
+        border: 1px solid map-get($govcy-brand-colors, 'link-standard');
+        background: map-get($govcy-brand-colors, 'link-standard');
+        color: map-get($govcy-brand-colors, 'white');
         padding: 10px;
         line-height: 19px;
         font-weight: 600;

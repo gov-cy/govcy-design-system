@@ -89,8 +89,8 @@
 
 dl.govcy-summary-list-row-internal,
 tr.govcy-summary-list-row-internal {
-  border-bottom: 1px solid #E6E6E7;
-  border-color: #E6E6E7 !important;
+  border-bottom: 1px solid map-get($govcy-brand-colors, 'light-gray');
+  border-color: map-get($govcy-brand-colors, 'light-gray') !important;
 }
 
 dl:last-child.govcy-summary-list-row-internal {

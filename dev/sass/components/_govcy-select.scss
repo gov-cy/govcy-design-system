@@ -16,11 +16,11 @@
   padding: 5px;
   line-height: 30px;
   padding-right: 2.5rem;
-  border-color:#000;
-  color:#000;
+  border-color:map-get($govcy-brand-colors, 'black1');
+  color:map-get($govcy-brand-colors, 'black1');
   
   &-error {
-    border-color: #d4351c !important;
+    border-color: $govcy-danger!important;
 	  display: flex !important;
   }
   

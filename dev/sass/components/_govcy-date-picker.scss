@@ -118,7 +118,7 @@
 
   .govcy-date-picker__calendar__date--next-month:not([disabled]),
   .govcy-date-picker__calendar__date--previous-month:not([disabled]) {
-    color: #5d5d52;
+    color: map-get($govcy-brand-colors, 'main-shade-5');
   }
 
   .govcy-date-picker__button:not([disabled]),
