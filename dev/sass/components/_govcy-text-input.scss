@@ -7,6 +7,9 @@
     .govcy-text-area {
       border-radius: 0;
       border: $govcy-default-border;
+      border-color: var(--govcy-border-input);
+      background-color: var(--govcy-background-input);
+      color: var(--govcy-text-primary);
       height: 44px;
       padding: 5px;
       width: 100%;
@@ -42,12 +45,12 @@
       }
 
       &:focus {
-        box-shadow: 0 0 0 4pt $govcy-focus;
+        box-shadow: 0 0 0 4pt var(--govcy-focus-indicator);
         outline: none;
       }
 
       &-error {
-        border-color: $govcy-danger;
+        border-color: var(--govcy-border-error);
       }
 
       &-char_50 {

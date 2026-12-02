@@ -30034,6 +30034,7 @@ textarea.form-control-lg {
   --govcy-border-utility-primary: #31576f;
   --govcy-border-utility-secondary: #ffad2d;
   --govcy-select-arrow: url(data:image/svg+xml;utf8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBkPSJNNyAxMGw1IDUgNS01SDd6Ii8+PC9zdmc+);
+  --govcy-calendar-error-icon: url('data:image/svg+xml,%3csvg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"%3e%3cpath d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="%23d4351c"/%3e%3c/svg%3e');
   color-scheme: light;
 }
 
@@ -30135,6 +30136,7 @@ textarea.form-control-lg {
   --govcy-border-utility-primary: #31576f;
   --govcy-border-utility-secondary: #ffad2d;
   --govcy-select-arrow: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTcgMTBsNSA1IDUtNUg3eiIvPjwvc3ZnPg==");
+  --govcy-calendar-error-icon: url('data:image/svg+xml,%3csvg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"%3e%3cpath d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="%23ff9494"/%3e%3c/svg%3e');
   color-scheme: dark;
 }
 
@@ -31407,7 +31409,7 @@ dl {
   padding: 0;
 }
 .govcy-form.govcy-search-form {
-  background: #f5f8f9;
+  background: var(--govcy-background-cookies-banner);
   padding: 1.5rem 1rem;
   margin-bottom: 1.5rem;
 }
@@ -31442,19 +31444,19 @@ dl {
   margin-bottom: 0;
 }
 .govcy-form .govcy-form-control-error {
-  border-left: 4px solid #d4351c;
+  border-left: 4px solid var(--govcy-border-error);
   padding-left: 13px;
 }
 .govcy-form .govcy-form-control-error .govcy-text-input ~ .govcy-date-picker__button {
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAyOCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTI0LjY2NiAzLjAwMDE2SDIzLjMzMjdWMC4zMzM0OTZIMjAuNjY2VjMuMDAwMTZINy4zMzI2OFYwLjMzMzQ5Nkg0LjY2NjAyVjMuMDAwMTZIMy4zMzI2OEMxLjg2NjAyIDMuMDAwMTYgMC42NjYwMTYgNC4yMDAxNiAwLjY2NjAxNiA1LjY2NjgzVjI3LjAwMDJDMC42NjYwMTYgMjguNDY2OCAxLjg2NjAyIDI5LjY2NjggMy4zMzI2OCAyOS42NjY4SDI0LjY2NkMyNi4xMzI3IDI5LjY2NjggMjcuMzMyNyAyOC40NjY4IDI3LjMzMjcgMjcuMDAwMlY1LjY2NjgzQzI3LjMzMjcgNC4yMDAxNiAyNi4xMzI3IDMuMDAwMTYgMjQuNjY2IDMuMDAwMTZaTTI0LjY2NiAyNy4wMDAySDMuMzMyNjhWOS42NjY4M0gyNC42NjZWMjcuMDAwMloiIGZpbGw9IiNENDM1MUMiLz4KPC9zdmc+Cg=="), linear-gradient(transparent, transparent) !important;
+  background-image: var(--govcy-calendar-error-icon), linear-gradient(transparent, transparent) !important;
 }
 .govcy-form .govcy-form-control-hint {
-  border-left: 4px solid #6d6e70;
+  border-left: 4px solid var(--govcy-text-hint);
   padding-left: 13px;
 }
 .govcy-form .govcy-form-control label,
 .govcy-form .govcy-form-control .govcy-label-primary {
-  color: #272525;
+  color: var(--govcy-text-primary);
   display: block;
   font-weight: 500;
   margin-bottom: 0.75rem;
@@ -31465,12 +31467,12 @@ dl {
 }
 .govcy-form .govcy-form-control .govcy-hint,
 .govcy-form .govcy-form-control .govcy-input-error-msg {
-  color: #6d6e70;
+  color: var(--govcy-text-hint);
   display: block;
   line-height: 28px;
 }
 .govcy-form .govcy-form-control .govcy-input-error-msg {
-  color: #d4351c;
+  color: var(--govcy-text-error);
   font-weight: 600;
   margin-top: 0.75rem;
   margin-bottom: 0.75rem;
@@ -31495,6 +31497,9 @@ dl {
 .govcy-text-area {
   border-radius: 0;
   border: 2px solid;
+  border-color: var(--govcy-border-input);
+  background-color: var(--govcy-background-input);
+  color: var(--govcy-text-primary);
   height: 44px;
   padding: 5px;
   width: 100%;
@@ -31526,12 +31531,12 @@ dl {
 }
 .govcy-text-input:focus,
 .govcy-text-area:focus {
-  box-shadow: 0 0 0 4pt #ffdd00;
+  box-shadow: 0 0 0 4pt var(--govcy-focus-indicator);
   outline: none;
 }
 .govcy-text-input-error,
 .govcy-text-area-error {
-  border-color: #d4351c;
+  border-color: var(--govcy-border-error);
 }
 .govcy-text-input-char_50,
 .govcy-text-area-char_50 {
