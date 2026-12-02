@@ -11,25 +11,28 @@
 
 .dataTables_wrapper {
   margin-bottom: $govcy-default-margin-bottom;
+  color: var(--govcy-text-primary);
 
   button.dt-button {
-    background: $govcy-primary;
-    color: $govcy-white;
+    background: var(--govcy-background-button-primary);
+    color: var(--govcy-text-button-on-color);
     border-radius: 4px;
     border: $govcy-default-border transparent;
 
+    &:active:not(.disabled):hover:not(.disabled),
     &:active:not(.disabled),
     &:hover:not(.disabled) {
-      background: $govcy-btn-primary-hover;
-      border: $govcy-default-border $govcy-border-standard;
+      background: var(--govcy-background-button-primary-hover);
+      border: $govcy-default-border var(--govcy-border-standard);
     }
 
+    &:active:hover:focus:not(.disabled),
     &:focus:not(.disabled),
     &:focus-within:not(.disabled) {
-      background: $govcy-btn-focus;
-      border: $govcy-default-border;
+      background: var(--govcy-focus-indicator);
+      border: $govcy-default-border var(--govcy-border-button-focus);
       box-shadow: none;
-      color: $govcy-body;
+      color: var(--govcy-text-focus);
       text-shadow: none;
     }
   }
@@ -38,12 +41,14 @@
     > label > input {
       margin-left: 8px !important;
       margin-bottom: 5px;
-      border: $govcy-default-border $govcy-body;
+      border: $govcy-default-border var(--govcy-border-input);
+      background-color: var(--govcy-background-input);
+      color: var(--govcy-text-primary);
       padding: 5px;
       border-radius: 0;
 
       &:focus {
-        box-shadow: 0 0 0 4pt $govcy-focus;
+        box-shadow: 0 0 0 4pt var(--govcy-focus-indicator);
         outline: none;
       }
     }
@@ -51,48 +56,55 @@
 
   > .dataTables_paginate {
     a.paginate_button {
-      background: $govcy-white;
-      color: $govcy-black;
+      background: var(--govcy-background-page);
+      color: var(--govcy-text-pagination) !important;
       border-radius: 4px;
       border: $govcy-default-border transparent;
 
       &:active,
       &:hover {
-        color: $govcy-black !important;
-        background: map-get($govcy-brand-colors, 'main-shade-2') !important;
-        background-color: map-get(
-          $govcy-brand-colors,
-          'main-shade-2'
-        ) !important;
-        border: $govcy-default-border $govcy-border-standard;
+        color: var(--govcy-text-pagination-hover) !important;
+        background: var(--govcy-background-pagination-hover) !important;
+        background-color: var(--govcy-background-pagination-hover) !important;
+        border: $govcy-default-border var(--govcy-border-standard);
         box-shadow: none !important;
       }
 
       &:focus,
       &:focus-within {
-        background: $govcy-btn-focus !important;
+        background: var(--govcy-focus-indicator) !important;
         border: $govcy-default-border !important;
         box-shadow: none !important;
-        color: $govcy-body !important;
+        color: var(--govcy-text-focus) !important;
+      }
+
+      &.disabled,
+      &.disabled:hover,
+      &.disabled:active {
+        color: var(--govcy-text-pagination-disabled) !important;
+        background: var(--govcy-background-page) !important;
+        border: $govcy-default-border transparent;
+        box-shadow: none !important;
       }
 
       &.current {
-        background: $govcy-primary;
-        color: $govcy-white !important;
+        background: var(--govcy-background-header);
+        color: var(--govcy-text-pagination-current) !important;
         border-radius: 4px;
-        border: $govcy-default-border $govcy-border-standard;
+        border: $govcy-default-border var(--govcy-border-standard);
         box-shadow: none !important;
 
         &:hover {
-          background-color: $govcy-btn-primary-hover !important;
-          color: $govcy-white !important;
-          border: $govcy-default-border $govcy-border-standard;
+          background-color: var(--govcy-background-pagination-current-hover) !important;
+          color: var(--govcy-text-pagination-current-hover) !important;
+          border: $govcy-default-border var(--govcy-border-standard);
         }
 
         &:focus,
         &:focus-within {
+          background: var(--govcy-focus-indicator) !important;
           border: $govcy-default-border !important;
-          color: $govcy-body !important;
+          color: var(--govcy-text-focus) !important;
         }
       }
     }
@@ -106,8 +118,7 @@
         padding: $table-cell-padding-y $table-cell-padding-x;
         background-color: transparent;
         &:focus-visible {
-          //outline: 3px solid $govcy-link-focus;
-          border: 3px solid $govcy-link-focus !important;
+          border: 3px solid var(--govcy-focus-indicator) !important;
           outline: 0px;
         }
       }

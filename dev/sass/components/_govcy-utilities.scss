@@ -396,7 +396,19 @@ $utilities: map-merge(
         responsive: true,
         property: background-color,
         class: govcy-table,
-        values: $govcy-table-variants
+        // Keep the existing utility importance and responsive generation.
+        // Contextual table colours retain the provisional reference values.
+        values: map-merge(
+          $govcy-table-variants,
+          (
+            'primary': var(--govcy-background-table-primary),
+            'success': var(--govcy-background-table-success),
+            'info': var(--govcy-background-table-info),
+            'danger': var(--govcy-background-table-danger),
+            'light': var(--govcy-background-footer),
+            'dark': var(--govcy-background-table-dark)
+          )
+        )
       ),
 
     // utility: govcy-opacity

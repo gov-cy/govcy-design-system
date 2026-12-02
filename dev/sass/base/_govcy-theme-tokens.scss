@@ -126,6 +126,9 @@ $govcy-theme-light: (
   'border-utility-primary': map-get($govcy-brand-colors, 'primary'),
   // Brand utility border
   'border-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+
+  // Compatibility role: preserve the existing Light table-dark utility.
+  'background-table-dark': map-get($govcy-brand-colors, 'body'),
 );
 
 $govcy-theme-dark: (
@@ -246,4 +249,31 @@ $govcy-theme-dark: (
   'border-utility-primary': map-get($govcy-brand-colors, 'primary'),
   // TODO: Brand utility border
   'border-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+
+  // Compatibility role: the reference maps Dark table-dark to background-page.
+  'background-table-dark': map-get($govcy-brand-colors, 'body'),
 );
+
+// DataTable pagination roles preserve Light values and the reference Dark state mappings.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'text-pagination': map-get($govcy-theme-light, 'text-primary'),
+    'text-pagination-hover': map-get($govcy-theme-light, 'text-primary'),
+    'text-pagination-current': map-get($govcy-theme-light, 'text-button-on-color'),
+    'background-pagination-current-hover': map-get($govcy-theme-light, 'background-button-primary-hover'),
+    'text-pagination-current-hover': map-get($govcy-theme-light, 'text-button-on-color')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'text-pagination': map-get($govcy-theme-dark, 'text-link'),
+    'text-pagination-hover': map-get($govcy-theme-dark, 'text-link-hover'),
+    'text-pagination-current': map-get($govcy-theme-dark, 'text-link'),
+    'background-pagination-current-hover': map-get($govcy-theme-dark, 'background-pagination-hover'),
+    'text-pagination-current-hover': map-get($govcy-theme-dark, 'text-link-hover')
+  )
+);
+

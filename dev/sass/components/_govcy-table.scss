@@ -6,7 +6,7 @@
 
   > thead,
   > tbody > tr {
-    border-color: $govcy-border-standard;
+    border-color: var(--govcy-border-standard);
   }
 
   > tbody > tr > th {
@@ -17,7 +17,7 @@
 // Change placement of captions with a class
 .govcy-caption {
   @extend caption;
-  color: $govcy-body;
+  color: var(--govcy-text-primary);
   padding: 0;
   h1, h2, h3, h4 {
     padding: 0;
