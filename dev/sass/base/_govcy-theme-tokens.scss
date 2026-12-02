@@ -277,3 +277,27 @@ $govcy-theme-dark: map-merge(
   )
 );
 
+
+// Link compatibility roles preserve Light values and mirror the reference Dark mappings.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'text-link-no-visited': map-get($govcy-theme-light, 'text-link'),
+    'text-link-no-visited-active': map-get($govcy-theme-light, 'text-link'),
+    'text-link-inverse': map-get($govcy-theme-light, 'text-header'),
+    'text-link-inverse-active': map-get($govcy-theme-light, 'text-header'),
+    'text-sign-out': map-get($govcy-theme-light, 'text-primary')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'text-link-no-visited': map-get($govcy-theme-dark, 'text-link-visited'),
+    'text-link-no-visited-active': map-get($govcy-theme-dark, 'text-link-active'),
+    'text-link-inverse': map-get($govcy-theme-dark, 'text-link-visited'),
+    'text-link-inverse-active': map-get($govcy-theme-dark, 'text-link-active'),
+    'text-sign-out': map-get($govcy-theme-dark, 'text-link')
+  )
+);
+

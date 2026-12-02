@@ -11,17 +11,28 @@
 .govcy-link-no-visited-state {
   @extend .govcy-link;
   &:visited {
-    color: map-get($govcy-brand-colors, 'link-standard') !important;
+    color: var(--govcy-text-link-no-visited) !important;
+  }
+  &:visited:active {
+    color: var(--govcy-text-link-no-visited-active) !important;
   }
   &:visited:focus {
-    color: $govcy-body !important;
+    color: var(--govcy-text-focus) !important;
   }
 }
 
 .govcy-link-inverse,
 .govcy-link-inverse:visited {
   @extend .govcy-link;
-  color: map-get($govcy-brand-colors, 'white') !important;
+  color: var(--govcy-text-link-inverse) !important;
+
+  &:active {
+    color: var(--govcy-text-link-inverse-active) !important;
+  }
+
+  &:focus {
+    color: var(--govcy-text-focus) !important;
+  }
 }
 
 .govcy-link-no-underline,
@@ -31,7 +42,11 @@
 
 //defining govcy - back link, user's name and signout styles on :hover :active and :visited state
 a.govcy-sign-out {
-  color: $govcy-body !important;
+  color: var(--govcy-text-sign-out) !important;
+
+  &:focus {
+    color: var(--govcy-text-focus) !important;
+  }
 
   &:hover,
   &:visited,

@@ -219,30 +219,37 @@ $govcy-styles: (
 
 // Anchor tag styles
 a {
+    color: var(--govcy-text-link);
+
+    &:hover {
+      color: var(--govcy-text-link-hover);
+    }
+
     &.danger:hover {
-      color: $govcy-link-danger-hover;
+      color: var(--govcy-text-link-danger-hover) !important;
     }
-  
+
     &:visited {
-      border-color: $govcy-link-visited;
-      color: $govcy-link-visited;
+      border-color: var(--govcy-text-link-visited);
+      color: var(--govcy-text-link-visited);
     }
-  
+
     &:active {
-      border-color: $govcy-link-active;
-      color: $govcy-link-active;
+      border-color: var(--govcy-border-link-focus);
+      color: var(--govcy-text-link-active);
     }
-  
-    &:focus {
+
+    &.danger:hover:focus,
+    &:focus,
+    &.danger:focus {
       -webkit-box-shadow:
-        0 -2px $govcy-link-focus,
-        0 3px $govcy-body;
-      background-color: $govcy-link-focus;
-      // border-bottom: 3px solid $govcy-body;
+        0 -2px var(--govcy-focus-indicator),
+        0 3px var(--govcy-border-button-focus);
+      background-color: var(--govcy-focus-indicator);
       box-shadow:
-        0 -2px $govcy-link-focus,
-        0 3px $govcy-body;
-      color: $govcy-body !important;
+        0 -2px var(--govcy-focus-indicator),
+        0 3px var(--govcy-border-button-focus);
+      color: var(--govcy-text-focus) !important;
       outline: none;
       text-decoration: none;
     }
