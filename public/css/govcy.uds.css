@@ -29936,6 +29936,206 @@ textarea.form-control-lg {
   --bs-alert-link-color: var(--bs-dark-text-emphasis);
 }
 
+:root {
+  --govcy-background-accordion-header: #e6e6e7;
+  --govcy-background-button-danger: #d4351c;
+  --govcy-background-button-danger-hover: #aa1d13;
+  --govcy-background-button-primary: #31576f;
+  --govcy-background-button-primary-hover: #254355;
+  --govcy-background-button-secondary: #d0d1d3;
+  --govcy-background-button-secondary-hover: #a6a8aa;
+  --govcy-background-button-success-hover: #274e13;
+  --govcy-background-calendar: #ebf1f3;
+  --govcy-background-calendar-hover: #ffffff;
+  --govcy-background-calendar-selected: #1d70b8;
+  --govcy-background-cookies-banner: #f5f8f9;
+  --govcy-background-footer: #ebf1f3;
+  --govcy-background-funding-logo: #ffffff;
+  --govcy-background-header: #31576f;
+  --govcy-background-header-user: #2e5268;
+  --govcy-background-info: #487d93;
+  --govcy-background-input: #ffffff;
+  --govcy-background-modal-backdrop: #000;
+  --govcy-background-navigation: #ebf1f3;
+  --govcy-background-navigation-dropdown: #dae5ea;
+  --govcy-background-navigation-hover: #dae5ea;
+  --govcy-background-page: #ffffff;
+  --govcy-background-pagination-hover: #dae5ea;
+  --govcy-background-phase-banner-default: #31576f;
+  --govcy-background-phase-banner-light: #ffffff;
+  --govcy-background-select-selected: #6d6e70;
+  --govcy-background-step-number: #e6e6e7;
+  --govcy-background-success: #00703c;
+  --govcy-background-tabs-inactive: #e6e6e7;
+  --govcy-background-tag-blue: #2e5268;
+  --govcy-background-tag-dark-green: #274e13;
+  --govcy-background-tag-default: #1d70b8;
+  --govcy-background-tag-gray: #e6e6e7;
+  --govcy-background-tag-green: #00703c;
+  --govcy-background-tag-orange: #d4351c;
+  --govcy-background-tag-purple: #4c2c92;
+  --govcy-background-tag-red: #aa1d13;
+  --govcy-background-tag-yellow: #ffdd00;
+  --govcy-border-accordion: #bbbcbf;
+  --govcy-border-brand-accent: #ffad2d;
+  --govcy-border-button-focus: #272525;
+  --govcy-border-calendar: #bbbcbf;
+  --govcy-border-calendar-hover: #1d70b8;
+  --govcy-border-error: #d4351c;
+  --govcy-border-input: #272525;
+  --govcy-border-link-focus: #272525;
+  --govcy-border-modal: #bbbcbf;
+  --govcy-border-navigation: #bbbcbf;
+  --govcy-border-standard: #bbbcbf;
+  --govcy-border-step-connector: #b1b4b6;
+  --govcy-border-step-indicator: #bbbcbf;
+  --govcy-border-summary-list: #e6e6e7;
+  --govcy-border-tabs: #dee2e6;
+  --govcy-focus-indicator: #ffdd00;
+  --govcy-foreground-phase-banner-accent: #31576f;
+  --govcy-progress-completed: #254355;
+  --govcy-progress-current: #1d70b8;
+  --govcy-progress-default: #a6a8aa;
+  --govcy-text-button-danger: #ffffff;
+  --govcy-text-button-on-color: #ffffff;
+  --govcy-text-button-secondary: #272525;
+  --govcy-text-calendar-selected: #ffffff;
+  --govcy-text-error: #d4351c;
+  --govcy-text-focus: #272525;
+  --govcy-text-header: #ffffff;
+  --govcy-text-header-hover: #31576f;
+  --govcy-text-hint: #6d6e70;
+  --govcy-text-inverse: #ffffff;
+  --govcy-text-link: #1d70b8;
+  --govcy-text-link-active: #272525;
+  --govcy-text-link-danger-hover: #942514;
+  --govcy-text-link-hover: #003078;
+  --govcy-text-link-visited: #4c2c92;
+  --govcy-text-navigation: #474545;
+  --govcy-text-pagination-disabled: #666666;
+  --govcy-text-primary: #272525;
+  --govcy-text-secondary: #474545;
+  --govcy-background-button-success: #00703c;
+  --govcy-text-info: #487d93;
+  --govcy-border-info: #487d93;
+  --govcy-text-success: #00703c;
+  --govcy-border-single-line: #999999;
+  --govcy-text-tag-on-light: #272525;
+  --govcy-text-tag-on-dark: #ffffff;
+  --govcy-text-calendar-muted: #5D5D52;
+  --govcy-background-table-primary: #d6dde2;
+  --govcy-background-table-success: #cce2d8;
+  --govcy-background-table-info: #dae5e9;
+  --govcy-background-table-danger: #f6d7d2;
+  --govcy-background-utility-primary: #31576f;
+  --govcy-background-utility-secondary: #ffad2d;
+  --govcy-text-utility-primary: #31576f;
+  --govcy-text-utility-secondary: #ffad2d;
+  --govcy-border-utility-primary: #31576f;
+  --govcy-border-utility-secondary: #ffad2d;
+  color-scheme: light;
+}
+
+:root[data-bs-theme=dark] {
+  --govcy-background-accordion-header: #3b454a;
+  --govcy-background-button-danger: #ff9494;
+  --govcy-background-button-danger-hover: #ffb3b3;
+  --govcy-background-button-primary: #3e6f8e;
+  --govcy-background-button-primary-hover: #31576f;
+  --govcy-background-button-secondary: #a6a8aa;
+  --govcy-background-button-secondary-hover: #d0d1d3;
+  --govcy-background-button-success-hover: #218650;
+  --govcy-background-calendar: #3b454a;
+  --govcy-background-calendar-hover: #272525;
+  --govcy-background-calendar-selected: #1d70b8;
+  --govcy-background-cookies-banner: #3b454a;
+  --govcy-background-footer: #3b454a;
+  --govcy-background-funding-logo: #ffffff;
+  --govcy-background-header: #31576f;
+  --govcy-background-header-user: #254355;
+  --govcy-background-info: #426f83;
+  --govcy-background-input: #272525;
+  --govcy-background-modal-backdrop: #000;
+  --govcy-background-navigation: #3b454a;
+  --govcy-background-navigation-dropdown: #3b454a;
+  --govcy-background-navigation-hover: #505a5f;
+  --govcy-background-page: #272525;
+  --govcy-background-pagination-hover: #3b454a;
+  --govcy-background-phase-banner-default: #31576f;
+  --govcy-background-phase-banner-light: #ffffff;
+  --govcy-background-select-selected: #505a5f;
+  --govcy-background-step-number: #3b454a;
+  --govcy-background-success: #147f49;
+  --govcy-background-tabs-inactive: #3b454a;
+  --govcy-background-tag-blue: #2e5268;
+  --govcy-background-tag-dark-green: #274e13;
+  --govcy-background-tag-default: #1d70b8;
+  --govcy-background-tag-gray: #e6e6e7;
+  --govcy-background-tag-green: #00703c;
+  --govcy-background-tag-orange: #d4351c;
+  --govcy-background-tag-purple: #4c2c92;
+  --govcy-background-tag-red: #aa1d13;
+  --govcy-background-tag-yellow: #ffdd00;
+  --govcy-border-accordion: #9ca8ae;
+  --govcy-border-brand-accent: #ffad2d;
+  --govcy-border-button-focus: #272525;
+  --govcy-border-calendar: #9ca8ae;
+  --govcy-border-calendar-hover: #85bcff;
+  --govcy-border-error: #ff9494;
+  --govcy-border-input: #bbbbbf;
+  --govcy-border-link-focus: #ffffff;
+  --govcy-border-modal: #9ca8ae;
+  --govcy-border-navigation: #9ca8ae;
+  --govcy-border-standard: #9ca8ae;
+  --govcy-border-step-connector: #9ca8ae;
+  --govcy-border-step-indicator: #9ca8ae;
+  --govcy-border-summary-list: #bbbcbf;
+  --govcy-border-tabs: #9ca8ae;
+  --govcy-focus-indicator: #ffdd00;
+  --govcy-foreground-phase-banner-accent: #31576f;
+  --govcy-progress-completed: #9ca8ae;
+  --govcy-progress-current: #4da3ff;
+  --govcy-progress-default: #6d6e70;
+  --govcy-text-button-danger: #272525;
+  --govcy-text-button-on-color: #ffffff;
+  --govcy-text-button-secondary: #272525;
+  --govcy-text-calendar-selected: #ffffff;
+  --govcy-text-error: #ff9494;
+  --govcy-text-focus: #272525;
+  --govcy-text-header: #ffffff;
+  --govcy-text-header-hover: #ffffff;
+  --govcy-text-hint: #ebf1f3;
+  --govcy-text-inverse: #272525;
+  --govcy-text-link: #4da3ff;
+  --govcy-text-link-active: #ffffff;
+  --govcy-text-link-danger-hover: #ffb3b3;
+  --govcy-text-link-hover: #7cc0ff;
+  --govcy-text-link-visited: #b388ff;
+  --govcy-text-navigation: #ffffff;
+  --govcy-text-pagination-disabled: #a6a8aa;
+  --govcy-text-primary: #ffffff;
+  --govcy-text-secondary: #dddddd;
+  --govcy-background-button-success: #00703c;
+  --govcy-text-info: #487d93;
+  --govcy-border-info: #487d93;
+  --govcy-text-success: #00703c;
+  --govcy-border-single-line: #999999;
+  --govcy-text-tag-on-light: #272525;
+  --govcy-text-tag-on-dark: #ffffff;
+  --govcy-text-calendar-muted: #5D5D52;
+  --govcy-background-table-primary: #d6dde2;
+  --govcy-background-table-success: #cce2d8;
+  --govcy-background-table-info: #dae5e9;
+  --govcy-background-table-danger: #f6d7d2;
+  --govcy-background-utility-primary: #31576f;
+  --govcy-background-utility-secondary: #ffad2d;
+  --govcy-text-utility-primary: #31576f;
+  --govcy-text-utility-secondary: #ffad2d;
+  --govcy-border-utility-primary: #31576f;
+  --govcy-border-utility-secondary: #ffad2d;
+  color-scheme: dark;
+}
+
 @media (min-width: 0px) {
   a, .govcy-link, .govcy-link-inverse,
   .govcy-link-inverse:visited, .govcy-link-no-visited-state {
@@ -31808,7 +32008,7 @@ a.govcy-sign-out:hover, .govcy-sign-out.govcy-link:hover, .govcy-sign-out.govcy-
   -moz-appearance: none;
   -webkit-appearance: none;
   appearance: none;
-  background-color: #ffffff;
+  background-color: var(--govcy-background-input);
   background-image: url(data:image/svg+xml;utf8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBkPSJNNyAxMGw1IDUgNS01SDd6Ii8+PC9zdmc+);
   background-position: right center;
   background-repeat: no-repeat;
@@ -31818,8 +32018,8 @@ a.govcy-sign-out:hover, .govcy-sign-out.govcy-link:hover, .govcy-sign-out.govcy-
   padding: 5px;
   line-height: 30px;
   padding-right: 2.5rem;
-  border-color: #000;
-  color: #000;
+  border-color: var(--govcy-border-input);
+  color: var(--govcy-text-primary);
 }
 .govcy-select-error {
   border-color: #d4351c !important;
@@ -32073,7 +32273,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 }
 .govcy-date-picker .govcy-date-picker__calendar__date--next-month:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__date--previous-month:not([disabled]) {
-  color: #5d5d52;
+  color: #5D5D52;
 }
 .govcy-date-picker .govcy-date-picker__button:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__date:not([disabled]),
@@ -32284,8 +32484,8 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   color: #272525;
   font-weight: 600;
   text-decoration: none;
-  background-color: #fff;
-  border-color: #dee2e6 #dee2e6 #fff;
+  background-color: #ffffff;
+  border-color: #dee2e6 #dee2e6 #ffffff;
   padding: 1rem 1.5rem;
   margin: 0 0.24rem -1px 0;
 }
@@ -32385,8 +32585,8 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 
 dl.govcy-summary-list-row-internal,
 tr.govcy-summary-list-row-internal {
-  border-bottom: 1px solid #E6E6E7;
-  border-color: #E6E6E7 !important;
+  border-bottom: 1px solid #e6e6e7;
+  border-color: #e6e6e7 !important;
 }
 
 dl:last-child.govcy-summary-list-row-internal {
@@ -32478,7 +32678,7 @@ hr.govcy-line-no-bottom {
 }
 
 .govcy-step-indicator__segment::after {
-  background-color: #A6A8AA;
+  background-color: #a6a8aa;
   content: "";
   display: block;
   height: 0.5rem;
@@ -32493,7 +32693,7 @@ hr.govcy-line-no-bottom {
 }
 
 .govcy-step-indicator__segment--current::after {
-  background-color: #1D70B8;
+  background-color: #1d70b8;
 }
 
 /* Label */
@@ -32511,7 +32711,7 @@ hr.govcy-line-no-bottom {
 }
 
 .govcy-step-indicator__segment--current .govcy-step-indicator__label {
-  color: #1D70B8;
+  color: #1d70b8;
   font-weight: 700;
 }
 
@@ -32522,9 +32722,9 @@ hr.govcy-line-no-bottom {
   .govcy-step-indicator__current-counter {
     width: 24px;
     height: 24px;
-    border: 1px solid #1D70B8;
-    background: #1D70B8;
-    color: #fff;
+    border: 1px solid #1d70b8;
+    background: #1d70b8;
+    color: #ffffff;
     border-radius: 9999px;
     font-weight: 600;
     display: inline-block;
@@ -32543,9 +32743,9 @@ hr.govcy-line-no-bottom {
   }
   .govcy-step-indicator__current-counter {
     border-radius: 9999px;
-    border: 1px solid #1D70B8;
-    background: #1D70B8;
-    color: #fff;
+    border: 1px solid #1d70b8;
+    background: #1d70b8;
+    color: #ffffff;
     padding: 10px;
     line-height: 19px;
     font-weight: 600;
@@ -32568,7 +32768,7 @@ hr.govcy-line-no-bottom {
   margin-right: 0.3125rem;
   margin-bottom: 0.3125rem;
   aspect-ratio: auto !important;
-  color: #75767b;
+  color: #75767B;
 }
 .govcy-share a:focus .govcy-share__icon, .govcy-share .govcy-link:focus .govcy-share__icon, .govcy-share .govcy-link-no-visited-state:focus .govcy-share__icon, .govcy-share .govcy-link-inverse:focus .govcy-share__icon {
   color: #272525 !important;

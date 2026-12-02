@@ -1,0 +1,15 @@
+:root {
+  @each $name, $value in $govcy-theme-light {
+    --govcy-#{$name}: #{$value};
+  }
+
+  color-scheme: light;
+}
+
+:root[data-bs-theme='dark'] {
+  @each $name, $value in $govcy-theme-dark {
+    --govcy-#{$name}: #{$value};
+  }
+
+  color-scheme: dark;
+}

@@ -6,7 +6,7 @@
   -moz-appearance: none;
   -webkit-appearance: none;
   appearance: none;
-  background-color: $govcy-white;
+  background-color: var(--govcy-background-input);
   background-image: $govcy-drop-down;
   background-position: right center;
   background-repeat: no-repeat;
@@ -16,8 +16,8 @@
   padding: 5px;
   line-height: 30px;
   padding-right: 2.5rem;
-  border-color:map-get($govcy-brand-colors, 'black1');
-  color:map-get($govcy-brand-colors, 'black1');
+  border-color: var(--govcy-border-input);
+  color: var(--govcy-text-primary);
   
   &-error {
     border-color: $govcy-danger!important;

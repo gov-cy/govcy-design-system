@@ -1,0 +1,249 @@
+// GOV.CY semantic theme colours.
+// Source: https://github.com/gov-cy/govcy-frontend-prototype/blob/main/docs/dark-mode/css/govcy.uds.theme.reference.css
+// Retrieved: 2026-12-02.
+// Reference SHA-256: 640e1d048e67d72314671e94956b5007ab1f63766e210f60e440947de8ec9e3c
+// Values intentionally match the reference exactly; shared hex values do not imply shared roles.
+// Matching colours reuse $govcy-brand-colors; unmatched values remain explicit.
+// Each map contains 78 semantic tokens and 18 provisional reference tokens.
+// Provisional values retain the reference review notes; they are not approved accessibility decisions.
+// No theme attribute uses the Light map emitted by govcy-theme.
+
+$govcy-theme-light: (
+  // Semantic tokens from the reference.
+  'background-accordion-header': map-get($govcy-brand-colors, 'light-gray'),
+  'background-button-danger': map-get($govcy-brand-colors, 'danger'),
+  'background-button-danger-hover': map-get($govcy-brand-colors, 'button-tirtiary-hover'),
+  'background-button-primary': map-get($govcy-brand-colors, 'primary'),
+  'background-button-primary-hover': map-get($govcy-brand-colors, 'button-primary-hover'),
+  'background-button-secondary': map-get($govcy-brand-colors, 'button-secondary'),
+  'background-button-secondary-hover': map-get($govcy-brand-colors, 'button-secondary-hover'),
+  'background-button-success-hover': map-get($govcy-brand-colors, 'button-success-hover'),
+  'background-calendar': map-get($govcy-brand-colors, 'main-shade-3'),
+  'background-calendar-hover': map-get($govcy-brand-colors, 'white'),
+  'background-calendar-selected': map-get($govcy-brand-colors, 'link-standard'),
+  'background-cookies-banner': map-get($govcy-brand-colors, 'main-shade-4'),
+  'background-footer': map-get($govcy-brand-colors, 'main-shade-3'),
+  'background-funding-logo': map-get($govcy-brand-colors, 'white'),
+  'background-header': map-get($govcy-brand-colors, 'primary'),
+  'background-header-user': map-get($govcy-brand-colors, 'main-shade-0'),
+  'background-info': map-get($govcy-brand-colors, 'info'),
+  'background-input': map-get($govcy-brand-colors, 'white'),
+  'background-modal-backdrop': map-get($govcy-brand-colors, 'black1'),
+  'background-navigation': map-get($govcy-brand-colors, 'main-shade-3'),
+  'background-navigation-dropdown': map-get($govcy-brand-colors, 'main-shade-2'),
+  'background-navigation-hover': map-get($govcy-brand-colors, 'main-shade-2'),
+  'background-page': map-get($govcy-brand-colors, 'white'),
+  'background-pagination-hover': map-get($govcy-brand-colors, 'main-shade-2'),
+  'background-phase-banner-default': map-get($govcy-brand-colors, 'primary'),
+  'background-phase-banner-light': map-get($govcy-brand-colors, 'white'),
+  'background-select-selected': map-get($govcy-brand-colors, 'hint'),
+  'background-step-number': map-get($govcy-brand-colors, 'light-gray'),
+  'background-success': map-get($govcy-brand-colors, 'success'),
+  'background-tabs-inactive': map-get($govcy-brand-colors, 'light-gray'),
+  'background-tag-blue': map-get($govcy-brand-colors, 'main-shade-0'),
+  'background-tag-dark-green': map-get($govcy-brand-colors, 'button-success-hover'),
+  'background-tag-default': map-get($govcy-brand-colors, 'link-standard'),
+  'background-tag-gray': map-get($govcy-brand-colors, 'light-gray'),
+  'background-tag-green': map-get($govcy-brand-colors, 'success'),
+  'background-tag-orange': map-get($govcy-brand-colors, 'danger'),
+  'background-tag-purple': map-get($govcy-brand-colors, 'link-visited'),
+  'background-tag-red': map-get($govcy-brand-colors, 'button-tirtiary-hover'),
+  'background-tag-yellow': map-get($govcy-brand-colors, 'focus'),
+  'border-accordion': map-get($govcy-brand-colors, 'border-standard'),
+  'border-brand-accent': map-get($govcy-brand-colors, 'secondary'),
+  'border-button-focus': map-get($govcy-brand-colors, 'body'),
+  'border-calendar': map-get($govcy-brand-colors, 'border-standard'),
+  'border-calendar-hover': map-get($govcy-brand-colors, 'link-standard'),
+  'border-error': map-get($govcy-brand-colors, 'danger'),
+  'border-input': map-get($govcy-brand-colors, 'body'),
+  'border-link-focus': map-get($govcy-brand-colors, 'body'),
+  'border-modal': map-get($govcy-brand-colors, 'border-standard'),
+  'border-navigation': map-get($govcy-brand-colors, 'border-standard'),
+  'border-standard': map-get($govcy-brand-colors, 'border-standard'),
+  'border-step-connector': #b1b4b6,
+  'border-step-indicator': map-get($govcy-brand-colors, 'border-standard'),
+  'border-summary-list': map-get($govcy-brand-colors, 'light-gray'),
+  'border-tabs': map-get($govcy-brand-colors, 'light-gray1'),
+  'focus-indicator': map-get($govcy-brand-colors, 'focus'),
+  'foreground-phase-banner-accent': map-get($govcy-brand-colors, 'primary'),
+  'progress-completed': map-get($govcy-brand-colors, 'button-primary-hover'),
+  'progress-current': map-get($govcy-brand-colors, 'link-standard'),
+  'progress-default': map-get($govcy-brand-colors, 'button-secondary-hover'),
+  'text-button-danger': map-get($govcy-brand-colors, 'white'),
+  'text-button-on-color': map-get($govcy-brand-colors, 'white'),
+  'text-button-secondary': map-get($govcy-brand-colors, 'body'),
+  'text-calendar-selected': map-get($govcy-brand-colors, 'white'),
+  'text-error': map-get($govcy-brand-colors, 'danger'),
+  'text-focus': map-get($govcy-brand-colors, 'body'),
+  'text-header': map-get($govcy-brand-colors, 'white'),
+  'text-header-hover': map-get($govcy-brand-colors, 'primary'),
+  'text-hint': map-get($govcy-brand-colors, 'hint'),
+  'text-inverse': map-get($govcy-brand-colors, 'white'),
+  'text-link': map-get($govcy-brand-colors, 'link-standard'),
+  'text-link-active': map-get($govcy-brand-colors, 'body'),
+  'text-link-danger-hover': map-get($govcy-brand-colors, 'link-danger-hover'),
+  'text-link-hover': map-get($govcy-brand-colors, 'link-hover'),
+  'text-link-visited': map-get($govcy-brand-colors, 'link-visited'),
+  'text-navigation': map-get($govcy-brand-colors, 'outer-space'),
+  'text-pagination-disabled': #666666,
+  'text-primary': map-get($govcy-brand-colors, 'body'),
+  'text-secondary': map-get($govcy-brand-colors, 'outer-space'),
+
+  // Provisional reference tokens; design review required.
+  // Dark value provisional: button-success not a distinct Figma semantic token
+  'background-button-success': map-get($govcy-brand-colors, 'success'),
+  // Dark value provisional: info utility contrast
+  'text-info': map-get($govcy-brand-colors, 'info'),
+  // Dark value provisional: info border
+  'border-info': map-get($govcy-brand-colors, 'info'),
+  // Dark value provisional: success utility contrast
+  'text-success': map-get($govcy-brand-colors, 'success'),
+  // Dark value provisional: header/footer separator
+  'border-single-line': map-get($govcy-brand-colors, 'dark-gray'),
+  // Fixed text on light tags
+  'text-tag-on-light': map-get($govcy-brand-colors, 'body'),
+  // Fixed text on dark tags
+  'text-tag-on-dark': map-get($govcy-brand-colors, 'white'),
+  // Dark value provisional: previous/next month muted date
+  'text-calendar-muted': map-get($govcy-brand-colors, 'main-shade-5'),
+  // Dark value provisional: table primary contextual background
+  'background-table-primary': #d6dde2,
+  // Dark value provisional: table success contextual background
+  'background-table-success': #cce2d8,
+  // Dark value provisional: table info contextual background
+  'background-table-info': #dae5e9,
+  // Dark value provisional: table danger contextual background
+  'background-table-danger': #f6d7d2,
+  // Fixed brand utility: mapping needs review
+  'background-utility-primary': map-get($govcy-brand-colors, 'primary'),
+  // Fixed brand accent utility
+  'background-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+  // Brand utility (different from semantic body text); Dark contrast pending
+  'text-utility-primary': map-get($govcy-brand-colors, 'primary'),
+  // Brand utility (different from semantic secondary text)
+  'text-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+  // Brand utility border
+  'border-utility-primary': map-get($govcy-brand-colors, 'primary'),
+  // Brand utility border
+  'border-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+);
+
+$govcy-theme-dark: (
+  // Semantic tokens from the reference.
+  'background-accordion-header': #3b454a,
+  'background-button-danger': #ff9494,
+  'background-button-danger-hover': #ffb3b3,
+  'background-button-primary': #3e6f8e,
+  'background-button-primary-hover': map-get($govcy-brand-colors, 'primary'),
+  'background-button-secondary': map-get($govcy-brand-colors, 'button-secondary-hover'),
+  'background-button-secondary-hover': map-get($govcy-brand-colors, 'button-secondary'),
+  'background-button-success-hover': #218650,
+  'background-calendar': #3b454a,
+  'background-calendar-hover': map-get($govcy-brand-colors, 'body'),
+  'background-calendar-selected': map-get($govcy-brand-colors, 'link-standard'),
+  'background-cookies-banner': #3b454a,
+  'background-footer': #3b454a,
+  'background-funding-logo': map-get($govcy-brand-colors, 'white'),
+  'background-header': map-get($govcy-brand-colors, 'primary'),
+  'background-header-user': map-get($govcy-brand-colors, 'button-primary-hover'),
+  'background-info': #426f83,
+  'background-input': map-get($govcy-brand-colors, 'body'),
+  'background-modal-backdrop': map-get($govcy-brand-colors, 'black1'),
+  'background-navigation': #3b454a,
+  'background-navigation-dropdown': #3b454a,
+  'background-navigation-hover': #505a5f,
+  'background-page': map-get($govcy-brand-colors, 'body'),
+  'background-pagination-hover': #3b454a,
+  'background-phase-banner-default': map-get($govcy-brand-colors, 'primary'),
+  'background-phase-banner-light': map-get($govcy-brand-colors, 'white'),
+  'background-select-selected': #505a5f,
+  'background-step-number': #3b454a,
+  'background-success': #147f49,
+  'background-tabs-inactive': #3b454a,
+  'background-tag-blue': map-get($govcy-brand-colors, 'main-shade-0'),
+  'background-tag-dark-green': map-get($govcy-brand-colors, 'button-success-hover'),
+  'background-tag-default': map-get($govcy-brand-colors, 'link-standard'),
+  'background-tag-gray': map-get($govcy-brand-colors, 'light-gray'),
+  'background-tag-green': map-get($govcy-brand-colors, 'success'),
+  'background-tag-orange': map-get($govcy-brand-colors, 'danger'),
+  'background-tag-purple': map-get($govcy-brand-colors, 'link-visited'),
+  'background-tag-red': map-get($govcy-brand-colors, 'button-tirtiary-hover'),
+  'background-tag-yellow': map-get($govcy-brand-colors, 'focus'),
+  'border-accordion': #9ca8ae,
+  'border-brand-accent': map-get($govcy-brand-colors, 'secondary'),
+  'border-button-focus': map-get($govcy-brand-colors, 'body'),
+  'border-calendar': #9ca8ae,
+  'border-calendar-hover': #85bcff,
+  'border-error': #ff9494,
+  'border-input': #bbbbbf,
+  'border-link-focus': map-get($govcy-brand-colors, 'white'),
+  'border-modal': #9ca8ae,
+  'border-navigation': #9ca8ae,
+  'border-standard': #9ca8ae,
+  'border-step-connector': #9ca8ae,
+  'border-step-indicator': #9ca8ae,
+  'border-summary-list': map-get($govcy-brand-colors, 'border-standard'),
+  'border-tabs': #9ca8ae,
+  'focus-indicator': map-get($govcy-brand-colors, 'focus'),
+  'foreground-phase-banner-accent': map-get($govcy-brand-colors, 'primary'),
+  'progress-completed': #9ca8ae,
+  'progress-current': #4da3ff,
+  'progress-default': map-get($govcy-brand-colors, 'hint'),
+  'text-button-danger': map-get($govcy-brand-colors, 'body'),
+  'text-button-on-color': map-get($govcy-brand-colors, 'white'),
+  'text-button-secondary': map-get($govcy-brand-colors, 'body'),
+  'text-calendar-selected': map-get($govcy-brand-colors, 'white'),
+  'text-error': #ff9494,
+  'text-focus': map-get($govcy-brand-colors, 'body'),
+  'text-header': map-get($govcy-brand-colors, 'white'),
+  'text-header-hover': map-get($govcy-brand-colors, 'white'),
+  'text-hint': map-get($govcy-brand-colors, 'main-shade-3'),
+  'text-inverse': map-get($govcy-brand-colors, 'body'),
+  'text-link': #4da3ff,
+  'text-link-active': map-get($govcy-brand-colors, 'white'),
+  'text-link-danger-hover': #ffb3b3,
+  'text-link-hover': #7cc0ff,
+  'text-link-visited': #b388ff,
+  'text-navigation': map-get($govcy-brand-colors, 'white'),
+  'text-pagination-disabled': map-get($govcy-brand-colors, 'button-secondary-hover'),
+  'text-primary': map-get($govcy-brand-colors, 'white'),
+  'text-secondary': #dddddd,
+
+  // Provisional reference tokens; design review required.
+  // TODO: Dark value provisional: button-success not a distinct Figma semantic token
+  'background-button-success': map-get($govcy-brand-colors, 'success'),
+  // TODO: Dark value provisional: info utility contrast
+  'text-info': map-get($govcy-brand-colors, 'info'),
+  // TODO: Dark value provisional: info border
+  'border-info': map-get($govcy-brand-colors, 'info'),
+  // TODO: Dark value provisional: success utility contrast
+  'text-success': map-get($govcy-brand-colors, 'success'),
+  // TODO: Dark value provisional: header/footer separator
+  'border-single-line': map-get($govcy-brand-colors, 'dark-gray'),
+  // TODO: Fixed text on light tags
+  'text-tag-on-light': map-get($govcy-brand-colors, 'body'),
+  // TODO: Fixed text on dark tags
+  'text-tag-on-dark': map-get($govcy-brand-colors, 'white'),
+  // TODO: Dark value provisional: previous/next month muted date
+  'text-calendar-muted': map-get($govcy-brand-colors, 'main-shade-5'),
+  // TODO: Dark value provisional: table primary contextual background
+  'background-table-primary': #d6dde2,
+  // TODO: Dark value provisional: table success contextual background
+  'background-table-success': #cce2d8,
+  // TODO: Dark value provisional: table info contextual background
+  'background-table-info': #dae5e9,
+  // TODO: Dark value provisional: table danger contextual background
+  'background-table-danger': #f6d7d2,
+  // TODO: Fixed brand utility: mapping needs review
+  'background-utility-primary': map-get($govcy-brand-colors, 'primary'),
+  // TODO: Fixed brand accent utility
+  'background-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+  // TODO: Brand utility (different from semantic body text); Dark contrast pending
+  'text-utility-primary': map-get($govcy-brand-colors, 'primary'),
+  // TODO: Brand utility (different from semantic secondary text)
+  'text-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+  // TODO: Brand utility border
+  'border-utility-primary': map-get($govcy-brand-colors, 'primary'),
+  // TODO: Brand utility border
+  'border-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
+);

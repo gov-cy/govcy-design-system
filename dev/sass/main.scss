@@ -37,7 +37,12 @@
 @import '../../node_modules/bootstrap/scss/buttons';
 @import '../../node_modules/bootstrap/scss/alert';
 
-// 5.
+//5
+// Theme variables
+@import 'base/govcy-theme-tokens';
+@import 'base/govcy-theme';
+
+// 6.
 // Our govcy- components files. In here we create components that inherit from Bootstrap components
 @import 'components/govcy-element-config';
 @import 'components/govcy-reboot';
@@ -72,6 +77,6 @@
 @import 'components/_govcy-progress-indicator';
 @import 'components/govcy-share';
 
-// 6.
+// 7.
 // Use these helpers to visually hide elements but keep them accessible to assistive technologies.
 @import 'helpers/govcy-visually-hidden';
