@@ -3,6 +3,8 @@
     --govcy-#{$name}: #{$value};
   }
 
+  --govcy-select-arrow: #{$govcy-drop-down-light};
+
   color-scheme: light;
 }
 
@@ -10,6 +12,8 @@
   @each $name, $value in $govcy-theme-dark {
     --govcy-#{$name}: #{$value};
   }
+
+  --govcy-select-arrow: #{$govcy-drop-down-dark};
 
   color-scheme: dark;
 }

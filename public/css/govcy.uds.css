@@ -30033,6 +30033,7 @@ textarea.form-control-lg {
   --govcy-text-utility-secondary: #ffad2d;
   --govcy-border-utility-primary: #31576f;
   --govcy-border-utility-secondary: #ffad2d;
+  --govcy-select-arrow: url(data:image/svg+xml;utf8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBkPSJNNyAxMGw1IDUgNS01SDd6Ii8+PC9zdmc+);
   color-scheme: light;
 }
 
@@ -30133,6 +30134,7 @@ textarea.form-control-lg {
   --govcy-text-utility-secondary: #ffad2d;
   --govcy-border-utility-primary: #31576f;
   --govcy-border-utility-secondary: #ffad2d;
+  --govcy-select-arrow: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTcgMTBsNSA1IDUtNUg3eiIvPjwvc3ZnPg==");
   color-scheme: dark;
 }
 
@@ -32009,7 +32011,7 @@ a.govcy-sign-out:hover, .govcy-sign-out.govcy-link:hover, .govcy-sign-out.govcy-
   -webkit-appearance: none;
   appearance: none;
   background-color: var(--govcy-background-input);
-  background-image: url(data:image/svg+xml;utf8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBkPSJNNyAxMGw1IDUgNS01SDd6Ii8+PC9zdmc+);
+  background-image: var(--govcy-select-arrow);
   background-position: right center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -32022,11 +32024,11 @@ a.govcy-sign-out:hover, .govcy-sign-out.govcy-link:hover, .govcy-sign-out.govcy-
   color: var(--govcy-text-primary);
 }
 .govcy-select-error {
-  border-color: #d4351c !important;
+  border-color: var(--govcy-border-error) !important;
   display: flex !important;
 }
 .govcy-select:focus {
-  outline: 4pt solid #ffdd00;
+  outline: 4pt solid var(--govcy-focus-indicator);
   outline-offset: 0;
 }
 

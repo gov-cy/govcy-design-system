@@ -7,7 +7,7 @@
   -webkit-appearance: none;
   appearance: none;
   background-color: var(--govcy-background-input);
-  background-image: $govcy-drop-down;
+  background-image: var(--govcy-select-arrow);
   background-position: right center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -20,12 +20,12 @@
   color: var(--govcy-text-primary);
   
   &-error {
-    border-color: $govcy-danger!important;
+    border-color: var(--govcy-border-error) !important;
 	  display: flex !important;
   }
   
   &:focus {
-    outline: 4pt solid $govcy-focus;
+    outline: 4pt solid var(--govcy-focus-indicator);
     outline-offset: 0;
   }
 }
