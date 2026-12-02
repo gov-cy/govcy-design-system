@@ -5,9 +5,9 @@
 // Govcy file upload styles
 .govcy-file-upload {
   &:focus {
-    border: 3px solid $govcy-body;
+    border: 3px solid var(--govcy-border-input);
     border-radius: 0;
-    box-shadow: 0 0 0 4pt $govcy-focus;
+    box-shadow: 0 0 0 4pt var(--govcy-focus-indicator);
     outline: none;
   }
 }

@@ -37,7 +37,7 @@
 
     &:focus + label::before {
       content: '';
-      box-shadow: 0 0 0 4px $govcy-focus;
+      box-shadow: 0 0 0 4px var(--govcy-focus-indicator);
       outline: none;
     }
 
@@ -52,7 +52,7 @@
     content: '';
     cursor: pointer;
     touch-action: manipulation;
-    border: $govcy-default-border $govcy-body;
+    border: $govcy-default-border var(--govcy-border-input);
     height: 44px;
     left: 0;
     position: absolute;
@@ -65,7 +65,7 @@
   .govcy-checkbox-input + label::after {
     -ms-transform: rotate(45deg);
     -webkit-transform: rotate(45deg);
-    border: solid $govcy-body;
+    border: solid var(--govcy-border-input);
     border-width: 0 5px 5px 0;
     content: '';
     display: none;
@@ -80,7 +80,7 @@
   // Create custom radio button style
   .govcy-radio-input + label::before {
     content: '';
-    border: $govcy-default-border $govcy-body;
+    border: $govcy-default-border var(--govcy-border-input);
     border-radius: 50%;
     height: 44px;
     left: 0;
@@ -91,8 +91,8 @@
 
   .govcy-radio-input + label::after {
     content: '';
-    background-color: $govcy-body;
-    border: solid $govcy-body;
+    background-color: var(--govcy-text-primary);
+    border: solid var(--govcy-border-input);
     border-radius: 50%;
     content: '';
     display: none;
@@ -105,6 +105,7 @@
 
   span {
     &.govcy-hint {
+      color: var(--govcy-text-hint);
       padding-left: 16px;
     }
   }

@@ -31630,7 +31630,7 @@ dl {
 .govcy-radio .govcy-checkbox-input:focus + label::before,
 .govcy-radio .govcy-radio-input:focus + label::before {
   content: "";
-  box-shadow: 0 0 0 4px #ffdd00;
+  box-shadow: 0 0 0 4px var(--govcy-focus-indicator);
   outline: none;
 }
 .govcy-checkbox .govcy-checkbox-input:checked + label::after,
@@ -31645,7 +31645,7 @@ dl {
   content: "";
   cursor: pointer;
   touch-action: manipulation;
-  border: 2px solid #272525;
+  border: 2px solid var(--govcy-border-input);
   height: 44px;
   left: 0;
   position: absolute;
@@ -31657,7 +31657,7 @@ dl {
 .govcy-radio .govcy-checkbox-input + label::after {
   -ms-transform: rotate(45deg);
   -webkit-transform: rotate(45deg);
-  border: solid #272525;
+  border: solid var(--govcy-border-input);
   border-width: 0 5px 5px 0;
   content: "";
   display: none;
@@ -31671,7 +31671,7 @@ dl {
 .govcy-checkbox .govcy-radio-input + label::before,
 .govcy-radio .govcy-radio-input + label::before {
   content: "";
-  border: 2px solid #272525;
+  border: 2px solid var(--govcy-border-input);
   border-radius: 50%;
   height: 44px;
   left: 0;
@@ -31682,8 +31682,8 @@ dl {
 .govcy-checkbox .govcy-radio-input + label::after,
 .govcy-radio .govcy-radio-input + label::after {
   content: "";
-  background-color: #272525;
-  border: solid #272525;
+  background-color: var(--govcy-text-primary);
+  border: solid var(--govcy-border-input);
   border-radius: 50%;
   content: "";
   display: none;
@@ -31695,6 +31695,7 @@ dl {
 }
 .govcy-checkbox span.govcy-hint,
 .govcy-radio span.govcy-hint {
+  color: var(--govcy-text-hint);
   padding-left: 16px;
 }
 
@@ -31712,9 +31713,9 @@ dl {
 }
 
 .govcy-file-upload:focus {
-  border: 3px solid #272525;
+  border: 3px solid var(--govcy-border-input);
   border-radius: 0;
-  box-shadow: 0 0 0 4pt #ffdd00;
+  box-shadow: 0 0 0 4pt var(--govcy-focus-indicator);
   outline: none;
 }
 
