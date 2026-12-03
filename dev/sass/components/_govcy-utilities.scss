@@ -432,7 +432,17 @@ $utilities: map-merge(
       (
         property: color,
         class: govcy-text,
-        values: $govcy-text-colors
+        // Preserve brand utility names separately from semantic body text.
+        values: (
+          'primary': var(--govcy-text-utility-primary),
+          'secondary': var(--govcy-text-utility-secondary),
+          'success': var(--govcy-text-success),
+          'danger': var(--govcy-text-error),
+          'info': var(--govcy-text-info),
+          'body': var(--govcy-text-primary),
+          'dark': var(--govcy-text-primary),
+          'white': var(--govcy-text-button-on-color)
+        )
       ),
 
     // utility: govcy-text-align

@@ -6,6 +6,8 @@
   --govcy-select-arrow: #{$govcy-drop-down-light};
   --govcy-calendar-error-icon: #{govcy-calendar-error-icon(map-get($govcy-theme-light, 'text-error'))};
 
+  @include govcy-typography-theme($govcy-theme-light);
+
   color-scheme: light;
 }
 
@@ -16,6 +18,9 @@
 
   --govcy-select-arrow: #{$govcy-drop-down-dark};
   --govcy-calendar-error-icon: #{govcy-calendar-error-icon(map-get($govcy-theme-dark, 'text-error'))};
+
+  @include govcy-typography-theme($govcy-theme-dark);
+  --bs-secondary-color: var(--govcy-text-secondary);
 
   color-scheme: dark;
 }

@@ -25,7 +25,7 @@ $govcy-headings-margin-bottom: $govcy-default-margin-bottom;
 $govcy-lead-font-size: map-get($govcy-spacers, 5);
 
 //Govcy breadcrumbs
-$breadcrumb-active-color: $govcy-body-color;
+$breadcrumb-active-color: var(--govcy-text-primary);
 
 //Overiding bootstrap leading paragraph styles and spacing
 $lead-font-size: $govcy-lead-font-size;
@@ -49,3 +49,16 @@ $link-hover-color: $govcy-link-hover;
 
 
 
+
+// Keep the Sass colours above for Bootstrap colour calculations.
+// Emit runtime typography colours after Bootstrap through govcy-theme.
+@mixin govcy-typography-theme($theme) {
+  --bs-body-color: var(--govcy-text-primary);
+  --bs-body-color-rgb: #{to-rgb(map-get($theme, 'text-primary'))};
+  --bs-body-bg: var(--govcy-background-page);
+  --bs-body-bg-rgb: #{to-rgb(map-get($theme, 'background-page'))};
+  --bs-link-color: var(--govcy-text-link);
+  --bs-link-color-rgb: #{to-rgb(map-get($theme, 'text-link'))};
+  --bs-link-hover-color: var(--govcy-text-link-hover);
+  --bs-link-hover-color-rgb: #{to-rgb(map-get($theme, 'text-link-hover'))};
+}

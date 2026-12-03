@@ -11,7 +11,7 @@
   }
 
   &__summary {
-    color: $govcy-link;
+    color: var(--govcy-text-link);
     cursor: pointer;
     display: inline-block;
     margin-bottom: 5px;
@@ -24,7 +24,7 @@
 
     &::before {
       -webkit-clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
-      border-color: $govcy-body;
+      border-color: var(--govcy-border-input);
       border-left-color: inherit;
       border-style: solid;
       border-width: 7px 0 7px 12.124px;
@@ -52,13 +52,13 @@
 
     &:focus {
       -webkit-box-shadow:
-        0 -2px $govcy-link-focus,
-        0 4px $govcy-body;
-      background-color: $govcy-link-focus;
+        0 -2px var(--govcy-focus-indicator),
+        0 4px var(--govcy-border-button-focus);
+      background-color: var(--govcy-focus-indicator);
       box-shadow:
-        0 -2px $govcy-link-focus,
-        0 4px $govcy-body;
-      color: $govcy-body;
+        0 -2px var(--govcy-focus-indicator),
+        0 4px var(--govcy-border-button-focus);
+      color: var(--govcy-text-focus);
       outline: none;
       text-decoration: none;
 
@@ -75,7 +75,7 @@
   }
 
   &__text {
-    border-left: 5px solid $govcy-border-standard;
+    border-left: 5px solid var(--govcy-border-standard);
     padding: 20px 0 20px 20px;
   }
   &__text > :last-child {
@@ -83,7 +83,7 @@
   }
   &[open] > .govcy-details__summary::before {
     -webkit-clip-path: polygon(0% 0%, 50% 100%, 100% 0%);
-    border-color: $govcy-body;
+    border-color: var(--govcy-border-input);
     border-style: solid;
     border-top-color: inherit;
     border-width: 12.124px 7px 0;
@@ -92,4 +92,11 @@
     height: 0;
     width: 0;
   }
+}
+
+// Light keeps the original inherited marker colour. In Dark, the reference
+// explicitly colours every marker border, including the visible open/closed edge.
+:root[data-bs-theme='dark'] .govcy-details__summary::before,
+:root[data-bs-theme='dark'] .govcy-details[open] > .govcy-details__summary::before {
+  border-color: var(--govcy-border-input);
 }
