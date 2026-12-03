@@ -4,7 +4,7 @@
 
 // Govcy hint
 .govcy-hint {
-  color: $govcy-hint;
+  color: var(--govcy-text-hint);
   display: block;
   margin-bottom: map-get($govcy-spacers, 3);
 }

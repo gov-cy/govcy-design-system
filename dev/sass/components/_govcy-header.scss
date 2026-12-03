@@ -3,13 +3,13 @@
 // -----------------------------------------------------------------------------
 
 .govcy-header-separator {
-  border-top: 1px solid $govcy-dark-gray;
+  border-top: 1px solid var(--govcy-border-single-line);
 }
 
 // Desktop styles first for header section starts here
 
 .govcy-header {
-  background-color: $govcy-primary;
+  background-color: var(--govcy-background-header);
   margin-bottom: 64px;
 
   .govcy-mobile-menu-only {
@@ -33,7 +33,7 @@
         flex: none;
         width: 1px;
         display: block;
-        background-color: map-get($govcy-brand-colors, 'border-standard');
+        background-color: var(--govcy-border-navigation);
       }
 
       &:after {
@@ -48,7 +48,7 @@
         flex: none;
         width: 1px;
         display: block;
-        background-color: map-get($govcy-brand-colors, 'border-standard');
+        background-color: var(--govcy-border-navigation);
       }
 
       &:last-child {
@@ -103,7 +103,7 @@
     li:focus-within,
     li:focus,
     li:hover {
-      background-color: map-get($govcy-brand-colors, 'main-shade-2');
+      background-color: var(--govcy-background-navigation-hover);
     }
 
     a.govcy-expand-btn i,
@@ -111,7 +111,7 @@
       margin-left: 5px;
 
       //dropdown icon blue
-      content: $govcy-dropdown-icon-blue;
+      content: var(--govcy-header-dropdown-icon-blue);
       width: 0.75rem;
       height: 1.5rem;
     }
@@ -132,7 +132,7 @@
   .govcy-right-menu {
     height: auto;
     position: absolute;
-    background: map-get($govcy-brand-colors, 'main-shade-2');
+    background: var(--govcy-background-navigation-dropdown);
     width: 250px;
     top: 55px;
     left: 0;
@@ -141,16 +141,16 @@
     z-index: 3;
 
     li {
-      border-bottom: 1px solid map-get($govcy-brand-colors, 'border-standard');
+      border-bottom: 1px solid var(--govcy-border-navigation);
     }
 
     li:focus-within,
     li:focus,
     li:hover {
-      background-color: $govcy-primary;
+      background-color: var(--govcy-background-header);
 
       >a {
-        color: $govcy-white;
+        color: var(--govcy-text-header);
       }
     }
   }
@@ -158,9 +158,9 @@
   .govcy-right-menu {
     top: 0;
     left: 110%;
-    -webkit-box-shadow: -5px 6px 5px 0px rgba(0, 0, 0, 0.09);
-    -moz-box-shadow: -5px 6px 5px 0px rgba(0, 0, 0, 0.09);
-    box-shadow: -5px 6px 5px 0px rgba(0, 0, 0, 0.09);
+    -webkit-box-shadow: -5px 6px 5px 0px var(--govcy-shadow-navigation-submenu);
+    -moz-box-shadow: -5px 6px 5px 0px var(--govcy-shadow-navigation-submenu);
+    box-shadow: -5px 6px 5px 0px var(--govcy-shadow-navigation-submenu);
   }
 
   .govcy-dropdown-right:focus-within>.govcy-right-menu,
@@ -186,13 +186,13 @@
     transform: rotate(-90deg);
 
     //dropdown icon white
-    content: $govcy-dropdown-icon-white;
+    content: var(--govcy-header-dropdown-icon-white);
   }
 
   .govcy-header-top-area {
-    background-color: map-get($govcy-brand-colors, 'main-shade-0');
+    background-color: var(--govcy-background-header-user);
     padding: 0.75rem 0;
-    color: $govcy-white;
+    color: var(--govcy-text-header);
 
     .govcy-header-top-area-wrapper {
       display: flex;
@@ -224,7 +224,7 @@
       margin-right: 0.5rem;
 
       a {
-        color: $govcy-white;
+        color: var(--govcy-text-header);
         text-decoration: none;
         font-weight: 600;
       }
@@ -238,12 +238,12 @@
       &:focus {
         i.govcy-signin-icon {
           //govcy sign-in icon black
-          content: $govcy-signIn-icon-black;
+          content: var(--govcy-header-signin-icon-black);
         }
 
         i.govcy-home-icon {
           //govcy home icon black
-          filter: invert(100%);
+          filter: var(--govcy-header-home-focus-filter, invert(100%));
         }
       }
     }
@@ -254,17 +254,17 @@
 
     i.govcy-signin-icon {
       //govcy sign-in icon white
-      content: $govcy-signIn-icon-white;
+      content: var(--govcy-header-signin-icon-white);
     }
 
     i.govcy-home-icon {
       //govcy home icon white
-      content: $govcy-home-icon-white;
+      content: var(--govcy-header-home-icon-white);
     }
   }
 
   .govcy-header-main-area {
-    border-bottom: 4px solid $govcy-secondary;
+    border-bottom: 4px solid var(--govcy-border-brand-accent);
 
     .govcy-main-area-items {
       display: flex;
@@ -287,7 +287,7 @@
 
       .govcy-service-name,
       .govcy-service-name a {
-        color: $govcy-white;
+        color: var(--govcy-text-header);
         flex-grow: 1;
         padding-left: 3px;
         padding-right: 1.5rem;
@@ -303,14 +303,14 @@
         margin-right: calc(1.5rem - 6px);
 
         &:focus {
-          border-color: $govcy-link-focus;
+          border-color: var(--govcy-focus-indicator);
         }
       }
     }
 
     .govcy-dropdown-menu li,
     .govcy-right-menu li {
-      border-top: 1px solid map-get($govcy-brand-colors, 'border-standard');
+      border-top: 1px solid var(--govcy-border-navigation);
       border-bottom: none;
     }
 
@@ -320,7 +320,7 @@
       background: no-repeat calc(100% - 1px) 20px url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAjCAMAAABir5CGAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMC1jMDAwIDc5LjE3MWMyN2ZhYiwgMjAyMi8wOC8xNi0yMjozNTo0MSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI0LjEgKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RTFENzZERjk5NzYwMTFFRDhGOTQ5MkU4OUIzNDdGOUMiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RTFENzZERkE5NzYwMTFFRDhGOTQ5MkU4OUIzNDdGOUMiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpFMUQ3NkRGNzk3NjAxMUVEOEY5NDkyRTg5QjM0N0Y5QyIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpFMUQ3NkRGODk3NjAxMUVEOEY5NDkyRTg5QjM0N0Y5QyIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pvc/qDIAAAAGUExURf///wAAAFXC034AAAAOSURBVHjaYmCgBgAIMAAARgABv9tFKAAAAABJRU5ErkJggg==');
 
       a {
-        color: map-get($govcy-brand-colors, 'outer-space');
+        color: var(--govcy-text-navigation);
       }
 
       >li {
@@ -336,7 +336,7 @@
           text-decoration: none;
 
           >a {
-            color: $govcy-white;
+            color: var(--govcy-text-header);
 
             &.active {
               font-weight: 600;
@@ -353,7 +353,7 @@
           background: transparent;
 
           >a {
-            color: $govcy-primary;
+            color: var(--govcy-text-header-hover);
           }
         }
       }
@@ -372,7 +372,7 @@
       >li:focus-within,
       >li:focus,
       >li:hover {
-        background-color: map-get($govcy-brand-colors, 'main-shade-2');
+        background-color: var(--govcy-background-navigation-hover);
       }
 
       >li.govcy-global-search {
@@ -384,7 +384,7 @@
           background-color: transparent;
 
           >span>a {
-            background-color: map-get($govcy-brand-colors, 'main-shade-2');
+            background-color: var(--govcy-background-navigation-hover);
           }
         }
 
@@ -393,8 +393,8 @@
           background-color: transparent;
 
           >span>a {
-            color: $govcy-primary;
-            background-color: $govcy-focus;
+            color: var(--govcy-text-focus);
+            background-color: var(--govcy-focus-indicator);
             box-shadow: none;
           }
         }
@@ -404,7 +404,7 @@
         margin-left: 5px;
 
         //dropdown icon white
-        content: $govcy-dropdown-icon-white;
+        content: var(--govcy-header-dropdown-icon-white);
       }
 
       >li.govcy-dropdown:focus-within>span>a.govcy-expand-btn i,
@@ -413,14 +413,14 @@
         margin-left: 5px;
 
         //dropdown icon blue
-        content: $govcy-dropdown-icon-blue;
+        content: var(--govcy-header-dropdown-icon-blue);
       }
 
       >li.govcy-dropdown>a.govcy-expand-btn i {
         margin-left: 5px;
 
         //dropdown icon white
-        content: $govcy-dropdown-icon-white;
+        content: var(--govcy-header-dropdown-icon-white);
       }
 
       >li.govcy-dropdown:focus-within>a.govcy-expand-btn i,
@@ -429,7 +429,7 @@
         margin-left: 5px;
 
         //dropdown icon blue
-        content: $govcy-dropdown-icon-blue;
+        content: var(--govcy-header-dropdown-icon-blue);
       }
 
       >li:focus+li>span,
@@ -457,7 +457,7 @@
       padding-right: 0.5625rem !important;
 
       a {
-        background-color: $govcy-white;
+        background-color: var(--govcy-background-page);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -470,64 +470,64 @@
     .govcy-global-search:focus-within span a,
     .govcy-global-search:focus span a,
     .govcy-global-search:hover span a {
-      background-color: $govcy-white;
+      background-color: var(--govcy-background-page);
     }
 
     i.govcy-search-icon,
     .govcy-global-search i.govcy-search-icon,
     .govcy-global-search:hover i.govcy-search-icon {
       //govcy search icon blue
-      content: $govcy-search-icon-blue;
+      content: var(--govcy-header-search-icon-blue);
     }
 
     .govcy-global-search:focus i.govcy-search-icon,
     .govcy-global-search:focus-within i.govcy-search-icon {
       //govcy search icon black
-      content: $govcy-search-icon-black;
+      content: var(--govcy-header-search-icon-black);
     }
 
     .govcy-global-search.open i.govcy-search-icon {
       //govcy close icon blue
-      content: $govcy-close-icon-blue;
+      content: var(--govcy-header-close-icon-blue);
     }
 
     .govcy-global-search.open:focus i.govcy-search-icon,
     .govcy-global-search.open:focus-within i.govcy-search-icon {
       //govcy close icon black
-      content: $govcy-close-icon-black;
+      content: var(--govcy-header-close-icon-black);
     }
 
     i.govcy-contact-icon {
       margin-right: 0.5rem;
 
       //govcy contact icon white
-      content: $govcy-contact-icon-white;
+      content: var(--govcy-header-contact-icon-white);
     }
 
     .govcy-menu-items>li:focus-within>span>a.govcy-menu-item>i.govcy-contact-icon,
     .govcy-menu-items>li:focus>span>a.govcy-menu-item>i.govcy-contact-icon {
       //govcy contact icon black
-      content: $govcy-contact-icon-black !important;
+      content: var(--govcy-header-contact-icon-black) !important;
     }
 
     .govcy-menu-items>li:hover>span>a.govcy-menu-item>i.govcy-contact-icon {
       //govcy contact icon blue
-      content: $govcy-contact-icon-blue;
+      content: var(--govcy-header-contact-icon-blue);
     }
   }
 
   .govcy-header-menu-area {
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-navigation);
     position: relative;
 
     .govcy-mainmenu {
-      background: map-get($govcy-brand-colors, 'main-shade-3');
+      background: var(--govcy-background-navigation);
       display: flex;
       flex-direction: column;
       z-index: 1;
 
       a {
-        color: map-get($govcy-brand-colors, 'outer-space');
+        color: var(--govcy-text-navigation);
         font-size: 1rem;
 
         span {
@@ -541,7 +541,7 @@
       top: 0px;
       position: relative;
       width: 100%;
-      background-color: map-get($govcy-brand-colors, 'main-shade-2');
+      background-color: var(--govcy-background-navigation-dropdown);
       padding: 4rem 0;
       z-index: 2;
       display: none;
@@ -569,12 +569,10 @@
         border: 0;
 
         //govcy search icon white
-        background: $govcy-primary no-repeat center center url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM2MDlfMTE2ODMpIj4KPHBhdGggZD0iTTE2IDE0LjIzMjdMMTEuODkzMSAxMC4xMjUxQzEyLjYxNTcgOS4wNTQ0NSAxMy4wMDEyIDcuNzkyMDIgMTMgNi41MDAzNkMxMyAyLjkxNjM2IDEwLjA4NTEgMCA2LjUwMDM2IDBDMi45MTYzNiAwIDAgMi45MTYzNiAwIDYuNTAwMzZDMCAxMC4wODUxIDIuOTE2MzYgMTMuMDAwNyA2LjUwMDM2IDEzLjAwMDdDNy43OTIwNyAxMy4wMDIzIDkuMDU0NiAxMi42MTY3IDEwLjEyNTEgMTEuODkzOEwxNC4yMzEzIDE2TDE2IDE0LjIzMjdaTTYuNTAwMzYgMTFDNS4zMDcxNSAxMC45OTg4IDQuMTYzMTMgMTAuNTI0MyAzLjMxOTQgOS42ODA2QzIuNDc1NjcgOC44MzY4NyAyLjAwMTE2IDcuNjkyODUgMiA2LjQ5OTY0QzIuMDAxMzUgNS4zMDY0OCAyLjQ3NTkyIDQuMTYyNTggMy4zMTk2MSAzLjMxODg5QzQuMTYzMyAyLjQ3NTIgNS4zMDcyMSAyLjAwMDYyIDYuNTAwMzYgMS45OTkyN0M3LjY5MzUyIDIuMDAwNjIgOC44Mzc0MiAyLjQ3NTIgOS42ODExMSAzLjMxODg5QzEwLjUyNDggNC4xNjI1OCAxMC45OTk0IDUuMzA2NDggMTEuMDAwNyA2LjQ5OTY0QzEwLjk5OTQgNy42OTI3OSAxMC41MjQ4IDguODM2NyA5LjY4MTExIDkuNjgwMzlDOC44Mzc0MiAxMC41MjQxIDcuNjkzNTIgMTAuOTk4NyA2LjUwMDM2IDExWiIgZmlsbD0id2hpdGUiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF8zNjA5XzExNjgzIj4KPHJlY3Qgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=);
+        background: var(--govcy-background-button-primary) no-repeat center center var(--govcy-header-search-icon-white);
 
         &:hover {
-          background-color: map-get($govcy-brand-colors,
-              'button-primary-hover'
-            );
+          background-color: var(--govcy-background-button-primary-hover);
         }
       }
     }
@@ -583,12 +581,12 @@
       margin-right: 0.5rem;
 
       //govcy contact icon grey
-      content: $govcy-contact-icon-grey;
+      content: var(--govcy-header-contact-icon-grey);
     }
 
     a.govcy-menu-item:focus>span>i.govcy-contact-icon {
       //govcy contact icon black
-      content: $govcy-contact-icon-black;
+      content: var(--govcy-header-contact-icon-black);
     }
   }
 }
@@ -619,7 +617,7 @@
 
     .govcy-dropdown-menu {
       li:hover {
-        background-color: transparent !important;
+        background-color: var(--govcy-background-navigation-mobile-dropdown-hover) !important;
       }
     }
 
@@ -627,14 +625,14 @@
       display: block !important;
 
       >span>a {
-        color: $govcy-white !important;
+        color: var(--govcy-text-header) !important;
       }
 
       &.govcy-dropdown>span>a.govcy-expand-btn:before {
         margin-right: 8px;
 
         //mobile Menu Burger icon white
-        content: $govcy-menu-burger-icon-white !important;
+        content: var(--govcy-header-menu-burger-icon-white) !important;
       }
 
       &.open {
@@ -642,7 +640,7 @@
           margin-right: 8px;
 
           //govcy Close icon white
-          content: $govcy-close-icon-white !important;
+          content: var(--govcy-header-close-icon-white) !important;
         }
       }
 
@@ -707,14 +705,14 @@
 
       >li:not(:last-of-type) {
         margin: 0;
-        border-bottom: 1px solid map-get($govcy-brand-colors, 'border-standard');
+        border-bottom: 1px solid var(--govcy-border-navigation);
       }
 
       >li {
         padding: 1rem 0rem;
 
         &:hover {
-          background: transparent !important;
+          background: var(--govcy-background-navigation-mobile-item-hover) !important;
         }
 
         a {
@@ -730,7 +728,7 @@
             font-size: 1.25rem !important;
 
             &:focus {
-              outline: 3px solid $govcy-link-focus;
+              outline: 3px solid var(--govcy-focus-indicator);
             }
           }
         }
@@ -748,7 +746,7 @@
         transform: scaleY(0);
         transform-origin: top;
         overflow: hidden;
-        background: transparent;
+        background: var(--govcy-background-navigation-mobile-submenu);
       }
     }
 
@@ -787,7 +785,7 @@
           a {
             font-size: 1.375rem;
             line-height: 1.392rem;
-            color: $govcy-white;
+            color: var(--govcy-text-header);
           }
         }
       }
@@ -806,14 +804,14 @@
           >span {
             background: none !important;
             padding: 0.5rem !important;
-            color: $govcy-white !important;
+            color: var(--govcy-text-header) !important;
           }
 
           &.open,
           &:focus-within,
           &:focus,
           &:hover {
-            background-color: transparent !important;
+            background-color: var(--govcy-background-navigation-mobile-item-hover) !important;
 
             >span>a {
               background-color: transparent;
@@ -829,7 +827,7 @@
             margin-left: 5px;
 
             //dropdown icon blue
-            content: $govcy-dropdown-icon-blue;
+            content: var(--govcy-header-dropdown-icon-blue);
           }
         }
       }
@@ -841,13 +839,13 @@
         &:focus,
         &:hover {
           a {
-            background-color: transparent !important;
+            background-color: var(--govcy-background-navigation-mobile-item-hover) !important;
           }
         }
 
         &:focus,
         &:focus-within {
-          outline: 3px solid $govcy-link-focus;
+          outline: 3px solid var(--govcy-focus-indicator);
         }
 
         span {
@@ -855,7 +853,7 @@
           border-radius: 0 !important;
 
           a {
-            background-color: transparent;
+            background-color: var(--govcy-background-header-mobile-search-control);
             padding: 0 !important;
           }
         }
@@ -863,13 +861,13 @@
         //Mobile Seach icon
         i.govcy-search-icon {
           //govcy search icon white
-          content: $govcy-search-icon-white !important;
+          content: var(--govcy-header-search-icon-white) !important;
         }
 
         &.open {
           i.govcy-search-icon {
             //govcy close icon white
-            content: $govcy-close-icon-white !important;
+            content: var(--govcy-header-close-icon-white) !important;
           }
         }
       }
@@ -877,7 +875,7 @@
 
     .govcy-header-menu-area {
       .govcy-header-search-area {
-        background-color: map-get($govcy-brand-colors, 'main-shade-3');
+        background-color: var(--govcy-background-navigation);
         padding: 1.5rem 0;
       }
 
@@ -892,12 +890,12 @@
         &.open {
           transform: scaleY(1);
           display: block;
-          border-bottom: 1px solid map-get($govcy-brand-colors, 'border-standard');
+          border-bottom: 1px solid var(--govcy-border-navigation);
         }
 
         .govcy-menu-items {
           transform: scaleY(1);
-          background: map-get($govcy-brand-colors, 'main-shade-3');
+          background: var(--govcy-background-navigation);
           display: block;
           overflow-y: auto;
           padding: 0.5rem 0;
@@ -906,7 +904,7 @@
             background-color: transparent !important;
 
             a {
-              color: map-get($govcy-brand-colors, 'outer-space') !important;
+              color: var(--govcy-text-navigation) !important;
 
               &.open {
                 font-weight: 600;
@@ -928,7 +926,7 @@
 
             &:hover {
               a {
-                color: $govcy-black !important;
+                color: var(--govcy-text-navigation-hover) !important;
               }
             }
           }
@@ -936,11 +934,11 @@
       }
 
       .govcy-header-contact-area {
-        border-top: 1px solid map-get($govcy-brand-colors, 'border-standard');
+        border-top: 1px solid var(--govcy-border-navigation);
       }
 
       ul.govcy-menu-items.govcy-header-language-area.govcy-mobile-menu-only {
-        border-bottom: 1px solid map-get($govcy-brand-colors, 'border-standard');
+        border-bottom: 1px solid var(--govcy-border-navigation);
         display: flex !important;
 
         li {
@@ -953,17 +951,122 @@
     .govcy-dropdown-right {
       .govcy-expand-btn.open i {
         transform: rotate(180deg);
-        content: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iOSIgdmlld0JveD0iMCAwIDEyIDkiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik02IDlMMC44MDM4NDcgMi41MTI0NGUtMDhMMTEuMTk2MiAtOC44MzRlLTA3TDYgOVoiIGZpbGw9IiMzMTU3NkYiLz4KPC9zdmc+Cg==")
+        content: var(--govcy-header-dropdown-icon-blue)
       }
 
       .govcy-expand-btn:not(.open) i,
       .govcy-expand-btn:not(.open) i,
       .govcy-expand-btn:not(.open) i {
         transform: none;
-        content: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iOSIgdmlld0JveD0iMCAwIDEyIDkiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik02IDlMMC44MDM4NDcgMi41MTI0NGUtMDhMMTEuMTk2MiAtOC44MzRlLTA3TDYgOVoiIGZpbGw9IiMzMTU3NkYiLz4KPC9zdmc+Cg==");
+        content: var(--govcy-header-dropdown-icon-blue);
       }
     }
   }
 }
 
 // Mobile styles ends
+// Keep header focus colors readable despite mobile/visited/hover specificity.
+@mixin govcy-header-focus-icons {
+  --govcy-header-dropdown-icon-blue: var(--govcy-header-dropdown-icon-blue-focus);
+  --govcy-header-dropdown-icon-white: var(--govcy-header-dropdown-icon-white-focus);
+  --govcy-header-signin-icon-black: var(--govcy-header-signin-icon-black-focus);
+  --govcy-header-signin-icon-white: var(--govcy-header-signin-icon-white-focus);
+  --govcy-header-home-icon-white: var(--govcy-header-home-icon-white-focus);
+  --govcy-header-search-icon-blue: var(--govcy-header-search-icon-blue-focus);
+  --govcy-header-search-icon-black: var(--govcy-header-search-icon-black-focus);
+  --govcy-header-close-icon-blue: var(--govcy-header-close-icon-blue-focus);
+  --govcy-header-close-icon-black: var(--govcy-header-close-icon-black-focus);
+  --govcy-header-contact-icon-white: var(--govcy-header-contact-icon-white-focus);
+  --govcy-header-contact-icon-black: var(--govcy-header-contact-icon-black-focus);
+  --govcy-header-contact-icon-blue: var(--govcy-header-contact-icon-blue-focus);
+  --govcy-header-search-icon-white: var(--govcy-header-search-icon-white-focus);
+  --govcy-header-contact-icon-grey: var(--govcy-header-contact-icon-grey-focus);
+  --govcy-header-menu-burger-icon-white: var(--govcy-header-menu-burger-icon-white-focus);
+  --govcy-header-close-icon-white: var(--govcy-header-close-icon-white-focus);
+}
+
+@media screen and (max-width: 767px) {
+  .govcy-header .govcy-header-menu-area .govcy-mainmenu {
+    .govcy-dropdown-menu,
+    .govcy-right-menu {
+      --govcy-background-navigation-mobile-item-hover: var(--govcy-background-navigation-mobile-dropdown-hover);
+    }
+    .govcy-menu-items li:hover,
+    .govcy-menu-items li:focus-within,
+    .govcy-menu-items li:focus {
+      background-color: var(--govcy-background-navigation-mobile-item-hover) !important;
+    }
+  }
+}
+
+.govcy-header {
+  a:not(.govcy-logo):focus,
+  a:not(.govcy-logo):focus-visible,
+  .govcy-header-main-area .govcy-menu-items > li > span > a:focus,
+  .govcy-header-main-area .govcy-menu-items > li > a:focus,
+  .govcy-header-main-area .govcy-menu-items > li.govcy-global-search > span > a:focus,
+  .govcy-header-menu-area .govcy-mainmenu .govcy-menu-items li a:focus {
+    @include govcy-header-focus-icons;
+    color: var(--govcy-text-focus) !important;
+    background-color: var(--govcy-focus-indicator) !important;
+  }
+
+  .govcy-header-menu-area .govcy-header-search-area .govcy-btn-search:focus {
+    @include govcy-header-focus-icons;
+    background-color: var(--govcy-focus-indicator);
+    outline: 3px solid var(--govcy-focus-indicator);
+    outline-offset: 2px;
+  }
+}
+
+// Header links have a distinct Dark foreground, including optional link classes.
+:root[data-bs-theme='dark'] .govcy-header {
+  --govcy-text-link: var(--govcy-text-header);
+  --govcy-text-link-hover: var(--govcy-text-header);
+  --govcy-text-link-visited: var(--govcy-text-header);
+  --govcy-text-link-inverse: var(--govcy-text-header);
+  --govcy-text-link-no-visited: var(--govcy-text-header);
+  --govcy-text-sign-out: var(--govcy-text-header);
+  --govcy-header-home-focus-filter: none;
+}
+
+// Complete the reference's mobile search and separator corrections after the
+// mobile overrides. Focus stays dark on yellow, including focused descendants.
+@media screen and (max-width: 767px) {
+  :root[data-bs-theme='dark'] .govcy-header {
+    .govcy-header-main-area .govcy-global-search {
+      &.open span a,
+      &:hover span a,
+      &:focus span a,
+      &:focus-within span a {
+        background-color: var(--govcy-background-page) !important;
+      }
+    }
+
+    .govcy-header-main-area .govcy-menu-items > li.govcy-global-search {
+      // The reference gives this precise menu-item selector its navigation
+      // hover surface; it takes precedence over the generic search surface.
+      &.open > span > a,
+      &:hover > span > a {
+        background-color: var(--govcy-background-navigation-hover) !important;
+      }
+
+      &:focus > span > a,
+      &:focus-within > span > a,
+      > span > a:focus,
+      > span > a:focus-visible {
+        @include govcy-header-focus-icons;
+        background-color: var(--govcy-focus-indicator) !important;
+        color: var(--govcy-text-focus) !important;
+      }
+    }
+
+    .govcy-header-menu-area {
+      .govcy-mainmenu.open,
+      .govcy-header-contact-area,
+      ul.govcy-menu-items.govcy-header-language-area.govcy-mobile-menu-only {
+        border-color: var(--govcy-border-navigation);
+      }
+    }
+  }
+}

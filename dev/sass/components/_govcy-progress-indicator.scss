@@ -21,7 +21,7 @@
 }
 
     .govcy-step-indicator__segment::after {
-        background-color: map-get($govcy-brand-colors, 'button-secondary-hover');
+        background-color: var(--govcy-progress-default);
         content: "";
         display: block;
         height: 0.5rem;
@@ -32,11 +32,11 @@
     }
 
 .govcy-step-indicator__segment--complete::after {
-    background-color: map-get($govcy-brand-colors, 'button-primary-hover');
+    background-color: var(--govcy-progress-completed);
 }
 
 .govcy-step-indicator__segment--current::after {
-    background-color: map-get($govcy-brand-colors, 'link-standard');
+    background-color: var(--govcy-progress-current);
 }
 
 /* Label */
@@ -44,17 +44,17 @@
     padding-left: 0.5rem;
     padding-right: 0.5rem;
     text-align: center;
-    color:map-get($govcy-brand-colors, 'hint');
+    color:var(--govcy-text-hint);
     line-height: 1.1rem;
     margin-top: calc(0.75rem);
 }
 
 .govcy-step-indicator__segment--complete .govcy-step-indicator__label {
-    color: map-get($govcy-brand-colors, 'button-primary-hover');
+    color: var(--govcy-progress-completed);
 }
 
 .govcy-step-indicator__segment--current .govcy-step-indicator__label {
-    color: map-get($govcy-brand-colors, 'link-standard');
+    color: var(--govcy-progress-current);
     font-weight: 700;
 }
 
@@ -66,9 +66,9 @@
     .govcy-step-indicator__current-counter {
         width: 24px;
         height: 24px;
-        border: 1px solid map-get($govcy-brand-colors, 'link-standard');
-        background: map-get($govcy-brand-colors, 'link-standard');
-        color: map-get($govcy-brand-colors, 'white');
+        border: 1px solid var(--govcy-progress-current);
+        background: var(--govcy-progress-current);
+        color: var(--govcy-text-inverse);
         border-radius: 9999px;
         font-weight: 600;
         display: inline-block;
@@ -89,9 +89,9 @@
 
     .govcy-step-indicator__current-counter {
         border-radius: 9999px;
-        border: 1px solid map-get($govcy-brand-colors, 'link-standard');
-        background: map-get($govcy-brand-colors, 'link-standard');
-        color: map-get($govcy-brand-colors, 'white');
+        border: 1px solid var(--govcy-progress-current);
+        background: var(--govcy-progress-current);
+        color: var(--govcy-text-inverse);
         padding: 10px;
         line-height: 19px;
         font-weight: 600;

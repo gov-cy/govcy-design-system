@@ -6,6 +6,8 @@
 
 @mixin govcy-btn-variants($hover-color: var(--govcy-text-button-on-color)) {
   @extend .btn;
+  --bs-btn-box-shadow: var(--govcy-shadow-button);
+  --bs-btn-focus-box-shadow: none;
   margin-bottom: $govcy-default-margin-bottom;
 
   &:not(.disabled):not(:disabled) {

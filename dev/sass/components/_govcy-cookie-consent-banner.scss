@@ -18,3 +18,12 @@
     padding-top: 0;
   }
 }
+// Raised Dark surfaces need lighter links than the page-level link palette.
+// Reuse the surface-state mixin so visited/hover/focus combinations and button
+// anchors retain their established behaviour. Light selectors are unchanged.
+:root[data-bs-theme='dark'] .govcy-cookie-consent-banner {
+  --govcy-surface-link: var(--govcy-text-cookie-link);
+  --govcy-surface-link-hover: var(--govcy-text-cookie-link-hover);
+  --govcy-surface-link-visited: var(--govcy-text-cookie-link-visited);
+  @include govcy-dark-surface-links;
+}

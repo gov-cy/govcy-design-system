@@ -1,3 +1,75 @@
+
+// Resolve link colours at the nearest filled/table surface, including nested
+// surfaces. Button anchors keep their own component colours and disabled states.
+@mixin govcy-dark-surface-links {
+  a:not([class*='govcy-btn']) {
+    color: var(--govcy-surface-link) !important;
+    text-decoration: underline !important;
+
+    &:visited {
+      color: var(--govcy-surface-link-visited) !important;
+    }
+
+    // Preserve the no-visited-state link contract without increasing specificity.
+    &:where(.govcy-link-no-visited-state):visited {
+      color: var(--govcy-surface-link) !important;
+    }
+
+    &:hover {
+      color: var(--govcy-surface-link-hover) !important;
+      text-decoration-thickness: 3px !important;
+    }
+
+    &:active {
+      color: var(--govcy-surface-link) !important;
+    }
+
+    &:focus,
+    &:focus-visible {
+      color: var(--govcy-text-focus) !important;
+      background-color: var(--govcy-focus-indicator) !important;
+      box-shadow: 0 -2px var(--govcy-focus-indicator), 0 3px var(--govcy-border-button-focus) !important;
+      text-decoration: none !important;
+    }
+  }
+}
+
+// Background and border utility colours are resolved by the active GOV.CY theme.
+$govcy-utility-background-colors: (
+  'primary': var(--govcy-background-utility-primary),
+  'secondary': var(--govcy-background-utility-secondary),
+  'success': var(--govcy-background-success),
+  'info': var(--govcy-background-info),
+  'danger': var(--govcy-background-button-danger),
+  'light': var(--govcy-background-footer),
+  'dark': var(--govcy-background-utility-dark),
+  'white': var(--govcy-background-funding-logo),
+  'gray': var(--govcy-background-tag-gray),
+  'blue': var(--govcy-background-tag-default),
+  'sub-menu': var(--govcy-background-header-user),
+  'body': var(--govcy-background-utility-dark),
+  'hint': var(--govcy-text-hint),
+  'outer-space': var(--govcy-background-utility-outer-space),
+  'light-gray': var(--govcy-background-utility-light-gray),
+  'dark-gray': var(--govcy-background-utility-dark-gray),
+  'main-shade-0': var(--govcy-background-utility-main-shade-0),
+  'main-shade-1': var(--govcy-background-utility-main-shade-1),
+  'main-shade-2': var(--govcy-background-navigation-hover),
+  'main-shade-3': var(--govcy-background-footer),
+  'main-shade-4': var(--govcy-background-cookies-banner)
+);
+
+$govcy-utility-border-colors: (
+  'primary': var(--govcy-border-utility-primary),
+  'secondary': var(--govcy-border-utility-secondary),
+  'success': var(--govcy-border-utility-success),
+  'standard': var(--govcy-border-standard),
+  'danger': var(--govcy-border-error),
+  'info': var(--govcy-border-info),
+  'input': var(--govcy-border-input),
+  'transparent': var(--govcy-border-utility-transparent)
+);
+
 // govcy-utilitiy classes
 $utilities: () !default;
 $utilities: map-merge(
@@ -19,7 +91,8 @@ $utilities: map-merge(
         property: border-color,
         class: govcy-br,
         responsive: true,
-        values: $govcy-border-colors
+        // Error summaries share the reference error border with input errors.
+        values: $govcy-utility-border-colors
       ),
 
     // utility: govcy-border-top
@@ -69,7 +142,7 @@ $utilities: map-merge(
         property: border-top-color,
         class: govcy-br-top,
         responsive: true,
-        values: $govcy-border-colors
+        values: $govcy-utility-border-colors
       ),
 
     // utility: govcy-border-right-color
@@ -79,7 +152,7 @@ $utilities: map-merge(
         property: border-right-color,
         class: govcy-br-right,
         responsive: true,
-        values: $govcy-border-colors
+        values: $govcy-utility-border-colors
       ),
 
     // utility: govcy-border-bottom-color
@@ -89,7 +162,7 @@ $utilities: map-merge(
         property: border-bottom-color,
         class: govcy-br-bottom,
         responsive: true,
-        values: $govcy-border-colors
+        values: $govcy-utility-border-colors
       ),
 
     // utility: govcy-border-left-color
@@ -99,7 +172,7 @@ $utilities: map-merge(
         property: border-left-color,
         class: govcy-br-left,
         responsive: true,
-        values: $govcy-border-colors
+        values: $govcy-utility-border-colors
       ),
 
     // utility: govcy-rounded
@@ -386,7 +459,7 @@ $utilities: map-merge(
         responsive: true,
         property: background-color,
         class: govcy-bg,
-        values: $govcy-bg-colors
+        values: $govcy-utility-background-colors
       ),
 
     // utility: govcy-table-background-color
@@ -398,17 +471,15 @@ $utilities: map-merge(
         class: govcy-table,
         // Keep the existing utility importance and responsive generation.
         // Contextual table colours retain the provisional reference values.
-        values: map-merge(
-          $govcy-table-variants,
-          (
-            'primary': var(--govcy-background-table-primary),
-            'success': var(--govcy-background-table-success),
-            'info': var(--govcy-background-table-info),
-            'danger': var(--govcy-background-table-danger),
-            'light': var(--govcy-background-footer),
-            'dark': var(--govcy-background-table-dark)
-          )
-        )
+        values: (
+  'primary': var(--govcy-background-table-primary),
+  'secondary': var(--govcy-background-table-secondary),
+  'success': var(--govcy-background-table-success),
+  'info': var(--govcy-background-table-info),
+  'danger': var(--govcy-background-table-danger),
+  'light': var(--govcy-background-footer),
+  'dark': var(--govcy-background-table-dark)
+)
       ),
 
     // utility: govcy-opacity
@@ -807,3 +878,36 @@ $utilities: map-merge(
   ),
   $utilities
 );
+
+// Pair all filled background utilities with a readable foreground in Dark.
+// Bootstrap generates the same responsive class names and media scopes.
+@each $breakpoint in map-keys($grid-breakpoints) {
+  @include media-breakpoint-up($breakpoint) {
+    $infix: breakpoint-infix($breakpoint, $grid-breakpoints);
+    $surfaces: ();
+
+    @each $name, $value in $govcy-utility-background-colors {
+      $surfaces: append($surfaces, '.govcy-bg#{$infix}-#{$name}', comma);
+    }
+
+    :root[data-bs-theme='dark'] {
+      #{$surfaces} {
+        --govcy-surface-link: var(--govcy-surface-foreground);
+        --govcy-surface-link-hover: var(--govcy-surface-foreground);
+        --govcy-surface-link-visited: var(--govcy-surface-foreground);
+        color: var(--govcy-surface-foreground) !important;
+        @include govcy-dark-surface-links;
+      }
+
+      @each $name, $value in $govcy-utility-background-colors {
+        .govcy-bg#{$infix}-#{$name} {
+          @if index(('danger', 'white', 'gray', 'hint'), $name) {
+            --govcy-surface-foreground: var(--govcy-text-on-light-surface);
+          } @else {
+            --govcy-surface-foreground: var(--govcy-text-on-dark-surface);
+          }
+        }
+      }
+    }
+  }
+}

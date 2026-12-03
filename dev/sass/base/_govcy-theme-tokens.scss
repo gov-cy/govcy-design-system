@@ -2,10 +2,12 @@
 // Source: https://github.com/gov-cy/govcy-frontend-prototype/blob/main/docs/dark-mode/css/govcy.uds.theme.reference.css
 // Retrieved: 2026-12-02.
 // Reference SHA-256: 640e1d048e67d72314671e94956b5007ab1f63766e210f60e440947de8ec9e3c
-// Values intentionally match the reference exactly; shared hex values do not imply shared roles.
+// Semantic mappings follow the reference. Provisional Dark values were revised on 2026-12-03
+// with contrast-tested local values; shared hex values do not imply shared roles.
 // Matching colours reuse $govcy-brand-colors; unmatched values remain explicit.
 // Each map contains 78 semantic tokens and 18 provisional reference tokens.
-// Provisional values retain the reference review notes; they are not approved accessibility decisions.
+// Original provisional review notes are retained for provenance. Dark revisions are
+// locally contrast-tested and still require design ownership review.
 // No theme attribute uses the Light map emitted by govcy-theme.
 
 $govcy-theme-light: (
@@ -132,7 +134,8 @@ $govcy-theme-light: (
 );
 
 $govcy-theme-dark: (
-  // Semantic tokens from the reference.
+
+  // Semantic roles follow the source reference; provisional Dark roles below use the reviewed palette.
   'background-accordion-header': #3b454a,
   'background-button-danger': #ff9494,
   'background-button-danger-hover': #ffb3b3,
@@ -212,45 +215,64 @@ $govcy-theme-dark: (
   'text-primary': map-get($govcy-brand-colors, 'white'),
   'text-secondary': #dddddd,
 
-  // Provisional reference tokens; design review required.
-  // TODO: Dark value provisional: button-success not a distinct Figma semantic token
-  'background-button-success': map-get($govcy-brand-colors, 'success'),
-  // TODO: Dark value provisional: info utility contrast
-  'text-info': map-get($govcy-brand-colors, 'info'),
-  // TODO: Dark value provisional: info border
-  'border-info': map-get($govcy-brand-colors, 'info'),
-  // TODO: Dark value provisional: success utility contrast
-  'text-success': map-get($govcy-brand-colors, 'success'),
-  // TODO: Dark value provisional: header/footer separator
-  'border-single-line': map-get($govcy-brand-colors, 'dark-gray'),
-  // TODO: Fixed text on light tags
+
+
+  // Reviewed Dark success fill; hover has its own existing semantic role.
+  'background-button-success': #147f49,
+
+  // Reviewed light information text for Dark surfaces.
+  'text-info': #b8dce8,
+
+  // Reviewed information border for Dark surfaces.
+  'border-info': #93c5db,
+
+  // Reviewed light success text; also supplies the Dark success-border role.
+  'text-success': #a3e4bb,
+
+  // Reviewed Dark separator; footer Dark separators use border-standard.
+  'border-single-line': #b1b4b6,
+
+  // Retain dark text on gray and yellow tags.
   'text-tag-on-light': map-get($govcy-brand-colors, 'body'),
-  // TODO: Fixed text on dark tags
+
+  // Retain white text on coloured tags and the warning-symbol alias.
   'text-tag-on-dark': map-get($govcy-brand-colors, 'white'),
-  // TODO: Dark value provisional: previous/next month muted date
-  'text-calendar-muted': map-get($govcy-brand-colors, 'main-shade-5'),
-  // TODO: Dark value provisional: table primary contextual background
-  'background-table-primary': #d6dde2,
-  // TODO: Dark value provisional: table success contextual background
-  'background-table-success': #cce2d8,
-  // TODO: Dark value provisional: table info contextual background
-  'background-table-info': #dae5e9,
-  // TODO: Dark value provisional: table danger contextual background
-  'background-table-danger': #f6d7d2,
-  // TODO: Fixed brand utility: mapping needs review
+
+  // Reviewed readable previous/next-month date text in Dark.
+  'text-calendar-muted': #cdd4d8,
+
+  // Reviewed Dark primary contextual fill.
+  'background-table-primary': #2d4556,
+
+  // Reviewed Dark success contextual fill.
+  'background-table-success': #244b37,
+
+  // Reviewed Dark information contextual fill.
+  'background-table-info': #2b4853,
+
+  // Reviewed Dark danger contextual fill.
+  'background-table-danger': #583633,
+
+  // Retain the brand-blue fill with the new white foreground contract.
   'background-utility-primary': map-get($govcy-brand-colors, 'primary'),
-  // TODO: Fixed brand accent utility
-  'background-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
-  // TODO: Brand utility (different from semantic body text); Dark contrast pending
-  'text-utility-primary': map-get($govcy-brand-colors, 'primary'),
-  // TODO: Brand utility (different from semantic secondary text)
-  'text-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
-  // TODO: Brand utility border
-  'border-utility-primary': map-get($govcy-brand-colors, 'primary'),
-  // TODO: Brand utility border
+
+  // Dark amber fill paired with white text.
+  'background-utility-secondary': #744000,
+
+  // Reviewed light brand-blue text; also supplies contextual table links.
+  'text-utility-primary': #b3d6ff,
+
+  // Reviewed light brand-accent text.
+  'text-utility-secondary': #ffd58a,
+
+  // Reviewed light primary border.
+  'border-utility-primary': #85bcff,
+
+  // Retain the brand-accent border.
   'border-utility-secondary': map-get($govcy-brand-colors, 'secondary'),
 
-  // Compatibility role: the reference maps Dark table-dark to background-page.
+
+  // Compatibility role: retain the page-coloured Dark table-dark utility.
   'background-table-dark': map-get($govcy-brand-colors, 'body'),
 );
 
@@ -271,7 +293,8 @@ $govcy-theme-dark: map-merge(
   (
     'text-pagination': map-get($govcy-theme-dark, 'text-link'),
     'text-pagination-hover': map-get($govcy-theme-dark, 'text-link-hover'),
-    'text-pagination-current': map-get($govcy-theme-dark, 'text-link'),
+    // WAVE live-page correction: white on the brand-blue selected page.
+    'text-pagination-current': map-get($govcy-theme-dark, 'text-button-on-color'),
     'background-pagination-current-hover': map-get($govcy-theme-dark, 'background-pagination-hover'),
     'text-pagination-current-hover': map-get($govcy-theme-dark, 'text-link-hover')
   )
@@ -343,10 +366,11 @@ $govcy-theme-light: map-merge($govcy-theme-light, (
 ));
 
 $govcy-theme-dark: map-merge($govcy-theme-dark, (
-  // Preserve the Light darkgreen shade; the explicit Dark CSS rule uses tag-green.
+
   'background-tag-darkgreen': map-get($govcy-theme-dark, 'background-tag-green'),
-  // Provisional: cyan has no reference override; retain its existing colour in both modes.
-  'background-tag-cyan': map-get($govcy-brand-colors, 'info')
+
+  // Use the existing Dark information surface with white tag text.
+  'background-tag-cyan': map-get($govcy-theme-dark, 'background-info')
 ));
 
 
@@ -401,3 +425,149 @@ $govcy-theme-dark: map-merge($govcy-theme-dark, (
   'text-warning-icon': map-get($govcy-theme-dark, 'text-tag-on-dark')
 ));
 
+
+// Header compatibility roles and the reference-unmapped submenu shadow.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  'text-navigation-hover': map-get($govcy-theme-light, 'text-primary'),
+  'background-navigation-mobile-submenu': transparent,
+  'background-navigation-mobile-item-hover': transparent,
+  'background-navigation-mobile-dropdown-hover': transparent,
+  'background-header-mobile-search-control': transparent,
+  // Provisional: the reference provides no approved Dark shadow replacement.
+  'shadow-navigation-submenu': rgba(map-get($govcy-brand-colors, 'black1'), 0.09)
+));
+
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'text-navigation-hover': map-get($govcy-theme-dark, 'text-navigation'),
+  'background-navigation-mobile-submenu': map-get($govcy-theme-dark, 'background-navigation-dropdown'),
+  'background-navigation-mobile-item-hover': map-get($govcy-theme-dark, 'background-navigation-hover'),
+  'background-navigation-mobile-dropdown-hover': map-get($govcy-theme-dark, 'background-header'),
+  'background-header-mobile-search-control': map-get($govcy-theme-dark, 'background-page'),
+
+  // Decorative Dark shadow; the semantic border remains the visible boundary.
+  'shadow-navigation-submenu': rgba(map-get($govcy-brand-colors, 'black1'), 0.40)
+));
+
+
+// Footer borders preserve the Light brand accent and use reference neutral borders in Dark.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'border-footer-top': map-get($govcy-theme-light, 'border-brand-accent'),
+    'border-footer-separator': map-get($govcy-theme-light, 'border-single-line')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'border-footer-top': map-get($govcy-theme-dark, 'border-standard'),
+    'border-footer-separator': map-get($govcy-theme-dark, 'border-standard')
+  )
+);
+
+
+// Alert actions preserve their Light red/brand colors and follow reference Dark link colors.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'text-alert-error-link': map-get($govcy-theme-light, 'text-error'),
+    'text-alert-error-link-hover': map-get($govcy-theme-light, 'text-link-danger-hover'),
+    'text-alert-notification-link': map-get($govcy-theme-light, 'background-header')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'text-alert-error-link': map-get($govcy-theme-dark, 'text-link'),
+    'text-alert-error-link-hover': map-get($govcy-theme-dark, 'text-link-hover'),
+    'text-alert-notification-link': map-get($govcy-theme-dark, 'text-link')
+  )
+);
+
+
+// Provisional share roles: the reference leaves these normal icon/shadow values unmapped.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  'text-share-icon': map-get($govcy-brand-colors, 'dark-gray1'),
+  'shadow-share-toast': rgba(map-get($govcy-brand-colors, 'black1'), 0.15)
+));
+
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  // Reviewed readable normal share-icon foreground; focus uses text-focus.
+  'text-share-icon': #cdd4d8,
+  // Decorative Dark toast shadow; retain the semantic border.
+  'shadow-share-toast': rgba(map-get($govcy-brand-colors, 'black1'), 0.45)
+));
+
+
+// Utility compatibility roles preserve original Light values and explicit reference Dark mappings.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  'background-utility-dark': map-get($govcy-brand-colors, 'body'),
+  'background-utility-light-gray': map-get($govcy-theme-light, 'background-tag-gray'),
+  'background-utility-dark-gray': map-get($govcy-brand-colors, 'dark-gray'),
+  // The explicit reference maps success borders to brand blue in Dark.
+  'border-utility-success': map-get($govcy-brand-colors, 'success'),
+  // Fixed transparent utility contract, independent of theme.
+  'border-utility-transparent': transparent,
+  // Provisional: these legacy utilities have no approved reference mapping.
+  'background-utility-outer-space': map-get($govcy-brand-colors, 'outer-space'),
+  'background-utility-main-shade-0': map-get($govcy-brand-colors, 'main-shade-0'),
+  'background-utility-main-shade-1': map-get($govcy-brand-colors, 'main-shade-1'),
+  'background-table-secondary': papayawhip
+));
+
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'background-utility-dark': map-get($govcy-theme-dark, 'background-page'),
+  'background-utility-light-gray': map-get($govcy-theme-dark, 'background-footer'),
+  'background-utility-dark-gray': map-get($govcy-theme-dark, 'background-page'),
+
+  // Use green success text instead of the prototype brand-blue success border.
+  'border-utility-success': map-get($govcy-theme-dark, 'text-success'),
+
+  // Transparent remains theme-independent.
+  'border-utility-transparent': transparent,
+
+  // Reviewed Dark neutral fill; no approved reference mapping exists.
+  'background-utility-outer-space': #3b3b3b,
+  // Reviewed Dark blue fill.
+  'background-utility-main-shade-0': map-get($govcy-brand-colors, 'button-primary-hover'),
+  // Use the existing Dark panel surface.
+  'background-utility-main-shade-1': map-get($govcy-theme-dark, 'background-footer'),
+  // Reviewed Dark secondary contextual fill.
+  'background-table-secondary': #514326
+));
+
+
+// Inherited Bootstrap colours are bridged into the GOV.CY themes too.
+// Keep the existing Light emphasis/secondary colours. Dark secondary text follows
+// the explicit reference bridge; emphasis follows the semantic primary text.
+// Provisional: Bootstrap's decorative button shadow has no reference mapping.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  'text-emphasis': map-get($govcy-brand-colors, 'black1'),
+  'text-bootstrap-secondary': rgba(map-get($govcy-brand-colors, 'body'), 0.75),
+  'shadow-button': (inset 0 1px 0 rgba(map-get($govcy-brand-colors, 'white'), 0.15), 0 1px 1px rgba(map-get($govcy-brand-colors, 'black1'), 0.075))
+));
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'text-emphasis': map-get($govcy-theme-dark, 'text-primary'),
+  'text-bootstrap-secondary': map-get($govcy-theme-dark, 'text-secondary'),
+  // Keep flat buttons; this shadow variable has no current active consumer.
+  'shadow-button': none
+));
+
+// Dark-only foreground contracts for filled utilities and contextual table links.
+// Keep these in the Dark map so the Light token map remains unchanged.
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'text-on-dark-surface': map-get($govcy-theme-dark, 'text-primary'),
+  'text-on-light-surface': map-get($govcy-brand-colors, 'body'),
+  'text-table-link': map-get($govcy-theme-dark, 'text-utility-primary'),
+  'text-table-link-hover': #d6e8ff,
+  'text-table-link-visited': #e3d2ff
+));
+
+// WAVE live-page correction: normal/visited links on the raised cookie surface.
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'text-cookie-link': map-get($govcy-theme-dark, 'text-utility-primary'),
+  'text-cookie-link-hover': #d6e8ff,
+  'text-cookie-link-visited': #e3d2ff
+));

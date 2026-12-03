@@ -53,6 +53,11 @@ $link-hover-color: $govcy-link-hover;
 // Keep the Sass colours above for Bootstrap colour calculations.
 // Emit runtime typography colours after Bootstrap through govcy-theme.
 @mixin govcy-typography-theme($theme) {
+  --bs-border-color: var(--govcy-border-standard);
+  --bs-secondary-color: var(--govcy-text-bootstrap-secondary);
+  --bs-secondary-color-rgb: #{to-rgb(map-get($theme, 'text-bootstrap-secondary'))};
+  --bs-emphasis-color: var(--govcy-text-emphasis);
+  --bs-emphasis-color-rgb: #{to-rgb(map-get($theme, 'text-emphasis'))};
   --bs-body-color: var(--govcy-text-primary);
   --bs-body-color-rgb: #{to-rgb(map-get($theme, 'text-primary'))};
   --bs-body-bg: var(--govcy-background-page);

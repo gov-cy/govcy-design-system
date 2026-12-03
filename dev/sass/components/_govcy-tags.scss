@@ -3,6 +3,7 @@
 // -----------------------------------------------------------------------------
 
 .govcy-tag {
+  --bs-badge-color: var(--govcy-text-tag-on-dark);
   @extend .badge;
   background-color: var(--govcy-background-tag-default);
   color: var(--govcy-text-tag-on-dark);

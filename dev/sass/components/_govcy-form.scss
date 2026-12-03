@@ -121,3 +121,7 @@
     margin-bottom: $govcy-default-margin-bottom;
   }
 }
+// The reference also covers error messages outside a .govcy-form-control wrapper.
+:root[data-bs-theme='dark'] .govcy-input-error-msg {
+  color: var(--govcy-text-error);
+}

@@ -12,11 +12,11 @@
     margin-right: 0.3125rem;
     margin-bottom: 0.3125rem;
     aspect-ratio: auto !important;
-    color: map-get($govcy-brand-colors, 'dark-gray1');
+    color: var(--govcy-text-share-icon);
   }
 
   a:focus .govcy-share__icon {
-    color: $govcy-body !important;
+    color: var(--govcy-text-focus) !important;
   }
 
   .govcy-share__message {
@@ -28,9 +28,10 @@
     visibility: hidden;
     opacity: 0;
     min-width: 15.625rem;
-    background-color: $govcy-white;
-    border: 1px solid map-get($govcy-brand-colors, 'border-standard');
-    box-shadow: rgba(0, 0, 0, 0.15) 0 8px 16px;
+    background-color: var(--govcy-background-page);
+    color: var(--govcy-text-primary);
+    border: 1px solid var(--govcy-border-standard);
+    box-shadow: var(--govcy-shadow-share-toast) 0 8px 16px;
     box-sizing: border-box;
     text-align: center;
     border-radius: 0.3125rem;

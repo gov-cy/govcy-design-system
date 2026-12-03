@@ -1,16 +1,16 @@
 // Govcy footer starts
 
-// Mobile first styles for header section starts here
+// Mobile first styles for footer section starts here
 
 .govcy-footer {
-  background: map-get($govcy-brand-colors, 'main-shade-3');
+  background: var(--govcy-background-footer);
   padding: 1rem 0;
-  border-top: 4px solid map-get($govcy-brand-colors, 'secondary');
+  border-top: 4px solid var(--govcy-border-footer-top);
   margin-top: 20px;
 
   //Govcy logo
   .govcy-footer-logo {
-    content: $govcy-footer-logo;
+    content: var(--govcy-footer-logo);
   }
 
   //Govcy logo
@@ -29,20 +29,20 @@
       padding-bottom: map-get($govcy-spacers, 2);
 
       a {
-        color: $govcy-black;
+        color: var(--govcy-text-primary);
       }
     }
   }
 
     .govcy-footer-separator {
-      border-top: 1px solid $govcy-dark-gray;
+      border-top: 1px solid var(--govcy-border-footer-separator);
     }
 
     .govcy-footer-column {
       margin-bottom: $govcy-default-margin-bottom;
 
       h3 {
-        border-bottom: 1px solid $govcy-dark-gray;
+        border-bottom: 1px solid var(--govcy-border-footer-separator);
         padding-bottom: 1rem;
         font-weight: 600;
       }
@@ -64,3 +64,30 @@
       margin-top: 40px;
     }
   }
+
+// Match the footer's explicit Dark foreground while keeping keyboard focus readable.
+:root[data-bs-theme='dark'] .govcy-footer {
+  ul li a {
+    &,
+    &:visited {
+      color: var(--govcy-text-primary) !important;
+    }
+    &:focus,
+    &:focus-visible {
+      color: var(--govcy-text-focus) !important;
+      background-color: var(--govcy-focus-indicator) !important;
+    }
+  }
+
+  // Keep the official white artwork on the footer surface, outlined on focus.
+  .govcy-footer-logo:focus {
+    background-color: transparent;
+    outline: 3px solid var(--govcy-focus-indicator);
+    outline-offset: 3px;
+    box-shadow: none;
+  }
+
+  .govcy-eu-logo {
+    background-color: var(--govcy-background-funding-logo);
+  }
+}

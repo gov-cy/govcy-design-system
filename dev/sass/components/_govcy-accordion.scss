@@ -3,6 +3,7 @@
 // -----------------------------------------------------------------------------
 
 .govcy-accordion {
+  --bs-accordion-btn-focus-box-shadow: none;
   --bs-accordion-border-color: var(--govcy-border-accordion);
   --bs-accordion-border-radius: 0rem;
   --bs-accordion-inner-border-radius: 0rem;

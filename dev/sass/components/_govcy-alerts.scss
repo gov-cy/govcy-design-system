@@ -13,13 +13,13 @@
   
   p > a,
   ul li a {
-    color: $govcy-danger;
+    color: var(--govcy-text-alert-error-link);
     display: block;
     font-weight: bold;
     margin-bottom: 5px;
 
     &:hover {
-      color: $govcy-link-danger-hover;
+      color: var(--govcy-text-alert-error-link-hover);
     }
   }
 
@@ -38,14 +38,14 @@
   margin-bottom: $govcy-default-margin-bottom;
 
   .govcy-alert-notification-header {
-    color: $govcy-white;
+    color: var(--govcy-text-button-on-color);
     padding-left: 20px;
   }
 
   .govcy-alert-notification-body {
     p {
       a {
-        color: $govcy-primary;
+        color: var(--govcy-text-alert-notification-link);
         padding-top: 5px;
       }
     }
@@ -54,7 +54,7 @@
 
 //Govcy Alerts-Completed-Notification
 .govcy-alert-completed-notification {
-  color: $govcy-white;
+  color: var(--govcy-text-button-on-color);
   margin-bottom: $govcy-default-margin-bottom;
 
   .govcy-alert-completed-notification-body {
@@ -89,6 +89,47 @@
 .govcy-article-part-warning {
   margin-bottom: $govcy-default-margin-bottom;
   padding: 1.5rem;
-  border-bottom: 1px solid map-get($govcy-brand-colors, 'secondary');
-  background-color: $govcy-light;
+  border-bottom: 1px solid var(--govcy-border-brand-accent);
+  background-color: var(--govcy-background-footer);
+}
+
+// Keep alert actions readable on yellow keyboard focus, including visited links.
+.govcy-alert-error p > a:focus,
+.govcy-alert-error ul li a:focus,
+.govcy-alert-notification .govcy-alert-notification-body p a:focus {
+  color: var(--govcy-text-focus) !important;
+  background-color: var(--govcy-focus-indicator) !important;
+}
+
+// The component's Dark link roles take precedence over generic visited variants.
+:root[data-bs-theme='dark'] {
+  .govcy-alert-error {
+    p > a,
+    ul li a {
+      &,
+      &:visited {
+        color: var(--govcy-text-alert-error-link) !important;
+      }
+      &:hover,
+      &:visited:hover {
+        color: var(--govcy-text-alert-error-link-hover) !important;
+      }
+      &:focus,
+      &:visited:focus {
+        color: var(--govcy-text-focus) !important;
+        background-color: var(--govcy-focus-indicator) !important;
+      }
+    }
+  }
+  .govcy-alert-notification .govcy-alert-notification-body p a {
+    &,
+    &:visited {
+      color: var(--govcy-text-alert-notification-link) !important;
+    }
+    &:focus,
+    &:visited:focus {
+      color: var(--govcy-text-focus) !important;
+      background-color: var(--govcy-focus-indicator) !important;
+    }
+  }
 }
