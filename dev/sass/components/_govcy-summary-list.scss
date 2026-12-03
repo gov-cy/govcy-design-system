@@ -6,7 +6,7 @@
   margin-bottom: $govcy-default-margin-bottom;
 
   &:not(.govcy-summary-list-no-border) .govcy-summary-list-row {
-    border-bottom: 1px solid $govcy-gray;
+    border-bottom: 1px solid var(--govcy-border-summary-list);
   }
 
   .govcy-summary-list-row {
@@ -89,8 +89,8 @@
 
 dl.govcy-summary-list-row-internal,
 tr.govcy-summary-list-row-internal {
-  border-bottom: 1px solid map-get($govcy-brand-colors, 'light-gray');
-  border-color: map-get($govcy-brand-colors, 'light-gray') !important;
+  border-bottom: 1px solid var(--govcy-border-summary-list);
+  border-color: var(--govcy-border-summary-list) !important;
 }
 
 dl:last-child.govcy-summary-list-row-internal {

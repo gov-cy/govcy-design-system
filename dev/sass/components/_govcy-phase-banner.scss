@@ -1,5 +1,5 @@
 // -----------------------------------------------------------------------------
-// This file contains the custom styles for insets.
+// This file contains the custom styles for phase banners.
 // -----------------------------------------------------------------------------
 
 .govcy-phase-banner {
@@ -8,16 +8,17 @@
   align-items: center;
 
   .govcy-tag {
-    background-color: $govcy-primary;
+    background-color: var(--govcy-background-phase-banner-tag);
+    color: var(--govcy-text-tag-on-dark);
     border-radius: 0.25rem;
-    border: 1px solid $govcy-primary;
+    border: 1px solid var(--govcy-foreground-phase-banner-accent);
   }
 
   &.govcy-phase-banner-light {
     .govcy-tag {
-      background-color: $govcy-white;
-      color: $govcy-primary;
-      border-color: $govcy-primary !important;
+      background-color: var(--govcy-background-phase-banner-tag-light);
+      color: var(--govcy-text-phase-banner-tag-light);
+      border-color: var(--govcy-foreground-phase-banner-accent) !important;
     }
   }
 }

@@ -4,20 +4,20 @@
 
 // Create govcy-btn mixin by extending bootstrap .btn class
 
-@mixin govcy-btn-variants {
+@mixin govcy-btn-variants($hover-color: var(--govcy-text-button-on-color)) {
   @extend .btn;
   margin-bottom: $govcy-default-margin-bottom;
 
   &:not(.disabled):not(:disabled) {
     &:hover {
-      color: $govcy-white;
+      color: $hover-color;
     }
 
     &:focus {
-      background-color: $govcy-btn-focus;
-      border: 2px solid;
+      background-color: var(--govcy-focus-indicator);
+      border: 2px solid var(--govcy-border-button-focus);
       box-shadow: none;
-      color: $govcy-body;
+      color: var(--govcy-text-focus);
     }
   }
 }
@@ -42,12 +42,16 @@
 .govcy-btn-primary,
 .govcy-btn-primary:disabled,
 .govcy-btn-primary:visited {
-  @include govcy-btn-variants;
-  background-color: $govcy-primary;
-  color: $govcy-white;
+  @include govcy-btn-variants(var(--govcy-text-button-on-color));
+  // Supply disabled values to Bootstrap for native, class and fieldset states.
+  --bs-btn-disabled-bg: var(--govcy-background-button-primary);
+  --bs-btn-disabled-color: var(--govcy-text-button-on-color);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-primary);
+  color: var(--govcy-text-button-on-color);
 
   &:hover {
-    background-color: $govcy-btn-primary-hover;
+    background-color: var(--govcy-background-button-primary-hover);
   }
 }
 
@@ -56,12 +60,16 @@
 .govcy-btn-secondary,
 .govcy-btn-secondary:disabled,
 .govcy-btn-secondary:visited {
-  @include govcy-btn-variants;
-  background-color: $govcy-btn-secondary;
-  color: $govcy-body !important;
+  @include govcy-btn-variants(var(--govcy-text-button-secondary));
+  // Supply disabled values to Bootstrap for native, class and fieldset states.
+  --bs-btn-disabled-bg: var(--govcy-background-button-secondary);
+  --bs-btn-disabled-color: var(--govcy-text-button-secondary);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-secondary);
+  color: var(--govcy-text-button-secondary) !important;
 
   &:hover {
-    background-color: $govcy-btn-secondary-hover;
+    background-color: var(--govcy-background-button-secondary-hover);
   }
 }
 
@@ -70,26 +78,35 @@
 .govcy-btn-success,
 .govcy-btn-success:disabled,
 .govcy-btn-success:visited {
-  @include govcy-btn-variants;
-  background-color: $govcy-btn-success;
-  color: $govcy-white;
+  @include govcy-btn-variants(var(--govcy-text-button-on-color));
+  // Supply disabled values to Bootstrap for native, class and fieldset states.
+  --bs-btn-disabled-bg: var(--govcy-background-button-success);
+  --bs-btn-disabled-color: var(--govcy-text-button-on-color);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-success);
+  color: var(--govcy-text-button-on-color);
 
   &:hover {
-    background-color: $govcy-btn-success-hover;
+    background-color: var(--govcy-background-button-success-hover);
   }
 }
 
 // create GOVCY Warning button by using govcy-btn mixin
+// Dark danger and secondary hover text stay dark on their pale backgrounds.
 
 .govcy-btn-warning,
 .govcy-btn-warning:disabled,
 .govcy-btn-warning:visited {
-  @include govcy-btn-variants;
-  background-color: $govcy-btn-tirtiary;
-  color: $govcy-white;
+  @include govcy-btn-variants(var(--govcy-text-button-danger));
+  // Supply disabled values to Bootstrap for native, class and fieldset states.
+  --bs-btn-disabled-bg: var(--govcy-background-button-danger);
+  --bs-btn-disabled-color: var(--govcy-text-button-danger);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-danger);
+  color: var(--govcy-text-button-danger);
 
   &:hover {
-    background-color: $govcy-btn-tirtiary-hover;
+    background-color: var(--govcy-background-button-danger-hover);
   }
 }
 

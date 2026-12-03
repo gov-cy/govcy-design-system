@@ -8,11 +8,11 @@
   display: block;
 
   .govcy-character-remaining-counter {
-    color: $govcy-hint;
+    color: var(--govcy-text-hint);
   }
 
   .govcy-character-more-counter {
-    color: $govcy-danger;
+    color: var(--govcy-text-error);
     display: none;
   }
 }

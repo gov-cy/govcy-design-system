@@ -30044,8 +30044,33 @@ textarea.form-control-lg {
   --govcy-text-link-inverse: #ffffff;
   --govcy-text-link-inverse-active: #ffffff;
   --govcy-text-sign-out: #272525;
+  --govcy-border-accordion-focus: #272525;
+  --govcy-background-step-conditional: #ffffff;
+  --govcy-border-step-conditional: #ffffff;
+  --govcy-text-calendar-selected-hover: #272525;
+  --govcy-background-calendar-selected-hover: transparent;
+  --govcy-background-tag-darkgreen: #274e13;
+  --govcy-background-tag-cyan: #487d93;
+  --govcy-background-phase-banner-tag: #31576f;
+  --govcy-background-phase-banner-tag-light: #ffffff;
+  --govcy-text-phase-banner-tag-light: #31576f;
+  --govcy-background-tabs-active: #ffffff;
+  --govcy-border-tabs-active-bottom: #ffffff;
+  --govcy-background-warning-icon: #272525;
+  --govcy-text-warning-icon: #ffffff;
   --govcy-select-arrow: url(data:image/svg+xml;utf8;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBkPSJNNyAxMGw1IDUgNS01SDd6Ii8+PC9zdmc+);
   --govcy-calendar-error-icon: url('data:image/svg+xml,%3csvg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"%3e%3cpath d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="%23d4351c"/%3e%3c/svg%3e');
+  --govcy-date-picker-calendar-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/%3e%3c/svg%3e');
+  --govcy-date-picker-calendar-focus-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-year-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="M11.41 7.41 10 6l-6 6 6 6 1.41-1.41L6.83 12zm8 0L18 6l-6 6 6 6 1.41-1.41L14.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-year-focus-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="M11.41 7.41 10 6l-6 6 6 6 1.41-1.41L6.83 12zm8 0L18 6l-6 6 6 6 1.41-1.41L14.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-year-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="m14 6-1.41 1.41L17.17 12l-4.58 4.59L14 18l6-6zM6 6 4.59 7.41 9.17 12l-4.58 4.59L6 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-year-focus-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="m14 6-1.41 1.41L17.17 12l-4.58 4.59L14 18l6-6zM6 6 4.59 7.41 9.17 12l-4.58 4.59L6 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-month-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-month-focus-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-month-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-month-focus-icon: url('data:image/svg+xml,%3csvg fill="%23000" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-calendar-error-focus-icon: url('data:image/svg+xml,%3csvg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"%3e%3cpath d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="%23d4351c"/%3e%3c/svg%3e');
   --bs-body-color: var(--govcy-text-primary);
   --bs-body-color-rgb: 39, 37, 37;
   --bs-body-bg: var(--govcy-background-page);
@@ -30165,8 +30190,33 @@ textarea.form-control-lg {
   --govcy-text-link-inverse: #b388ff;
   --govcy-text-link-inverse-active: #ffffff;
   --govcy-text-sign-out: #4da3ff;
+  --govcy-border-accordion-focus: #9ca8ae;
+  --govcy-background-step-conditional: #3b454a;
+  --govcy-border-step-conditional: #9ca8ae;
+  --govcy-text-calendar-selected-hover: #ffffff;
+  --govcy-background-calendar-selected-hover: #272525;
+  --govcy-background-tag-darkgreen: #00703c;
+  --govcy-background-tag-cyan: #487d93;
+  --govcy-background-phase-banner-tag: #1d70b8;
+  --govcy-background-phase-banner-tag-light: #1d70b8;
+  --govcy-text-phase-banner-tag-light: #ffffff;
+  --govcy-background-tabs-active: #3b454a;
+  --govcy-border-tabs-active-bottom: #9ca8ae;
+  --govcy-background-warning-icon: #272525;
+  --govcy-text-warning-icon: #ffffff;
   --govcy-select-arrow: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJub25lIiBkPSJNMCAwaDI0djI0SDBWMHoiLz48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTcgMTBsNSA1IDUtNUg3eiIvPjwvc3ZnPg==");
   --govcy-calendar-error-icon: url('data:image/svg+xml,%3csvg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"%3e%3cpath d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="%23ff9494"/%3e%3c/svg%3e');
+  --govcy-date-picker-calendar-icon: url('data:image/svg+xml,%3csvg fill="%23ffffff" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/%3e%3c/svg%3e');
+  --govcy-date-picker-calendar-focus-icon: url('data:image/svg+xml,%3csvg fill="%23272525" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-year-icon: url('data:image/svg+xml,%3csvg fill="%23ffffff" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="M11.41 7.41 10 6l-6 6 6 6 1.41-1.41L6.83 12zm8 0L18 6l-6 6 6 6 1.41-1.41L14.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-year-focus-icon: url('data:image/svg+xml,%3csvg fill="%23272525" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="M11.41 7.41 10 6l-6 6 6 6 1.41-1.41L6.83 12zm8 0L18 6l-6 6 6 6 1.41-1.41L14.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-year-icon: url('data:image/svg+xml,%3csvg fill="%23ffffff" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="m14 6-1.41 1.41L17.17 12l-4.58 4.59L14 18l6-6zM6 6 4.59 7.41 9.17 12l-4.58 4.59L6 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-year-focus-icon: url('data:image/svg+xml,%3csvg fill="%23272525" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"%3e%3cpath d="m14 6-1.41 1.41L17.17 12l-4.58 4.59L14 18l6-6zM6 6 4.59 7.41 9.17 12l-4.58 4.59L6 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-month-icon: url('data:image/svg+xml,%3csvg fill="%23ffffff" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-previous-month-focus-icon: url('data:image/svg+xml,%3csvg fill="%23272525" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-month-icon: url('data:image/svg+xml,%3csvg fill="%23ffffff" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-date-picker-next-month-focus-icon: url('data:image/svg+xml,%3csvg fill="%23272525" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"%3e%3cpath d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/%3e%3c/svg%3e');
+  --govcy-calendar-error-focus-icon: url('data:image/svg+xml,%3csvg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"%3e%3cpath d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="%23272525"/%3e%3c/svg%3e');
   --bs-body-color: var(--govcy-text-primary);
   --bs-body-color-rgb: 255, 255, 255;
   --bs-body-bg: var(--govcy-background-page);
@@ -30524,13 +30574,13 @@ dl {
   border: 2px solid transparent;
 }
 .govcy-btn:not(.disabled):not(:disabled):hover {
-  color: #ffffff;
+  color: var(--govcy-text-button-on-color);
 }
 .govcy-btn:not(.disabled):not(:disabled):focus {
-  background-color: #ffdd00;
-  border: 2px solid;
+  background-color: var(--govcy-focus-indicator);
+  border: 2px solid var(--govcy-border-button-focus);
   box-shadow: none;
-  color: #272525;
+  color: var(--govcy-text-focus);
 }
 .govcy-btn-sm {
   border: 2px solid transparent;
@@ -30543,104 +30593,116 @@ dl {
 .govcy-btn-primary:disabled,
 .govcy-btn-primary:visited {
   margin-bottom: 1.5rem;
-  background-color: #31576f;
-  color: #ffffff;
+  --bs-btn-disabled-bg: var(--govcy-background-button-primary);
+  --bs-btn-disabled-color: var(--govcy-text-button-on-color);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-primary);
+  color: var(--govcy-text-button-on-color);
 }
 .govcy-btn-primary:not(.disabled):not(:disabled):hover,
 .govcy-btn-primary:disabled:not(.disabled):not(:disabled):hover,
 .govcy-btn-primary:visited:not(.disabled):not(:disabled):hover {
-  color: #ffffff;
+  color: var(--govcy-text-button-on-color);
 }
 .govcy-btn-primary:not(.disabled):not(:disabled):focus,
 .govcy-btn-primary:disabled:not(.disabled):not(:disabled):focus,
 .govcy-btn-primary:visited:not(.disabled):not(:disabled):focus {
-  background-color: #ffdd00;
-  border: 2px solid;
+  background-color: var(--govcy-focus-indicator);
+  border: 2px solid var(--govcy-border-button-focus);
   box-shadow: none;
-  color: #272525;
+  color: var(--govcy-text-focus);
 }
 .govcy-btn-primary:hover,
 .govcy-btn-primary:disabled:hover,
 .govcy-btn-primary:visited:hover {
-  background-color: #254355;
+  background-color: var(--govcy-background-button-primary-hover);
 }
 
 .govcy-btn-secondary,
 .govcy-btn-secondary:disabled,
 .govcy-btn-secondary:visited {
   margin-bottom: 1.5rem;
-  background-color: #d0d1d3;
-  color: #272525 !important;
+  --bs-btn-disabled-bg: var(--govcy-background-button-secondary);
+  --bs-btn-disabled-color: var(--govcy-text-button-secondary);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-secondary);
+  color: var(--govcy-text-button-secondary) !important;
 }
 .govcy-btn-secondary:not(.disabled):not(:disabled):hover,
 .govcy-btn-secondary:disabled:not(.disabled):not(:disabled):hover,
 .govcy-btn-secondary:visited:not(.disabled):not(:disabled):hover {
-  color: #ffffff;
+  color: var(--govcy-text-button-secondary);
 }
 .govcy-btn-secondary:not(.disabled):not(:disabled):focus,
 .govcy-btn-secondary:disabled:not(.disabled):not(:disabled):focus,
 .govcy-btn-secondary:visited:not(.disabled):not(:disabled):focus {
-  background-color: #ffdd00;
-  border: 2px solid;
+  background-color: var(--govcy-focus-indicator);
+  border: 2px solid var(--govcy-border-button-focus);
   box-shadow: none;
-  color: #272525;
+  color: var(--govcy-text-focus);
 }
 .govcy-btn-secondary:hover,
 .govcy-btn-secondary:disabled:hover,
 .govcy-btn-secondary:visited:hover {
-  background-color: #a6a8aa;
+  background-color: var(--govcy-background-button-secondary-hover);
 }
 
 .govcy-btn-success,
 .govcy-btn-success:disabled,
 .govcy-btn-success:visited {
   margin-bottom: 1.5rem;
-  background-color: #00703c;
-  color: #ffffff;
+  --bs-btn-disabled-bg: var(--govcy-background-button-success);
+  --bs-btn-disabled-color: var(--govcy-text-button-on-color);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-success);
+  color: var(--govcy-text-button-on-color);
 }
 .govcy-btn-success:not(.disabled):not(:disabled):hover,
 .govcy-btn-success:disabled:not(.disabled):not(:disabled):hover,
 .govcy-btn-success:visited:not(.disabled):not(:disabled):hover {
-  color: #ffffff;
+  color: var(--govcy-text-button-on-color);
 }
 .govcy-btn-success:not(.disabled):not(:disabled):focus,
 .govcy-btn-success:disabled:not(.disabled):not(:disabled):focus,
 .govcy-btn-success:visited:not(.disabled):not(:disabled):focus {
-  background-color: #ffdd00;
-  border: 2px solid;
+  background-color: var(--govcy-focus-indicator);
+  border: 2px solid var(--govcy-border-button-focus);
   box-shadow: none;
-  color: #272525;
+  color: var(--govcy-text-focus);
 }
 .govcy-btn-success:hover,
 .govcy-btn-success:disabled:hover,
 .govcy-btn-success:visited:hover {
-  background-color: #274e13;
+  background-color: var(--govcy-background-button-success-hover);
 }
 
 .govcy-btn-warning,
 .govcy-btn-warning:disabled,
 .govcy-btn-warning:visited {
   margin-bottom: 1.5rem;
-  background-color: #d4351c;
-  color: #ffffff;
+  --bs-btn-disabled-bg: var(--govcy-background-button-danger);
+  --bs-btn-disabled-color: var(--govcy-text-button-danger);
+  --bs-btn-disabled-border-color: transparent;
+  background-color: var(--govcy-background-button-danger);
+  color: var(--govcy-text-button-danger);
 }
 .govcy-btn-warning:not(.disabled):not(:disabled):hover,
 .govcy-btn-warning:disabled:not(.disabled):not(:disabled):hover,
 .govcy-btn-warning:visited:not(.disabled):not(:disabled):hover {
-  color: #ffffff;
+  color: var(--govcy-text-button-danger);
 }
 .govcy-btn-warning:not(.disabled):not(:disabled):focus,
 .govcy-btn-warning:disabled:not(.disabled):not(:disabled):focus,
 .govcy-btn-warning:visited:not(.disabled):not(:disabled):focus {
-  background-color: #ffdd00;
-  border: 2px solid;
+  background-color: var(--govcy-focus-indicator);
+  border: 2px solid var(--govcy-border-button-focus);
   box-shadow: none;
-  color: #272525;
+  color: var(--govcy-text-focus);
 }
 .govcy-btn-warning:hover,
 .govcy-btn-warning:disabled:hover,
 .govcy-btn-warning:visited:hover {
-  background-color: #aa1d13;
+  background-color: var(--govcy-background-button-danger-hover);
 }
 
 .govcy-btn-primary:disabled,
@@ -32130,6 +32192,7 @@ ul li .govcy-link-inverse:visited {
 }
 
 .govcy-accordion {
+  --bs-accordion-border-color: var(--govcy-border-accordion);
   --bs-accordion-border-radius: 0rem;
   --bs-accordion-inner-border-radius: 0rem;
   margin-bottom: 1.5rem;
@@ -32149,15 +32212,15 @@ ul li .govcy-link-inverse:visited {
   transition: none;
   box-shadow: none;
   border: 2px solid transparent !important;
-  background-color: #e6e6e7;
-  color: #272525;
+  background-color: var(--govcy-background-accordion-header);
+  color: var(--govcy-text-primary);
 }
 .govcy-accordion .govcy-accordion-item .govcy-accordion-header .govcy-accordion-button:focus,
 .govcy-accordion .govcy-accordion-item .govcy-accordion-header .govcy-accordion-button:not(.collapsed):focus {
-  background-color: #ffdd00;
+  background-color: var(--govcy-focus-indicator);
   box-shadow: none;
-  color: #272525;
-  border-color: #272525 !important;
+  color: var(--govcy-text-focus);
+  border-color: var(--govcy-border-accordion-focus) !important;
   border: 2px solid;
 }
 .govcy-accordion.govcy-accordion-steps {
@@ -32174,7 +32237,7 @@ ul li .govcy-link-inverse:visited {
   height: 1.5rem;
   position: absolute;
   border: var(--bs-accordion-border-width) solid var(--bs-accordion-border-color);
-  background-color: #e6e6e7;
+  background-color: var(--govcy-background-step-number);
   top: 15px;
   border-radius: 9999px;
   left: -42px;
@@ -32185,8 +32248,8 @@ ul li .govcy-link-inverse:visited {
   justify-content: center;
 }
 .govcy-accordion.govcy-accordion-steps .govcy-accordion-item .govcy-accordion-step.govcy-accordion-step-conditional {
-  background-color: #ffffff;
-  border: var(--bs-accordion-border-width) solid #ffffff;
+  background-color: var(--govcy-background-step-conditional);
+  border: var(--bs-accordion-border-width) solid var(--govcy-border-step-conditional);
 }
 .govcy-accordion.govcy-accordion-steps .govcy-accordion-item:not(:last-child):after {
   content: "";
@@ -32194,16 +32257,24 @@ ul li .govcy-link-inverse:visited {
   z-index: 2;
   width: 0;
   height: calc(100% + 1rem);
-  border-left: solid 1px #b1b4b6;
+  border-left: solid 1px var(--govcy-border-step-connector);
   left: -30px;
   top: 15px;
+}
+
+:root[data-bs-theme=dark] .govcy-accordion .govcy-accordion-item .govcy-accordion-header .govcy-accordion-button::after,
+:root[data-bs-theme=dark] .govcy-accordion .govcy-accordion-item .govcy-accordion-header .govcy-accordion-button:not(.collapsed)::after {
+  background-image: none;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5L8 11L14 5'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5L8 11L14 5'/%3E%3C/svg%3E") center/contain no-repeat;
 }
 
 a.govcy-back-link, .govcy-back-link.govcy-link, .govcy-back-link.govcy-link-no-visited-state, .govcy-back-link.govcy-link-inverse {
   margin-bottom: 1.5rem;
   position: relative;
   display: inline-block;
-  color: #272525;
+  color: var(--govcy-text-primary);
 }
 a.govcy-back-link:before, .govcy-back-link.govcy-link:before, .govcy-back-link.govcy-link-no-visited-state:before, .govcy-back-link.govcy-link-inverse:before {
   position: relative;
@@ -32212,7 +32283,24 @@ a.govcy-back-link:before, .govcy-back-link.govcy-link:before, .govcy-back-link.g
   content: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOCIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDggMTUiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik03IDFMMSA3LjVMNyAxNCIgc3Ryb2tlPSIjMjcyNTI1IiBzdHJva2Utd2lkdGg9IjAuOTI4NTcxIi8+Cjwvc3ZnPgo=");
 }
 a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link.govcy-link-no-visited-state:visited, .govcy-back-link.govcy-link-inverse:visited {
-  color: #272525;
+  color: var(--govcy-text-primary);
+}
+
+:root[data-bs-theme=dark] a.govcy-back-link, :root[data-bs-theme=dark] .govcy-back-link.govcy-link, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-no-visited-state, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-inverse, :root[data-bs-theme=dark] a.govcy-back-link:visited {
+  color: var(--govcy-text-primary) !important;
+}
+:root[data-bs-theme=dark] a.govcy-back-link::before, :root[data-bs-theme=dark] .govcy-back-link.govcy-link::before, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-no-visited-state::before, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-inverse::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  background: currentColor;
+  -webkit-mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M7 1L1 7.5L7 14" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center/contain no-repeat;
+  mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M7 1L1 7.5L7 14" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center/contain no-repeat;
+}
+:root[data-bs-theme=dark] a.govcy-back-link:focus, :root[data-bs-theme=dark] .govcy-back-link.govcy-link:focus, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-no-visited-state:focus, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-inverse:focus, :root[data-bs-theme=dark] a.govcy-back-link:focus-visible, :root[data-bs-theme=dark] .govcy-back-link.govcy-link:focus-visible, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-no-visited-state:focus-visible, :root[data-bs-theme=dark] .govcy-back-link.govcy-link-inverse:focus-visible {
+  color: var(--govcy-text-focus) !important;
+  background-color: var(--govcy-focus-indicator) !important;
 }
 
 .govcy-breadcrumb {
@@ -32228,7 +32316,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 }
 .govcy-breadcrumb .govcy-breadcrumb-item .govcy-breadcrumb-link,
 .govcy-breadcrumb .govcy-breadcrumb-item .govcy-breadcrumb-link:visited {
-  color: #272525;
+  color: var(--govcy-text-primary);
 }
 @media (max-width: 575.98px) {
   .govcy-breadcrumb.govcy-breadcrumbs-collapse-on-mobile .govcy-breadcrumb-item {
@@ -32240,8 +32328,33 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   }
 }
 
+:root[data-bs-theme=dark] .govcy-breadcrumb {
+  --bs-breadcrumb-item-active-color: var(--govcy-text-primary);
+  --bs-breadcrumb-divider-color: var(--govcy-text-primary);
+}
+:root[data-bs-theme=dark] .govcy-breadcrumb .govcy-breadcrumb-item .govcy-breadcrumb-link,
+:root[data-bs-theme=dark] .govcy-breadcrumb .govcy-breadcrumb-item .govcy-breadcrumb-link:visited {
+  color: var(--govcy-text-primary) !important;
+}
+:root[data-bs-theme=dark] .govcy-breadcrumb .govcy-breadcrumb-item .govcy-breadcrumb-link:focus,
+:root[data-bs-theme=dark] .govcy-breadcrumb .govcy-breadcrumb-item .govcy-breadcrumb-link:focus-visible {
+  color: var(--govcy-text-focus) !important;
+  background-color: var(--govcy-focus-indicator) !important;
+}
+:root[data-bs-theme=dark] .govcy-breadcrumb .govcy-breadcrumb-item + .govcy-breadcrumb-item::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  padding-top: 0;
+  margin-top: 0.2rem;
+  background-color: var(--govcy-text-primary);
+  -webkit-mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M1 14L7 7.5L1 1" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center/contain no-repeat;
+  mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M1 14L7 7.5L1 1" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center/contain no-repeat;
+}
+
 .govcy-inset-text {
-  border-left: 4px solid #bbbcbf;
+  border-left: 4px solid var(--govcy-border-standard);
   padding-left: 1rem;
 }
 
@@ -32250,10 +32363,10 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   display: block;
 }
 .govcy-character-count .govcy-character-remaining-counter {
-  color: #6d6e70;
+  color: var(--govcy-text-hint);
 }
 .govcy-character-count .govcy-character-more-counter {
-  color: #d4351c;
+  color: var(--govcy-text-error);
   display: none;
 }
 
@@ -32273,8 +32386,8 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 .govcy-date-picker .govcy-date-picker__calendar__previous-year:not([disabled]):hover,
 .govcy-date-picker .govcy-date-picker__calendar__year-selection:not([disabled]):hover,
 .govcy-date-picker .govcy-date-picker__calendar__year:not([disabled]):hover {
-  outline: 2px solid #1d70b8 !important;
-  background-color: #ffffff;
+  outline: 2px solid var(--govcy-border-calendar-hover) !important;
+  background-color: var(--govcy-background-calendar-hover);
   outline-offset: -2px;
   position: relative;
   z-index: 100;
@@ -32290,19 +32403,23 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 .govcy-date-picker .govcy-date-picker__calendar__previous-year:not([disabled]):focus,
 .govcy-date-picker .govcy-date-picker__calendar__year-selection:not([disabled]):focus,
 .govcy-date-picker .govcy-date-picker__calendar__year:not([disabled]):focus {
-  outline: 2px solid #ffdd00;
+  --govcy-date-picker-previous-year-icon: var(--govcy-date-picker-previous-year-focus-icon);
+  --govcy-date-picker-next-year-icon: var(--govcy-date-picker-next-year-focus-icon);
+  --govcy-date-picker-previous-month-icon: var(--govcy-date-picker-previous-month-focus-icon);
+  --govcy-date-picker-next-month-icon: var(--govcy-date-picker-next-month-focus-icon);
+  outline: 2px solid var(--govcy-focus-indicator);
   outline-offset: -2px;
-  background-color: #ffdd00;
-  color: #272525;
+  background-color: var(--govcy-focus-indicator);
+  color: var(--govcy-text-focus);
 }
 .govcy-date-picker .govcy-date-picker__calendar__date--current-month:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__year-selection:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__month-selection:not([disabled]) {
-  color: #272525;
+  color: var(--govcy-text-primary);
 }
 .govcy-date-picker .govcy-date-picker__button {
   border: 0;
-  background-image: url("data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIwIDNoLTFWMWgtMnYySDdWMUg1djJINGMtMS4xIDAtMiAuOS0yIDJ2MTZjMCAxLjEuOSAyIDIgMmgxNmMxLjEgMCAyLS45IDItMlY1YzAtMS4xLS45LTItMi0yem0wIDE4SDRWOGgxNnYxM3oiLz48L3N2Zz4="), linear-gradient(transparent, transparent);
+  background-image: var(--govcy-date-picker-calendar-icon), linear-gradient(transparent, transparent);
   background-repeat: no-repeat;
   align-self: stretch;
   background-color: transparent;
@@ -32312,25 +32429,27 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 }
 .govcy-date-picker.govcy-date-picker--active .govcy-date-picker__button:not([disabled]),
 .govcy-date-picker .govcy-date-picker__button:not([disabled]):focus {
-  border: 4px solid #ffdd00;
-  background-color: #ffdd00;
+  --govcy-date-picker-calendar-icon: var(--govcy-date-picker-calendar-focus-icon);
+  --govcy-calendar-error-icon: var(--govcy-calendar-error-focus-icon);
+  border: 4px solid var(--govcy-focus-indicator);
+  background-color: var(--govcy-focus-indicator);
 }
 .govcy-date-picker .govcy-text-input-error ~ .govcy-date-picker__button {
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAyOCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTI0LjY2NiAzLjAwMDE2SDIzLjMzMjdWMC4zMzM0OTZIMjAuNjY2VjMuMDAwMTZINy4zMzI2OFYwLjMzMzQ5Nkg0LjY2NjAyVjMuMDAwMTZIMy4zMzI2OEMxLjg2NjAyIDMuMDAwMTYgMC42NjYwMTYgNC4yMDAxNiAwLjY2NjAxNiA1LjY2NjgzVjI3LjAwMDJDMC42NjYwMTYgMjguNDY2OCAxLjg2NjAyIDI5LjY2NjggMy4zMzI2OCAyOS42NjY4SDI0LjY2NkMyNi4xMzI3IDI5LjY2NjggMjcuMzMyNyAyOC40NjY4IDI3LjMzMjcgMjcuMDAwMlY1LjY2NjgzQzI3LjMzMjcgNC4yMDAxNiAyNi4xMzI3IDMuMDAwMTYgMjQuNjY2IDMuMDAwMTZaTTI0LjY2NiAyNy4wMDAySDMuMzMyNjhWOS42NjY4M0gyNC42NjZWMjcuMDAwMloiIGZpbGw9IiNENDM1MUMiLz4KPC9zdmc+Cg=="), linear-gradient(transparent, transparent);
+  background-image: var(--govcy-calendar-error-icon), linear-gradient(transparent, transparent);
 }
 .govcy-date-picker .govcy-date-picker__button:focus {
-  background-color: #ebf1f3;
+  background-color: var(--govcy-background-calendar);
   outline: none;
 }
 .govcy-date-picker .govcy-date-picker__calendar {
-  background-color: #ebf1f3;
+  background-color: var(--govcy-background-calendar);
   left: auto;
   max-width: 20rem;
   position: absolute;
   right: 0;
   width: 100%;
   z-index: 100;
-  border: 1px solid #bbbcbf;
+  border: 1px solid var(--govcy-border-calendar);
 }
 .govcy-date-picker .govcy-date-picker__calendar__row {
   display: flex !important;
@@ -32356,7 +32475,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 }
 .govcy-date-picker .govcy-date-picker__calendar__date--next-month:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__date--previous-month:not([disabled]) {
-  color: #5D5D52;
+  color: var(--govcy-text-calendar-muted);
 }
 .govcy-date-picker .govcy-date-picker__button:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__date:not([disabled]),
@@ -32381,7 +32500,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 .govcy-date-picker .govcy-date-picker__calendar__next-year-chunk,
 .govcy-date-picker .govcy-date-picker__calendar__previous-year-chunk,
 .govcy-date-picker .govcy-date-picker__calendar__year {
-  background-color: #ebf1f3;
+  background-color: var(--govcy-background-calendar);
   border: 0;
   width: 100%;
 }
@@ -32389,14 +32508,14 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   padding: 10px 0;
 }
 .govcy-date-picker .govcy-date-picker__calendar__date--focused {
-  outline: 2px solid #1d70b8;
-  background-color: #ffffff;
+  outline: 2px solid var(--govcy-border-calendar-hover);
+  background-color: var(--govcy-background-calendar-hover);
   outline-offset: -2px;
   position: relative;
   z-index: 100;
 }
 .govcy-date-picker .govcy-date-picker__calendar__cell {
-  background-color: #ebf1f3;
+  background-color: var(--govcy-background-calendar);
   flex: 1;
 }
 .govcy-date-picker .govcy-date-picker__calendar__month-label {
@@ -32404,21 +32523,21 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   text-align: center;
 }
 .govcy-date-picker .govcy-date-picker__calendar__previous-year:not([disabled]) {
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMTEuNDEgNy40MSAxMCA2bC02IDYgNiA2IDEuNDEtMS40MUw2LjgzIDEyem04IDBMMTggNmwtNiA2IDYgNiAxLjQxLTEuNDFMMTQuODMgMTJ6Ii8+PC9zdmc+"), linear-gradient(transparent, transparent);
+  background-image: var(--govcy-date-picker-previous-year-icon), linear-gradient(transparent, transparent);
   background-repeat: no-repeat;
 }
 .govcy-date-picker .govcy-date-picker__calendar__next-year:not([disabled]) {
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJtMTQgNi0xLjQxIDEuNDFMMTcuMTcgMTJsLTQuNTggNC41OUwxNCAxOGw2LTZ6TTYgNiA0LjU5IDcuNDEgOS4xNyAxMmwtNC41OCA0LjU5TDYgMThsNi02eiIvPjwvc3ZnPg=="), linear-gradient(transparent, transparent);
+  background-image: var(--govcy-date-picker-next-year-icon), linear-gradient(transparent, transparent);
   background-repeat: no-repeat;
 }
 .govcy-date-picker .govcy-date-picker__calendar__previous-year-chunk:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__previous-month:not([disabled]) {
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTUuNDEgNy40MSAxNCA2bC02IDYgNiA2IDEuNDEtMS40MUwxMC44MyAxMnoiLz48L3N2Zz4="), linear-gradient(transparent, transparent);
+  background-image: var(--govcy-date-picker-previous-month-icon), linear-gradient(transparent, transparent);
   background-repeat: no-repeat;
 }
 .govcy-date-picker .govcy-date-picker__calendar__next-year-chunk:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__next-month:not([disabled]) {
-  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTAgNiA4LjU5IDcuNDEgMTMuMTcgMTJsLTQuNTggNC41OUwxMCAxOGw2LTZ6Ii8+PC9zdmc+"), linear-gradient(transparent, transparent);
+  background-image: var(--govcy-date-picker-next-month-icon), linear-gradient(transparent, transparent);
   background-repeat: no-repeat;
 }
 .govcy-date-picker .govcy-date-picker__calendar__next-month,
@@ -32435,7 +32554,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 .govcy-date-picker .govcy-date-picker__calendar__next-year,
 .govcy-date-picker .govcy-date-picker__calendar__previous-month,
 .govcy-date-picker .govcy-date-picker__calendar__previous-year {
-  background-color: #ebf1f3;
+  background-color: var(--govcy-background-calendar);
   border: 0;
   width: 100%;
 }
@@ -32445,7 +32564,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   height: 100%;
   padding: 8px 4px;
   width: auto;
-  background-color: #ebf1f3;
+  background-color: var(--govcy-background-calendar);
   border: 0;
 }
 .govcy-date-picker .govcy-date-picker__calendar__month,
@@ -32455,19 +32574,19 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 .govcy-date-picker .govcy-date-picker__calendar__year--selected:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__month--selected:not([disabled]),
 .govcy-date-picker .govcy-date-picker__calendar__date--selected:not([disabled]) {
-  background-color: #1d70b8;
-  color: #ffffff;
+  background-color: var(--govcy-background-calendar-selected);
+  color: var(--govcy-text-calendar-selected);
 }
 .govcy-date-picker .govcy-date-picker__calendar__year--selected:not([disabled]):hover,
 .govcy-date-picker .govcy-date-picker__calendar__month--selected:not([disabled]):hover,
 .govcy-date-picker .govcy-date-picker__calendar__date--selected:not([disabled]):hover {
-  background-color: transparent;
-  color: #272525;
+  background-color: var(--govcy-background-calendar-selected-hover);
+  color: var(--govcy-text-calendar-selected-hover);
 }
 .govcy-date-picker .govcy-date-picker__calendar__year--focused,
 .govcy-date-picker .govcy-date-picker__calendar__month--focused {
-  outline: 2px solid #1d70b8;
-  background-color: #ffffff;
+  outline: 2px solid var(--govcy-border-calendar-hover);
+  background-color: var(--govcy-background-calendar-hover);
   outline-offset: -2px;
   position: relative;
   z-index: 100;
@@ -32480,50 +32599,67 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   padding: 40px 0;
 }
 
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__date:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__month-selection:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__year-selection:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__month:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__year:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__next-month:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__previous-month:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__next-year:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__previous-year:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__next-year-chunk:not([disabled]):focus,
+:root[data-bs-theme=dark] .govcy-date-picker .govcy-date-picker__calendar__previous-year-chunk:not([disabled]):focus {
+  outline: 2px solid var(--govcy-focus-indicator) !important;
+  background-color: var(--govcy-focus-indicator);
+  color: var(--govcy-text-focus);
+}
+
 .govcy-tag {
-  background-color: #1d70b8;
+  background-color: var(--govcy-background-tag-default);
+  color: var(--govcy-text-tag-on-dark);
   font-weight: bold;
 }
 
 .govcy-tag-gray {
-  background-color: #e6e6e7;
+  background-color: var(--govcy-background-tag-gray);
 }
 
 .govcy-tag-green {
-  background-color: #00703c;
+  background-color: var(--govcy-background-tag-green);
 }
 
 .govcy-tag-darkgreen {
-  background-color: #274e13;
+  background-color: var(--govcy-background-tag-darkgreen);
 }
 
 .govcy-tag-purple {
-  background-color: #4c2c92;
+  background-color: var(--govcy-background-tag-purple);
 }
 
 .govcy-tag-yellow {
-  background-color: #ffdd00;
+  background-color: var(--govcy-background-tag-yellow);
 }
 
 .govcy-tag-cyan {
-  background-color: #487d93;
+  background-color: var(--govcy-background-tag-cyan);
 }
 
 .govcy-tag-red {
-  background-color: #aa1d13;
+  background-color: var(--govcy-background-tag-red);
 }
 
 .govcy-tag-blue {
-  background-color: #2e5268;
+  background-color: var(--govcy-background-tag-blue);
 }
 
 .govcy-tag-orange {
-  background-color: #d4351c;
+  background-color: var(--govcy-background-tag-orange);
 }
 
 .govcy-tag-gray,
 .govcy-tag-yellow {
-  color: #272525;
+  color: var(--govcy-text-tag-on-light);
 }
 
 .govcy-phase-banner {
@@ -32532,14 +32668,15 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   align-items: center;
 }
 .govcy-phase-banner .govcy-tag {
-  background-color: #31576f;
+  background-color: var(--govcy-background-phase-banner-tag);
+  color: var(--govcy-text-tag-on-dark);
   border-radius: 0.25rem;
-  border: 1px solid #31576f;
+  border: 1px solid var(--govcy-foreground-phase-banner-accent);
 }
 .govcy-phase-banner.govcy-phase-banner-light .govcy-tag {
-  background-color: #ffffff;
-  color: #31576f;
-  border-color: #31576f !important;
+  background-color: var(--govcy-background-phase-banner-tag-light);
+  color: var(--govcy-text-phase-banner-tag-light);
+  border-color: var(--govcy-foreground-phase-banner-accent) !important;
 }
 
 .govcy-tabs {
@@ -32548,7 +32685,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   align-items: center;
   padding-left: 0;
   list-style: none;
-  border-bottom: 1px solid #dee2e6;
+  border-bottom: 1px solid var(--govcy-border-tabs);
   margin-bottom: 0;
 }
 .govcy-tabs .govcy-tab-item .govcy-tab-link {
@@ -32559,29 +32696,29 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   padding: 0.65rem 1rem;
   margin: 0.24rem 0.24rem 0.24rem 0;
   text-decoration: underline;
-  background-color: #e6e6e7;
+  background-color: var(--govcy-background-tabs-inactive);
   outline: none !important;
-  color: #272525;
+  color: var(--govcy-text-primary);
 }
 .govcy-tabs .govcy-tab-item .govcy-tab-link.active {
-  color: #272525;
+  color: var(--govcy-text-primary);
   font-weight: 600;
   text-decoration: none;
-  background-color: #ffffff;
-  border-color: #dee2e6 #dee2e6 #ffffff;
+  background-color: var(--govcy-background-tabs-active);
+  border-color: var(--govcy-border-tabs) var(--govcy-border-tabs) var(--govcy-border-tabs-active-bottom);
   padding: 1rem 1.5rem;
   margin: 0 0.24rem -1px 0;
 }
 .govcy-tabs .govcy-tab-item .govcy-tab-link:focus, .govcy-tabs .govcy-tab-item .govcy-tab-link.active:focus {
-  background-color: #ffdd00;
+  background-color: var(--govcy-focus-indicator);
   box-shadow: none;
-  color: #272525;
+  color: var(--govcy-text-focus);
 }
 
 .govcy-tab-content {
-  border-left: 1px solid #dee2e6;
-  border-right: 1px solid #dee2e6;
-  border-bottom: 1px solid #dee2e6;
+  border-left: 1px solid var(--govcy-border-tabs);
+  border-right: 1px solid var(--govcy-border-tabs);
+  border-bottom: 1px solid var(--govcy-border-tabs);
   margin-bottom: 1.5rem;
 }
 .govcy-tab-content .govcy-tab-pane {
@@ -32598,7 +32735,7 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
   margin-bottom: 1.5rem;
 }
 .govcy-summary-list:not(.govcy-summary-list-no-border) .govcy-summary-list-row {
-  border-bottom: 1px solid #e6e6e7;
+  border-bottom: 1px solid var(--govcy-border-summary-list);
 }
 .govcy-summary-list .govcy-summary-list-row {
   display: flex;
@@ -32668,8 +32805,8 @@ a.govcy-back-link:visited, .govcy-back-link.govcy-link:visited, .govcy-back-link
 
 dl.govcy-summary-list-row-internal,
 tr.govcy-summary-list-row-internal {
-  border-bottom: 1px solid #e6e6e7;
-  border-color: #e6e6e7 !important;
+  border-bottom: 1px solid var(--govcy-border-summary-list);
+  border-color: var(--govcy-border-summary-list) !important;
 }
 
 dl:last-child.govcy-summary-list-row-internal {
@@ -32686,31 +32823,31 @@ dl:last-child.govcy-summary-list-row-internal {
   display: inline-block;
   min-width: 35px;
   min-height: 35px;
-  border: 3px solid #272525;
-  background-color: #272525;
+  border: 3px solid var(--govcy-border-input);
+  background-color: var(--govcy-background-warning-icon);
   border-radius: 9999px;
-  color: #ffffff;
+  color: var(--govcy-text-warning-icon);
   font-size: 24px;
   line-height: 29px;
   text-align: center;
   margin-right: 1rem;
 }
 .govcy-warning-text .govcy-warning-text-message {
-  color: #272525;
+  color: var(--govcy-text-primary);
   font-weight: bold;
 }
 
 hr.govcy-line {
   margin: 0;
   border: 0;
-  border-bottom: 1px solid #272525 !important;
+  border-bottom: 1px solid var(--govcy-border-input) !important;
   padding-top: 1.25rem !important;
   margin-bottom: 1.25rem !important;
 }
 hr.govcy-line-no-bottom {
   margin: 0;
   border: 0;
-  border-bottom: 1px solid #272525 !important;
+  border-bottom: 1px solid var(--govcy-border-input) !important;
   padding-top: 1.25rem !important;
 }
 
@@ -32726,7 +32863,7 @@ hr.govcy-line-no-bottom {
   z-index: 9999999999;
   box-sizing: border-box;
   width: 100%;
-  background-color: #f5f8f9;
+  background-color: var(--govcy-background-cookies-banner);
   padding: 2rem 0;
 }
 .govcy-cookie-consent-banner a, .govcy-cookie-consent-banner .govcy-link, .govcy-cookie-consent-banner .govcy-link-no-visited-state, .govcy-cookie-consent-banner .govcy-link-inverse {

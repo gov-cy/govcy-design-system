@@ -8,7 +8,7 @@
   align-items: center;
   padding-left: 0;
   list-style: none;
-  border-bottom: 1px solid map-get($govcy-brand-colors, 'light-gray1');
+  border-bottom: 1px solid var(--govcy-border-tabs);
   margin-bottom: 0;
 
   .govcy-tab-item {
@@ -20,25 +20,25 @@
       padding: 0.65rem 1rem;
       margin: 0.24rem 0.24rem 0.24rem 0;
       text-decoration: underline;
-      background-color: map-get($govcy-brand-colors, 'light-gray');
+      background-color: var(--govcy-background-tabs-inactive);
       outline: none !important;
-      color: $govcy-body;
+      color: var(--govcy-text-primary);
 
       &.active {
-        color: $govcy-body;
+        color: var(--govcy-text-primary);
         font-weight: 600;
         text-decoration: none;
-        background-color: map-get($govcy-brand-colors, 'white');
-        border-color: map-get($govcy-brand-colors, 'light-gray1') map-get($govcy-brand-colors, 'light-gray1') map-get($govcy-brand-colors, 'white');
+        background-color: var(--govcy-background-tabs-active);
+        border-color: var(--govcy-border-tabs) var(--govcy-border-tabs) var(--govcy-border-tabs-active-bottom);
         padding: 1rem 1.5rem;
         margin: 0 0.24rem -1px 0;
       }
 
       &:focus,
       &.active:focus {
-        background-color: $govcy-btn-focus;
+        background-color: var(--govcy-focus-indicator);
         box-shadow: none;
-        color: $govcy-body;
+        color: var(--govcy-text-focus);
       }
     }
   }
@@ -46,9 +46,9 @@
 
 .govcy-tab-content {
   @extend .tab-content;
-  border-left: 1px solid map-get($govcy-brand-colors, 'light-gray1');
-  border-right: 1px solid map-get($govcy-brand-colors, 'light-gray1');
-  border-bottom: 1px solid map-get($govcy-brand-colors, 'light-gray1');
+  border-left: 1px solid var(--govcy-border-tabs);
+  border-right: 1px solid var(--govcy-border-tabs);
+  border-bottom: 1px solid var(--govcy-border-tabs);
   margin-bottom: $govcy-default-margin-bottom;
 
   .govcy-tab-pane {

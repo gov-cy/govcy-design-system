@@ -6,7 +6,7 @@
   z-index: 9999999999;
   box-sizing: border-box;
   width: 100%;
-  background-color: map-get($govcy-brand-colors, 'main-shade-4');
+  background-color: var(--govcy-background-cookies-banner);
   padding: 2rem 0;
   a {
     margin-bottom: 0;

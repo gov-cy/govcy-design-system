@@ -5,6 +5,17 @@
 
   --govcy-select-arrow: #{$govcy-drop-down-light};
   --govcy-calendar-error-icon: #{govcy-calendar-error-icon(map-get($govcy-theme-light, 'text-error'))};
+  --govcy-date-picker-calendar-icon: #{govcy-date-picker-icon('calendar', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-calendar-focus-icon: #{govcy-date-picker-icon('calendar', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-previous-year-icon: #{govcy-date-picker-icon('previous-year', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-previous-year-focus-icon: #{govcy-date-picker-icon('previous-year', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-next-year-icon: #{govcy-date-picker-icon('next-year', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-next-year-focus-icon: #{govcy-date-picker-icon('next-year', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-previous-month-icon: #{govcy-date-picker-icon('previous-month', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-previous-month-focus-icon: #{govcy-date-picker-icon('previous-month', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-next-month-icon: #{govcy-date-picker-icon('next-month', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-date-picker-next-month-focus-icon: #{govcy-date-picker-icon('next-month', map-get($govcy-brand-colors, 'black1'))};
+  --govcy-calendar-error-focus-icon: #{govcy-calendar-error-icon(map-get($govcy-theme-light, 'text-error'))};
 
   @include govcy-typography-theme($govcy-theme-light);
 
@@ -18,6 +29,17 @@
 
   --govcy-select-arrow: #{$govcy-drop-down-dark};
   --govcy-calendar-error-icon: #{govcy-calendar-error-icon(map-get($govcy-theme-dark, 'text-error'))};
+  --govcy-date-picker-calendar-icon: #{govcy-date-picker-icon('calendar', map-get($govcy-theme-dark, 'text-primary'))};
+  --govcy-date-picker-calendar-focus-icon: #{govcy-date-picker-icon('calendar', map-get($govcy-theme-dark, 'text-focus'))};
+  --govcy-date-picker-previous-year-icon: #{govcy-date-picker-icon('previous-year', map-get($govcy-theme-dark, 'text-primary'))};
+  --govcy-date-picker-previous-year-focus-icon: #{govcy-date-picker-icon('previous-year', map-get($govcy-theme-dark, 'text-focus'))};
+  --govcy-date-picker-next-year-icon: #{govcy-date-picker-icon('next-year', map-get($govcy-theme-dark, 'text-primary'))};
+  --govcy-date-picker-next-year-focus-icon: #{govcy-date-picker-icon('next-year', map-get($govcy-theme-dark, 'text-focus'))};
+  --govcy-date-picker-previous-month-icon: #{govcy-date-picker-icon('previous-month', map-get($govcy-theme-dark, 'text-primary'))};
+  --govcy-date-picker-previous-month-focus-icon: #{govcy-date-picker-icon('previous-month', map-get($govcy-theme-dark, 'text-focus'))};
+  --govcy-date-picker-next-month-icon: #{govcy-date-picker-icon('next-month', map-get($govcy-theme-dark, 'text-primary'))};
+  --govcy-date-picker-next-month-focus-icon: #{govcy-date-picker-icon('next-month', map-get($govcy-theme-dark, 'text-focus'))};
+  --govcy-calendar-error-focus-icon: #{govcy-calendar-error-icon(map-get($govcy-theme-dark, 'text-focus'))};
 
   @include govcy-typography-theme($govcy-theme-dark);
   --bs-secondary-color: var(--govcy-text-secondary);

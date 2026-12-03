@@ -8,7 +8,7 @@ hr {
   &.govcy-line {
     margin: 0;
     border: 0;
-    border-bottom: 1px solid $govcy-body !important;
+    border-bottom: 1px solid var(--govcy-border-input) !important;
     padding-top: map-get($govcy-spacers, 5) !important;
     margin-bottom: map-get($govcy-spacers, 5) !important;
   }
@@ -16,7 +16,7 @@ hr {
   &.govcy-line-no-bottom {
     margin: 0;
     border: 0;
-    border-bottom: 1px solid $govcy-body !important;
+    border-bottom: 1px solid var(--govcy-border-input) !important;
     padding-top: map-get($govcy-spacers, 5) !important;
   }
 }

@@ -301,3 +301,103 @@ $govcy-theme-dark: map-merge(
   )
 );
 
+
+// Accordion roles retain Light appearance where the reference differs in Dark.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'border-accordion-focus': map-get($govcy-theme-light, 'border-button-focus'),
+    'background-step-conditional': map-get($govcy-theme-light, 'background-page'),
+    'border-step-conditional': map-get($govcy-theme-light, 'background-page')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'border-accordion-focus': map-get($govcy-theme-dark, 'border-accordion'),
+    'background-step-conditional': map-get($govcy-theme-dark, 'background-step-number'),
+    'border-step-conditional': map-get($govcy-theme-dark, 'border-step-connector')
+  )
+);
+
+
+// Selected-date hover retains dark text in Light and white text in the Dark reference.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  'text-calendar-selected-hover': map-get($govcy-theme-light, 'text-focus'),
+  'background-calendar-selected-hover': transparent
+));
+
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'text-calendar-selected-hover': map-get($govcy-theme-dark, 'text-calendar-selected'),
+  'background-calendar-selected-hover': map-get($govcy-theme-dark, 'background-calendar-hover')
+));
+
+
+// Tag class mappings missing from or inconsistent with the prototype reference.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  // Preserve the Light darkgreen shade; the explicit Dark CSS rule uses tag-green.
+  'background-tag-darkgreen': map-get($govcy-theme-light, 'background-tag-dark-green'),
+  // Provisional: cyan has no reference override; retain its existing colour in both modes.
+  'background-tag-cyan': map-get($govcy-brand-colors, 'info')
+));
+
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  // Preserve the Light darkgreen shade; the explicit Dark CSS rule uses tag-green.
+  'background-tag-darkgreen': map-get($govcy-theme-dark, 'background-tag-green'),
+  // Provisional: cyan has no reference override; retain its existing colour in both modes.
+  'background-tag-cyan': map-get($govcy-brand-colors, 'info')
+));
+
+
+// Phase-banner tag roles preserve Light variants and follow the reference Dark rules.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'background-phase-banner-tag': map-get($govcy-theme-light, 'background-phase-banner-default'),
+    'background-phase-banner-tag-light': map-get($govcy-theme-light, 'background-phase-banner-light'),
+    'text-phase-banner-tag-light': map-get($govcy-theme-light, 'foreground-phase-banner-accent')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'background-phase-banner-tag': map-get($govcy-theme-dark, 'background-tag-default'),
+    'background-phase-banner-tag-light': map-get($govcy-theme-dark, 'background-tag-default'),
+    'text-phase-banner-tag-light': map-get($govcy-theme-dark, 'text-tag-on-dark')
+  )
+);
+
+
+// Active tabs preserve their Light white surface and follow the reference Dark surface/border.
+$govcy-theme-light: map-merge(
+  $govcy-theme-light,
+  (
+    'background-tabs-active': map-get($govcy-theme-light, 'background-page'),
+    'border-tabs-active-bottom': map-get($govcy-theme-light, 'background-page')
+  )
+);
+
+$govcy-theme-dark: map-merge(
+  $govcy-theme-dark,
+  (
+    'background-tabs-active': map-get($govcy-theme-dark, 'background-tabs-inactive'),
+    'border-tabs-active-bottom': map-get($govcy-theme-dark, 'border-tabs')
+  )
+);
+
+
+// Warning icon roles preserve Light and correct an invisible-symbol mapping in the reference.
+$govcy-theme-light: map-merge($govcy-theme-light, (
+  'background-warning-icon': map-get($govcy-brand-colors, 'body'),
+  // The reference Dark text-inverse equals background-page (#272525); keep the symbol visible.
+  'text-warning-icon': map-get($govcy-theme-light, 'text-tag-on-dark')
+));
+
+$govcy-theme-dark: map-merge($govcy-theme-dark, (
+  'background-warning-icon': map-get($govcy-theme-dark, 'background-page'),
+  // The reference Dark text-inverse equals background-page (#272525); keep the symbol visible.
+  'text-warning-icon': map-get($govcy-theme-dark, 'text-tag-on-dark')
+));
+

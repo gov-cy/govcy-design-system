@@ -3,6 +3,7 @@
 // -----------------------------------------------------------------------------
 
 .govcy-accordion {
+  --bs-accordion-border-color: var(--govcy-border-accordion);
   --bs-accordion-border-radius: 0rem;
   --bs-accordion-inner-border-radius: 0rem;
   margin-bottom: $govcy-default-margin-bottom;
@@ -28,14 +29,14 @@
         transition: none;
         box-shadow: none;
         border: 2px solid transparent !important;
-        background-color: $govcy-gray;
-        color: $govcy-body;
+        background-color: var(--govcy-background-accordion-header);
+        color: var(--govcy-text-primary);
 
         &:focus {
-          background-color: $govcy-btn-focus;
+          background-color: var(--govcy-focus-indicator);
           box-shadow: none;
-          color: $govcy-body;
-          border-color: $govcy-body !important;
+          color: var(--govcy-text-focus);
+          border-color: var(--govcy-border-accordion-focus) !important;
           border: 2px solid;
         }
       }
@@ -66,7 +67,7 @@
         position: absolute;
         border: var(--bs-accordion-border-width) solid
           var(--bs-accordion-border-color);
-        background-color: $govcy-gray;
+        background-color: var(--govcy-background-step-number);
         top: 15px;
         border-radius: 9999px;
         left: -42px;
@@ -77,8 +78,8 @@
         justify-content: center;
 
         &.govcy-accordion-step-conditional {
-          background-color: $govcy-white;
-          border: var(--bs-accordion-border-width) solid $govcy-white;
+          background-color: var(--govcy-background-step-conditional);
+          border: var(--bs-accordion-border-width) solid var(--govcy-border-step-conditional);
         }
       }
 
@@ -88,10 +89,20 @@
         z-index: 2;
         width: 0;
         height: calc(100% + 1rem);
-        border-left: solid 1px #b1b4b6;
+        border-left: solid 1px var(--govcy-border-step-connector);
         left: -30px;
         top: 15px;
       }
     }
   }
+}
+
+// Bootstrap embeds fixed arrow colours. Keep its Light assets, and make the
+// Dark arrow follow the header text colour, including yellow focus states.
+:root[data-bs-theme='dark'] .govcy-accordion .govcy-accordion-item .govcy-accordion-header .govcy-accordion-button::after,
+:root[data-bs-theme='dark'] .govcy-accordion .govcy-accordion-item .govcy-accordion-header .govcy-accordion-button:not(.collapsed)::after {
+  background-image: none;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5L8 11L14 5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5L8 11L14 5'/%3E%3C/svg%3E") center / contain no-repeat;
 }

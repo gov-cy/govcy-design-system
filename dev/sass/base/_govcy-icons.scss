@@ -56,3 +56,15 @@ $govcy-drop-down-dark: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3
 @function govcy-calendar-error-icon($color) {
   @return escape-svg(url('data:image/svg+xml,<svg width="28" height="30" viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24.666 3.00016H23.3327V0.333496H20.666V3.00016H7.33268V0.333496H4.66602V3.00016H3.33268C1.86602 3.00016 0.666016 4.20016 0.666016 5.66683V27.0002C0.666016 28.4668 1.86602 29.6668 3.33268 29.6668H24.666C26.1327 29.6668 27.3327 28.4668 27.3327 27.0002V5.66683C27.3327 4.20016 26.1327 3.00016 24.666 3.00016ZM24.666 27.0002H3.33268V9.66683H24.666V27.0002Z" fill="#{$color}"/></svg>'));
 }
+
+// Original date-picker glyphs with theme-controlled fill colours.
+@function govcy-date-picker-icon($name, $color) {
+  $icons: (
+    'calendar': '<svg fill="#{$color}" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M20 3h-1V1h-2v2H7V1H5v2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 18H4V8h16v13z"/></svg>',
+    'previous-year': '<svg fill="#{$color}" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M11.41 7.41 10 6l-6 6 6 6 1.41-1.41L6.83 12zm8 0L18 6l-6 6 6 6 1.41-1.41L14.83 12z"/></svg>',
+    'next-year': '<svg fill="#{$color}" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="m14 6-1.41 1.41L17.17 12l-4.58 4.59L14 18l6-6zM6 6 4.59 7.41 9.17 12l-4.58 4.59L6 18l6-6z"/></svg>',
+    'previous-month': '<svg fill="#{$color}" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>',
+    'next-month': '<svg fill="#{$color}" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>'
+  );
+  @return escape-svg(url('data:image/svg+xml,#{map-get($icons, $name)}'));
+}

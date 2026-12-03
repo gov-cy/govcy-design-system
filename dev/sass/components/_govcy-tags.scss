@@ -4,47 +4,48 @@
 
 .govcy-tag {
   @extend .badge;
-  background-color: map-get($govcy-brand-colors, 'link-standard');
+  background-color: var(--govcy-background-tag-default);
+  color: var(--govcy-text-tag-on-dark);
   font-weight: bold;
 }
 
 .govcy-tag-gray {
-  background-color: $govcy-gray;
+  background-color: var(--govcy-background-tag-gray);
 }
 
 .govcy-tag-green {
-  background-color: $govcy-success;
+  background-color: var(--govcy-background-tag-green);
 }
 
 .govcy-tag-darkgreen {
-  background-color: map-get($govcy-brand-colors, 'button-success-hover');
+  background-color: var(--govcy-background-tag-darkgreen);
 }
 
 .govcy-tag-purple {
-  background-color: $govcy-link-visited;
+  background-color: var(--govcy-background-tag-purple);
 }
 
 .govcy-tag-yellow {
-  background-color: $govcy-focus;
+  background-color: var(--govcy-background-tag-yellow);
 }
 
 .govcy-tag-cyan {
-  background-color: $govcy-info;
+  background-color: var(--govcy-background-tag-cyan);
 }
 
 .govcy-tag-red {
-  background-color: map-get($govcy-brand-colors, 'button-tirtiary-hover');
+  background-color: var(--govcy-background-tag-red);
 }
 
 .govcy-tag-blue {
-  background-color: map-get($govcy-brand-colors, 'main-shade-0');
+  background-color: var(--govcy-background-tag-blue);
 }
 
 .govcy-tag-orange {
-  background-color: $govcy-danger;
+  background-color: var(--govcy-background-tag-orange);
 }
 
 .govcy-tag-gray,
 .govcy-tag-yellow {
-  color: $govcy-body;
+  color: var(--govcy-text-tag-on-light);
 }

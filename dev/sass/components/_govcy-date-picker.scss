@@ -20,8 +20,8 @@
   .govcy-date-picker__calendar__previous-year:not([disabled]):hover,
   .govcy-date-picker__calendar__year-selection:not([disabled]):hover,
   .govcy-date-picker__calendar__year:not([disabled]):hover {
-    outline: $govcy-default-border $govcy-link !important;
-    background-color: $govcy-white;
+    outline: $govcy-default-border var(--govcy-border-calendar-hover) !important;
+    background-color: var(--govcy-background-calendar-hover);
     outline-offset: -2px;
     position: relative;
     z-index: 100;
@@ -38,21 +38,25 @@
   .govcy-date-picker__calendar__previous-year:not([disabled]):focus,
   .govcy-date-picker__calendar__year-selection:not([disabled]):focus,
   .govcy-date-picker__calendar__year:not([disabled]):focus {
-    outline: $govcy-default-border $govcy-link-focus;
+    --govcy-date-picker-previous-year-icon: var(--govcy-date-picker-previous-year-focus-icon);
+    --govcy-date-picker-next-year-icon: var(--govcy-date-picker-next-year-focus-icon);
+    --govcy-date-picker-previous-month-icon: var(--govcy-date-picker-previous-month-focus-icon);
+    --govcy-date-picker-next-month-icon: var(--govcy-date-picker-next-month-focus-icon);
+    outline: $govcy-default-border var(--govcy-focus-indicator);
     outline-offset: -2px;
-    background-color: $govcy-link-focus;
-    color: $govcy-black;
+    background-color: var(--govcy-focus-indicator);
+    color: var(--govcy-text-focus);
   }
 
   .govcy-date-picker__calendar__date--current-month:not([disabled]),
   .govcy-date-picker__calendar__year-selection:not([disabled]),
   .govcy-date-picker__calendar__month-selection:not([disabled]) {
-    color: $govcy-body;
+    color: var(--govcy-text-primary);
   }
 
   .govcy-date-picker__button {
     border: 0;
-    background-image: url('data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIwIDNoLTFWMWgtMnYySDdWMUg1djJINGMtMS4xIDAtMiAuOS0yIDJ2MTZjMCAxLjEuOSAyIDIgMmgxNmMxLjEgMCAyLS45IDItMlY1YzAtMS4xLS45LTItMi0yem0wIDE4SDRWOGgxNnYxM3oiLz48L3N2Zz4='),
+    background-image: var(--govcy-date-picker-calendar-icon),
       linear-gradient(transparent, transparent);
     background-repeat: no-repeat;
     align-self: stretch;
@@ -64,29 +68,31 @@
 
   &.govcy-date-picker--active .govcy-date-picker__button:not([disabled]),
   .govcy-date-picker__button:not([disabled]):focus {
-    border: map-get($govcy-border-widths, 4) $govcy-link-focus;
-    background-color: $govcy-link-focus;
+    --govcy-date-picker-calendar-icon: var(--govcy-date-picker-calendar-focus-icon);
+    --govcy-calendar-error-icon: var(--govcy-calendar-error-focus-icon);
+    border: map-get($govcy-border-widths, 4) var(--govcy-focus-indicator);
+    background-color: var(--govcy-focus-indicator);
   }
 
   .govcy-text-input-error ~ .govcy-date-picker__button {
-    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMzAiIHZpZXdCb3g9IjAgMCAyOCAzMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTI0LjY2NiAzLjAwMDE2SDIzLjMzMjdWMC4zMzM0OTZIMjAuNjY2VjMuMDAwMTZINy4zMzI2OFYwLjMzMzQ5Nkg0LjY2NjAyVjMuMDAwMTZIMy4zMzI2OEMxLjg2NjAyIDMuMDAwMTYgMC42NjYwMTYgNC4yMDAxNiAwLjY2NjAxNiA1LjY2NjgzVjI3LjAwMDJDMC42NjYwMTYgMjguNDY2OCAxLjg2NjAyIDI5LjY2NjggMy4zMzI2OCAyOS42NjY4SDI0LjY2NkMyNi4xMzI3IDI5LjY2NjggMjcuMzMyNyAyOC40NjY4IDI3LjMzMjcgMjcuMDAwMlY1LjY2NjgzQzI3LjMzMjcgNC4yMDAxNiAyNi4xMzI3IDMuMDAwMTYgMjQuNjY2IDMuMDAwMTZaTTI0LjY2NiAyNy4wMDAySDMuMzMyNjhWOS42NjY4M0gyNC42NjZWMjcuMDAwMloiIGZpbGw9IiNENDM1MUMiLz4KPC9zdmc+Cg=='),
+    background-image: var(--govcy-calendar-error-icon),
       linear-gradient(transparent, transparent);
   }
 
   .govcy-date-picker__button:focus {
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-calendar);
     outline: none;
   }
 
   .govcy-date-picker__calendar {
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-calendar);
     left: auto;
     max-width: 20rem;
     position: absolute;
     right: 0;
     width: 100%;
     z-index: 100;
-    border: 1px solid $govcy-border-standard;
+    border: 1px solid var(--govcy-border-calendar);
   }
 
   .govcy-date-picker__calendar__row {
@@ -118,7 +124,7 @@
 
   .govcy-date-picker__calendar__date--next-month:not([disabled]),
   .govcy-date-picker__calendar__date--previous-month:not([disabled]) {
-    color: map-get($govcy-brand-colors, 'main-shade-5');
+    color: var(--govcy-text-calendar-muted);
   }
 
   .govcy-date-picker__button:not([disabled]),
@@ -146,7 +152,7 @@
   .govcy-date-picker__calendar__next-year-chunk,
   .govcy-date-picker__calendar__previous-year-chunk,
   .govcy-date-picker__calendar__year {
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-calendar);
     border: 0;
     width: 100%;
   }
@@ -156,15 +162,15 @@
   }
 
   .govcy-date-picker__calendar__date--focused {
-    outline: 2px solid $govcy-link;
-    background-color: $govcy-white;
+    outline: 2px solid var(--govcy-border-calendar-hover);
+    background-color: var(--govcy-background-calendar-hover);
     outline-offset: -2px;
     position: relative;
     z-index: 100;
   }
 
   .govcy-date-picker__calendar__cell {
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-calendar);
     flex: 1;
   }
 
@@ -174,27 +180,27 @@
   }
 
   .govcy-date-picker__calendar__previous-year:not([disabled]) {
-    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMTEuNDEgNy40MSAxMCA2bC02IDYgNiA2IDEuNDEtMS40MUw2LjgzIDEyem04IDBMMTggNmwtNiA2IDYgNiAxLjQxLTEuNDFMMTQuODMgMTJ6Ii8+PC9zdmc+'),
+    background-image: var(--govcy-date-picker-previous-year-icon),
       linear-gradient(transparent, transparent);
     background-repeat: no-repeat;
   }
 
   .govcy-date-picker__calendar__next-year:not([disabled]) {
-    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJtMTQgNi0xLjQxIDEuNDFMMTcuMTcgMTJsLTQuNTggNC41OUwxNCAxOGw2LTZ6TTYgNiA0LjU5IDcuNDEgOS4xNyAxMmwtNC41OCA0LjU5TDYgMThsNi02eiIvPjwvc3ZnPg=='),
+    background-image: var(--govcy-date-picker-next-year-icon),
       linear-gradient(transparent, transparent);
     background-repeat: no-repeat;
   }
 
   .govcy-date-picker__calendar__previous-year-chunk:not([disabled]),
   .govcy-date-picker__calendar__previous-month:not([disabled]) {
-    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTUuNDEgNy40MSAxNCA2bC02IDYgNiA2IDEuNDEtMS40MUwxMC44MyAxMnoiLz48L3N2Zz4='),
+    background-image: var(--govcy-date-picker-previous-month-icon),
       linear-gradient(transparent, transparent);
     background-repeat: no-repeat;
   }
 
   .govcy-date-picker__calendar__next-year-chunk:not([disabled]),
   .govcy-date-picker__calendar__next-month:not([disabled]) {
-    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTAgNiA4LjU5IDcuNDEgMTMuMTcgMTJsLTQuNTggNC41OUwxMCAxOGw2LTZ6Ii8+PC9zdmc+'),
+    background-image: var(--govcy-date-picker-next-month-icon),
       linear-gradient(transparent, transparent);
     background-repeat: no-repeat;
   }
@@ -213,7 +219,7 @@
   .govcy-date-picker__calendar__next-year,
   .govcy-date-picker__calendar__previous-month,
   .govcy-date-picker__calendar__previous-year {
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-calendar);
     border: 0;
     width: 100%;
   }
@@ -224,7 +230,7 @@
     height: 100%;
     padding: 8px 4px;
     width: auto;
-    background-color: map-get($govcy-brand-colors, 'main-shade-3');
+    background-color: var(--govcy-background-calendar);
     border: 0;
   }
 
@@ -236,21 +242,21 @@
   .govcy-date-picker__calendar__year--selected:not([disabled]),
   .govcy-date-picker__calendar__month--selected:not([disabled]),
   .govcy-date-picker__calendar__date--selected:not([disabled]) {
-    background-color: $govcy-link;
-    color: $govcy-white;
+    background-color: var(--govcy-background-calendar-selected);
+    color: var(--govcy-text-calendar-selected);
   }
 
   .govcy-date-picker__calendar__year--selected:not([disabled]):hover,
   .govcy-date-picker__calendar__month--selected:not([disabled]):hover,
   .govcy-date-picker__calendar__date--selected:not([disabled]):hover {
-    background-color: transparent;
-    color: $govcy-black;
+    background-color: var(--govcy-background-calendar-selected-hover);
+    color: var(--govcy-text-calendar-selected-hover);
   }
 
   .govcy-date-picker__calendar__year--focused,
   .govcy-date-picker__calendar__month--focused {
-    outline: 2px solid $govcy-link;
-    background-color: $govcy-white;
+    outline: 2px solid var(--govcy-border-calendar-hover);
+    background-color: var(--govcy-background-calendar-hover);
     outline-offset: -2px;
     position: relative;
     z-index: 100;
@@ -263,4 +269,21 @@
     margin: auto;
     padding: 40px 0;
   }
+}
+
+// Dark keyboard focus follows the final reference correction, including selected/hover combinations.
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__date:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__month-selection:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__year-selection:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__month:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__year:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__next-month:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__previous-month:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__next-year:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__previous-year:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__next-year-chunk:not([disabled]):focus,
+:root[data-bs-theme='dark'] .govcy-date-picker .govcy-date-picker__calendar__previous-year-chunk:not([disabled]):focus {
+  outline: $govcy-default-border var(--govcy-focus-indicator) !important;
+  background-color: var(--govcy-focus-indicator);
+  color: var(--govcy-text-focus);
 }

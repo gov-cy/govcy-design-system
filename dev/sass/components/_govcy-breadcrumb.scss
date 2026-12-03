@@ -20,7 +20,7 @@
 
     .govcy-breadcrumb-link,
     .govcy-breadcrumb-link:visited {
-      color: map-get($govcy-brand-colors, 'body');
+      color: var(--govcy-text-primary);
     }
   }
 
@@ -35,5 +35,37 @@
         display: inline-block !important;
       }
     }
+  }
+}
+
+// Dark divider and interaction states from the reference corrections.
+// Retain the original Light SVG and mobile collapsing rules above.
+:root[data-bs-theme='dark'] .govcy-breadcrumb {
+  --bs-breadcrumb-item-active-color: var(--govcy-text-primary);
+  --bs-breadcrumb-divider-color: var(--govcy-text-primary);
+
+  .govcy-breadcrumb-item {
+    .govcy-breadcrumb-link,
+    .govcy-breadcrumb-link:visited {
+      color: var(--govcy-text-primary) !important;
+    }
+
+    .govcy-breadcrumb-link:focus,
+    .govcy-breadcrumb-link:focus-visible {
+      color: var(--govcy-text-focus) !important;
+      background-color: var(--govcy-focus-indicator) !important;
+    }
+  }
+
+  .govcy-breadcrumb-item + .govcy-breadcrumb-item::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 15px;
+    padding-top: 0;
+    margin-top: 0.2rem;
+    background-color: var(--govcy-text-primary);
+    -webkit-mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M1 14L7 7.5L1 1" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center / contain no-repeat;
+    mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M1 14L7 7.5L1 1" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center / contain no-repeat;
   }
 }

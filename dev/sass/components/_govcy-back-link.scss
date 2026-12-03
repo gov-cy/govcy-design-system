@@ -6,7 +6,7 @@ a.govcy-back-link {
   margin-bottom: $govcy-default-margin-bottom;
   position: relative;
   display: inline-block;
-  color: map-get($govcy-brand-colors, 'body');
+  color: var(--govcy-text-primary);
 
   &:before {
     position: relative;
@@ -16,6 +16,31 @@ a.govcy-back-link {
   }
 
   &:visited {
-      color: map-get($govcy-brand-colors, 'body');
+      color: var(--govcy-text-primary);
     }
+}
+
+// Match the reference's final back-link correction. Keep the existing Light
+// arrow asset; the Dark mask follows text colour, including yellow focus states.
+:root[data-bs-theme='dark'] a.govcy-back-link {
+  &,
+  &:visited {
+    color: var(--govcy-text-primary) !important;
+  }
+
+  &::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 15px;
+    background: currentColor;
+    -webkit-mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M7 1L1 7.5L7 14" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center / contain no-repeat;
+    mask: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 15"%3E%3Cpath d="M7 1L1 7.5L7 14" fill="none" stroke="black" stroke-width="1"/%3E%3C/svg%3E') center / contain no-repeat;
+  }
+
+  &:focus,
+  &:focus-visible {
+    color: var(--govcy-text-focus) !important;
+    background-color: var(--govcy-focus-indicator) !important;
+  }
 }
