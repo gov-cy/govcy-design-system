@@ -20,6 +20,12 @@ router.get('/stepByStep', (req, res) => {
 router.get('/patterns_all', (req, res) => {
   res.render('layout-container', { view: 'patterns/patterns_all' })
 })
+router.get('/dark-mode', (req, res) => {
+  res.render('layout-container-dark', { view: 'patterns/dark-mode' })
+})
+router.get('/light-mode', (req, res) => {
+  res.render('layout-container-light', { view: 'patterns/light-mode' })
+})
 router.get('/layouts', (req, res) => {
   res.render('layout-container', { view: 'patterns/layouts' })
 })
