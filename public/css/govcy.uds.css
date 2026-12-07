@@ -33016,7 +33016,7 @@ dl {
   box-shadow: none !important;
 }
 .dataTables_wrapper > .dataTables_paginate a.paginate_button.current, .dataTables_wrapper > .dataTables_paginate .paginate_button.current.govcy-link, .dataTables_wrapper > .dataTables_paginate .paginate_button.current.govcy-link-inverse, .dataTables_wrapper > .dataTables_paginate .paginate_button.current.govcy-link-no-visited-state {
-  background: var(--govcy-background-header);
+  background: var(--govcy-background-button-primary);
   color: var(--govcy-text-pagination-current) !important;
   border-radius: 4px;
   border: 2px solid var(--govcy-border-standard);
