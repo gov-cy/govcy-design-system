@@ -4,7 +4,10 @@
 @mixin govcy-dark-surface-links {
   a:not([class*='govcy-btn']) {
     color: var(--govcy-surface-link) !important;
-    text-decoration: underline !important;
+    // Respect existing no-underline classes while retaining surface colours and focus.
+    &:not(:where(.govcy-link-no-underline, .govcy-text-decoration-underline)) {
+      text-decoration: underline !important;
+    }
 
     &:visited {
       color: var(--govcy-surface-link-visited) !important;
