@@ -441,7 +441,7 @@ $govcy-theme-dark: map-merge($govcy-theme-dark, (
   'text-navigation-hover': map-get($govcy-theme-dark, 'text-navigation'),
   'background-navigation-mobile-submenu': map-get($govcy-theme-dark, 'background-navigation-dropdown'),
   'background-navigation-mobile-item-hover': map-get($govcy-theme-dark, 'background-navigation-hover'),
-  'background-navigation-mobile-dropdown-hover': map-get($govcy-theme-dark, 'background-header'),
+  'background-navigation-mobile-dropdown-hover': map-get($govcy-theme-dark, 'background-navigation-hover'),
   'background-header-mobile-search-control': map-get($govcy-theme-dark, 'background-page'),
 
   // Decorative Dark shadow; the semantic border remains the visible boundary.
@@ -465,7 +465,7 @@ $govcy-theme-dark: map-merge(
 );
 
 
-// Alert actions preserve their Light red/brand colors and follow reference Dark link colors.
+// Error actions use semantic error/danger colours; notification actions retain their link mapping.
 $govcy-theme-light: map-merge(
   $govcy-theme-light,
   (
@@ -478,8 +478,8 @@ $govcy-theme-light: map-merge(
 $govcy-theme-dark: map-merge(
   $govcy-theme-dark,
   (
-    'text-alert-error-link': map-get($govcy-theme-dark, 'text-link'),
-    'text-alert-error-link-hover': map-get($govcy-theme-dark, 'text-link-hover'),
+    'text-alert-error-link': map-get($govcy-theme-dark, 'text-error'),
+    'text-alert-error-link-hover': map-get($govcy-theme-dark, 'text-link-danger-hover'),
     'text-alert-notification-link': map-get($govcy-theme-dark, 'text-link')
   )
 );

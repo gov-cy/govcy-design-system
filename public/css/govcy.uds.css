@@ -30832,12 +30832,12 @@ textarea.form-control-lg {
   --govcy-text-navigation-hover: #ffffff;
   --govcy-background-navigation-mobile-submenu: #3b454a;
   --govcy-background-navigation-mobile-item-hover: #505a5f;
-  --govcy-background-navigation-mobile-dropdown-hover: #31576f;
+  --govcy-background-navigation-mobile-dropdown-hover: #505a5f;
   --govcy-background-header-mobile-search-control: #272525;
   --govcy-shadow-navigation-submenu: rgba(0, 0, 0, 0.4);
   --govcy-border-footer-separator: #9ca8ae;
-  --govcy-text-alert-error-link: #4da3ff;
-  --govcy-text-alert-error-link-hover: #7cc0ff;
+  --govcy-text-alert-error-link: #ff9494;
+  --govcy-text-alert-error-link-hover: #ffb3b3;
   --govcy-text-alert-notification-link: #4da3ff;
   --govcy-text-share-icon: #cdd4d8;
   --govcy-shadow-share-toast: rgba(0, 0, 0, 0.45);
