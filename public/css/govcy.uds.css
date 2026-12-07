@@ -30627,7 +30627,6 @@ textarea.form-control-lg {
   --govcy-background-navigation-mobile-dropdown-hover: transparent;
   --govcy-background-header-mobile-search-control: transparent;
   --govcy-shadow-navigation-submenu: rgba(0, 0, 0, 0.09);
-  --govcy-border-footer-top: #ffad2d;
   --govcy-border-footer-separator: #999999;
   --govcy-text-alert-error-link: #d4351c;
   --govcy-text-alert-error-link-hover: #942514;
@@ -30836,7 +30835,6 @@ textarea.form-control-lg {
   --govcy-background-navigation-mobile-dropdown-hover: #31576f;
   --govcy-background-header-mobile-search-control: #272525;
   --govcy-shadow-navigation-submenu: rgba(0, 0, 0, 0.4);
-  --govcy-border-footer-top: #9ca8ae;
   --govcy-border-footer-separator: #9ca8ae;
   --govcy-text-alert-error-link: #4da3ff;
   --govcy-text-alert-error-link-hover: #7cc0ff;
@@ -32338,7 +32336,7 @@ dl {
 .govcy-footer {
   background: var(--govcy-background-footer);
   padding: 1rem 0;
-  border-top: 4px solid var(--govcy-border-footer-top);
+  border-top: 4px solid var(--govcy-border-brand-accent);
   margin-top: 20px;
 }
 .govcy-footer .govcy-footer-logo {

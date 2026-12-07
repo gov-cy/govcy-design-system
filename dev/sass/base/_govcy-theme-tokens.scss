@@ -453,7 +453,6 @@ $govcy-theme-dark: map-merge($govcy-theme-dark, (
 $govcy-theme-light: map-merge(
   $govcy-theme-light,
   (
-    'border-footer-top': map-get($govcy-theme-light, 'border-brand-accent'),
     'border-footer-separator': map-get($govcy-theme-light, 'border-single-line')
   )
 );
@@ -461,7 +460,6 @@ $govcy-theme-light: map-merge(
 $govcy-theme-dark: map-merge(
   $govcy-theme-dark,
   (
-    'border-footer-top': map-get($govcy-theme-dark, 'border-standard'),
     'border-footer-separator': map-get($govcy-theme-dark, 'border-standard')
   )
 );
