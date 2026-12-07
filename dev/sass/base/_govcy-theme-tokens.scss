@@ -361,7 +361,7 @@ $govcy-theme-dark: map-merge($govcy-theme-dark, (
 $govcy-theme-light: map-merge($govcy-theme-light, (
   // Preserve the Light darkgreen shade; the explicit Dark CSS rule uses tag-green.
   'background-tag-darkgreen': map-get($govcy-theme-light, 'background-tag-dark-green'),
-  // Provisional: cyan has no reference override; retain its existing colour in both modes.
+  // Figma cyan tag: retain the fixed #487d93 background in both modes.
   'background-tag-cyan': map-get($govcy-brand-colors, 'info')
 ));
 
@@ -369,8 +369,8 @@ $govcy-theme-dark: map-merge($govcy-theme-dark, (
 
   'background-tag-darkgreen': map-get($govcy-theme-dark, 'background-tag-green'),
 
-  // Use the existing Dark information surface with white tag text.
-  'background-tag-cyan': map-get($govcy-theme-dark, 'background-info')
+  // Figma cyan tag: the same fixed #487d93 background as Light.
+  'background-tag-cyan': map-get($govcy-brand-colors, 'info')
 ));
 
 
