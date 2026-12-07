@@ -93,15 +93,7 @@
   }
 }
 
-// Dark links remain readable on contextual fills and Bootstrap state overlays.
-// A local surface contract also lets nested background utilities choose their
-// own foreground without inheriting the table's link palette.
-:root[data-bs-theme='dark'] .govcy-table {
-  --govcy-surface-link: var(--govcy-text-table-link);
-  --govcy-surface-link-hover: var(--govcy-text-table-link-hover);
-  --govcy-surface-link-visited: var(--govcy-text-table-link-visited);
-  @include govcy-dark-surface-links;
-}
+// Table links use the standard global anchor colours and states.
 
 $govcy-dark-contextual-tables: (
   'primary': background-table-primary,
@@ -124,15 +116,11 @@ $govcy-dark-contextual-tables: (
 
     :root[data-bs-theme='dark'] {
       #{$surfaces} {
-        --govcy-surface-link: var(--govcy-text-table-link);
-        --govcy-surface-link-hover: var(--govcy-text-table-link-hover);
-        --govcy-surface-link-visited: var(--govcy-text-table-link-visited);
         --bs-table-color: var(--govcy-text-on-dark-surface);
         --bs-table-striped-color: var(--govcy-text-on-dark-surface);
         --bs-table-active-color: var(--govcy-text-on-dark-surface);
         --bs-table-hover-color: var(--govcy-text-on-dark-surface);
         color: var(--govcy-text-on-dark-surface) !important;
-        @include govcy-dark-surface-links;
       }
 
       @each $name, $token in $govcy-dark-contextual-tables {

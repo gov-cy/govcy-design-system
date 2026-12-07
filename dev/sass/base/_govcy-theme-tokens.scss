@@ -555,14 +555,11 @@ $govcy-theme-dark: map-merge($govcy-theme-dark, (
   'shadow-button': none
 ));
 
-// Dark-only foreground contracts for filled utilities and contextual table links.
+// Dark-only foreground contracts for filled utilities and contextual table text.
 // Keep these in the Dark map so the Light token map remains unchanged.
 $govcy-theme-dark: map-merge($govcy-theme-dark, (
   'text-on-dark-surface': map-get($govcy-theme-dark, 'text-primary'),
-  'text-on-light-surface': map-get($govcy-brand-colors, 'body'),
-  'text-table-link': map-get($govcy-theme-dark, 'text-utility-primary'),
-  'text-table-link-hover': #d6e8ff,
-  'text-table-link-visited': #e3d2ff
+  'text-on-light-surface': map-get($govcy-brand-colors, 'body')
 ));
 
 // WAVE live-page correction: normal/visited links on the raised cookie surface.
