@@ -139,3 +139,6 @@ More details on versioning policy can be found in the [VERSIONING.md](VERSIONING
 
 ## Contact Information
 If you have any questions or feedback, please feel free to reach out to us at dsf-admin@dits.dmrid.gov.cy.
+### Theme preferences
+
+See [Theme preferences](docs/theme.md) for `GOVCY.Theme`, the early theme script, cookie configuration, local overrides and testing.

@@ -44,6 +44,16 @@ export function copyFiles(srcDir, destDir) {
 
 const outputConfigurations = [
   {
+    input: './dev/js/govcy.theme.js',
+    output: {
+      file: './public/js/govcy.theme.js',
+      format: 'iife',
+      name: 'govcyTheme',
+      compact: true,
+      banner: govcy_uds_ver
+    }
+  },
+  {
     input: './dev/js/govcy.uds.js',
     output: {
       file: './public/js/govcy.uds.js',

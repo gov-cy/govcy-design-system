@@ -26,10 +26,13 @@ jobs:
     - name: Build JS Distribution
       run: npm run js-build-distribution
 
+    - name: Test theme preferences
+      run: npm run test:theme
+
     - name: Check for differences
       id: check_diff
       run: |
-        git diff --ignore-space-at-eol --exit-code dist/js/govcy.uds.min.js
+        git diff --ignore-space-at-eol --exit-code dist/js/govcy.uds.min.js dist/js/govcy.theme.min.js
 
     - name: Show message if JS mismatch
       if: failure() && steps.check_diff.outcome == 'failure'

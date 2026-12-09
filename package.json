@@ -15,6 +15,7 @@
     "build-distribution": "concurrently \"npm run css-build-distribution\" \"npm run js-build-distribution\"",
     "css-build": "npm run pre-build && sass --no-source-map --load-path=node_modules dev/sass/main.scss public/css/govcy.uds.css",
     "css-build-distribution": "npm run pre-build && sass --no-source-map dev/sass/main.scss dist/css/govcy.uds.min.css --style compressed",
+    "test:theme": "node --test test/unit/theme.test.cjs",
     "js-build": "rollup --config rollup.config.dev.mjs",
     "js-build-distribution": "rollup --config rollup.config.prod.mjs",
     "css-watch": "npm run css-build -- --watch",

@@ -5,6 +5,16 @@ import { govcy_uds_ver } from './prebuild.mjs'
 
 const outputConfigurations = [
   {
+    input: './dev/js/govcy.theme.js',
+    output: {
+      file: './dist/js/govcy.theme.min.js',
+      format: 'iife',
+      name: 'govcyTheme',
+      compact: true,
+      banner: govcy_uds_ver
+    }
+  },
+  {
     input: './dev/js/govcy.uds.js',
     output: {
       file: './dist/js/govcy.uds.min.js',
