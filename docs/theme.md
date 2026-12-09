@@ -20,9 +20,9 @@ Load the small theme script synchronously in `<head>`, before stylesheets. Do no
 </head>
 ```
 
-The main bundle exports `GOVCY.Theme`. The standalone script exposes the same object as `window.govcyTheme` immediately, before the main bundle loads. Both entry points share one implementation and one runtime, including local overrides and the system listener. Load each script once. The existing `GOVCY` component exports are retained.
+Theme management is built only into the standalone `govcy.theme.js` / `govcy.theme.min.js` script. Its implementation is `dev/js/govcy.theme.js`; it is not imported by `dev/js/govcy.uds.js`. The API is immediately available as `window.govcyTheme`. When the main UDS bundle is also present, the standalone script attaches that same object as `GOVCY.Theme` immediately or at DOMContentLoaded/window load. Load the main bundle normally before DOMContentLoaded (at the end of body or with defer). Each script should be included once. The existing main-bundle component exports are retained.
 
-The main bundle alone also applies the theme immediately when it executes; it does not wait for `DOMContentLoaded`. If the bundle loads after rendering begins, use the early script above to avoid a flash. Keep the early script, main bundle and CSS at the same release version. Under a Content Security Policy, authorize the configuration script with the service's nonce or put it in a permitted external script before the theme script.
+The main bundle alone performs no theme management. Load the standalone theme script before CSS to resolve the appearance immediately without waiting for DOMContentLoaded. If the main bundle is dynamically loaded after window load, use the always-available `window.govcyTheme` API. Keep the early script, main bundle and CSS at the same release version. Under a Content Security Policy, authorize the configuration script with the service's nonce or put it in a permitted external script before the theme script.
 
 ## Resolution and defaults
 
@@ -78,7 +78,7 @@ Sibling `*.service.gov.cy` services read the shared cookie on their next page lo
 
 ## Verification
 
-Run `npm run test:theme` after building both JavaScript outputs. The tests cover the preference matrix, cookie attributes and failures, local override priority and clearing, system changes, legacy media listeners, invalid inputs, reloads, early/main bundle load order and existing component exports.
+Run `npm run test:theme` after building both JavaScript outputs. The tests cover the preference matrix, cookie attributes and failures, local override priority and clearing, system changes, legacy media listeners, invalid inputs, reloads, standalone/main bundle load order, absence of theme logic in the main bundle, and existing component exports.
 
 For browser verification:
 

@@ -6,7 +6,7 @@ const path = require('node:path')
 
 const root = path.resolve(__dirname, '../..')
 const source = fs
-  .readFileSync(path.join(root, 'dev/js/components/theme.js'), 'utf8')
+  .readFileSync(path.join(root, 'dev/js/govcy.theme.js'), 'utf8')
   .replace(/export default Theme\s*$/, '')
 
 function environment(options = {}) {
@@ -85,6 +85,11 @@ function environment(options = {}) {
     cookieReads: () => cookieReads,
     attributes,
     listeners,
+    ready() {
+      for (const [name, callback] of domListeners) {
+        if (name === 'DOMContentLoaded') callback()
+      }
+    },
     run(code = source) {
       vm.runInContext(code, context)
       return window.govcyTheme
@@ -309,9 +314,19 @@ for (const minified of [false, true]) {
     )
     for (const earlyFirst of [true, false]) {
       const e = environment({ cookies: { 'govcy-theme': 'dark' } })
-      const first = e.run(earlyFirst ? early : main)
-      first.setLocalTheme('light')
-      e.run(earlyFirst ? main : early)
+      let first
+      if (earlyFirst) {
+        first = e.run(early)
+        first.setLocalTheme('light')
+        e.run(main)
+      } else {
+        e.run(main)
+        assert.equal(e.window.govcyTheme, undefined)
+        assert.equal(e.attributes['data-bs-theme'], undefined)
+        first = e.run(early)
+        first.setLocalTheme('light')
+      }
+      e.ready()
       const bundle = vm.runInContext('GOVCY', e.context)
       assert.equal(bundle.Theme, first)
       assert.equal(bundle.Theme.getResolvedTheme(), 'light')
@@ -418,9 +433,7 @@ for (const legacy of [false, true]) {
 
 for (const script of [
   'public/js/govcy.theme.js',
-  'public/js/govcy.uds.js',
-  'dist/js/govcy.theme.min.js',
-  'dist/js/govcy.uds.min.js'
+  'dist/js/govcy.theme.min.js'
 ]) {
   test(`built script respects blocked auto host: ${script}`, () => {
     const e = environment({
@@ -434,6 +447,22 @@ for (const script of [
     assert.equal(api.setPreference('dark'), false)
     assert.equal(e.cookieReads(), 0)
     assert.equal(e.writes.length, 0)
+    assert.equal(e.listeners.size, 0)
+  })
+}
+
+for (const script of ['public/js/govcy.uds.js', 'dist/js/govcy.uds.min.js']) {
+  test(`main bundle contains no theme implementation: ${script}`, () => {
+    const code = fs.readFileSync(path.join(root, script), 'utf8')
+    assert(!code.includes('govcy-theme'))
+    assert(!code.includes('prefers-color-scheme'))
+    const e = environment({ cookies: { 'govcy-theme': 'dark' } })
+    e.run(code)
+    e.ready()
+    assert.equal(vm.runInContext('GOVCY.Theme', e.context), undefined)
+    assert.equal(e.window.govcyTheme, undefined)
+    assert.equal(e.attributes['data-bs-theme'], undefined)
+    assert.equal(e.cookieReads(), 0)
     assert.equal(e.listeners.size, 0)
   })
 }

@@ -3,6 +3,7 @@
  */
 // eslint-disable-next-line no-unused-vars
 let govcyTheme = (function () {
+  /* global GOVCY */
   const PREFERENCES = ['light', 'dark', 'system']
   const SERVICE_DOMAIN = 'service.gov.cy'
   const DEFAULTS = {
@@ -11,7 +12,7 @@ let govcyTheme = (function () {
     cookieMaxAgeDays: 365
   }
 
-  /** One runtime is shared by the early script and the main UDS bundle. */
+  /** Standalone theme manager; not included in the main UDS bundle. */
   function createTheme(browser, document) {
     let config = { ...DEFAULTS }
     let localTheme = null
@@ -244,11 +245,28 @@ let govcyTheme = (function () {
     }
   }
 
-  // Reuse the early runtime instead of registering another listener or resetting overrides.
+  // Reuse an existing standalone runtime without resetting its local overrides.
   const Theme = window.govcyTheme || createTheme(window, document)
   if (!window.govcyTheme) {
     window.govcyTheme = Theme
     Theme.init(window.govcyThemeConfig || {})
   }
+
+  // The main bundle stays independent. Attach this standalone API when it exists.
+  function attachToUDS() {
+    try {
+      if (typeof GOVCY !== 'undefined' && GOVCY) {
+        GOVCY.Theme = Theme
+      }
+    } catch {
+      // GOVCY may still be in its global lexical initialization phase.
+    }
+  }
+
+  attachToUDS()
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', attachToUDS, { once: true })
+  }
+  window.addEventListener('load', attachToUDS, { once: true })
   return Theme
 })()

@@ -7,5 +7,3 @@ export { default as MobileOTP } from './components/mobile-otp.js'
 export { default as Tab } from './components/tab.js'
 export { default as ConditionalContactToggler } from './components/conditional-contact-toggler.js'
 export { default as Share } from './components/share.js'
-
-export { default as Theme } from './components/theme.js'
