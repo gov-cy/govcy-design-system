@@ -24,28 +24,12 @@ let govcyTheme = (function () {
     const isLocalTheme = (value) =>
       value === null || value === 'light' || value === 'dark'
 
-    // Auto activation is restricted independently of cookie scoping.
-    function isEnabled() {
-      if (config.cookieDomain !== 'auto') return true
-      const host = browser.location.hostname.toLowerCase()
-      return (
-        ['localhost', '127.0.0.1', '::1', '[::1]'].includes(host) ||
-        host === SERVICE_DOMAIN ||
-        host.endsWith(`.${SERVICE_DOMAIN}`)
-      )
-    }
-
     function getResolvedTheme() {
-      if (isEnabled()) return resolvedTheme
-      // On unsupported hosts the module does not own or change the root attribute.
-      return document.documentElement.getAttribute('data-bs-theme') === 'dark'
-        ? 'dark'
-        : 'light'
+      return resolvedTheme
     }
 
     // Storage is independent of theme resolution and application.
     function getPreference() {
-      if (!isEnabled()) return null
       try {
         const prefix = `${config.cookieName}=`
         const cookie = document.cookie
@@ -81,7 +65,6 @@ let govcyTheme = (function () {
     }
 
     function savePreference(value) {
-      if (!isEnabled()) return false
       const parts = [
         `${config.cookieName}=${encodeURIComponent(value)}`,
         'Path=/',
@@ -111,7 +94,6 @@ let govcyTheme = (function () {
     }
 
     function applyTheme() {
-      if (!isEnabled()) return getResolvedTheme()
       const preference =
         localTheme || transientPreference || getPreference() || 'light'
       resolvedTheme =
@@ -126,7 +108,6 @@ let govcyTheme = (function () {
 
     function onSystemChange() {
       if (
-        isEnabled() &&
         !localTheme &&
         (transientPreference || getPreference()) === 'system'
       ) {
@@ -135,22 +116,6 @@ let govcyTheme = (function () {
     }
 
     function registerSystemListener() {
-      if (!isEnabled()) {
-        if (media && listening) {
-          try {
-            if (typeof media.removeEventListener === 'function') {
-              media.removeEventListener('change', onSystemChange)
-            } else if (typeof media.removeListener === 'function') {
-              media.removeListener(onSystemChange)
-            }
-          } catch {
-            // The callback also checks activation if removal is unavailable.
-          }
-        }
-        media = null
-        listening = false
-        return
-      }
       const query = getMedia()
       if (!query || listening) return
       try {
@@ -226,7 +191,6 @@ let govcyTheme = (function () {
             'Theme preference must be light, dark, or system.'
           )
         }
-        if (!isEnabled()) return false
         const saved = savePreference(preference)
         transientPreference = saved ? null : preference
         registerSystemListener()
@@ -237,7 +201,6 @@ let govcyTheme = (function () {
         if (!isLocalTheme(theme)) {
           throw new TypeError('Local theme must be light, dark, or null.')
         }
-        if (!isEnabled()) return getResolvedTheme()
         localTheme = theme
         registerSystemListener()
         return applyTheme()

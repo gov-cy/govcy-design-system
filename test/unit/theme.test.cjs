@@ -163,11 +163,7 @@ for (const host of [
   test(`automatic domain boundary: ${host}`, () => {
     const e = environment({ host })
     e.run().setPreference('light')
-    if (host === 'service.gov.cy' || host === '127.0.0.1') {
-      assert.equal(e.writes[0].includes('Domain='), host === 'service.gov.cy')
-    } else {
-      assert.equal(e.writes.length, 0)
-    }
+    assert.equal(e.writes[0].includes('Domain='), host === 'service.gov.cy')
   })
 }
 
@@ -374,60 +370,25 @@ for (const host of [
   'localhost.example.com',
   '192.168.1.20'
 ]) {
-  test(`auto is inactive on ${host}, even with cookie and local override`, () => {
+  test(`auto supports ${host} with a host-only cookie`, () => {
     const e = environment({
       host,
       cookies: { 'govcy-theme': 'system' },
-      dark: true,
-      config: { localTheme: 'dark' },
-      forbidCookieRead: true
+      dark: true
     })
     const api = e.run()
-    assert.equal(api.getPreference(), null)
-    assert.equal(e.attributes['data-bs-theme'], undefined)
-    assert.equal(api.setPreference('dark'), false)
-    api.setLocalTheme('dark')
-    e.system(true)
-    assert.equal(e.attributes['data-bs-theme'], undefined)
-    assert.equal(e.listeners.size, 0)
-    assert.equal(e.writes.length, 0)
-    assert.equal(e.cookieReads(), 0)
-  })
-}
-
-test('unsupported auto host preserves a manually authored Dark attribute', () => {
-  const e = environment({
-    host: 'example.com',
-    preexisting: 'dark',
-    forbidCookieRead: true
-  })
-  const api = e.run()
-  assert.equal(api.getResolvedTheme(), 'dark')
-  api.setLocalTheme('light')
-  assert.equal(e.attributes['data-bs-theme'], 'dark')
-})
-
-for (const legacy of [false, true]) {
-  test(`explicit opt-in can be disabled again with auto (${legacy ? 'legacy' : 'modern'})`, () => {
-    const e = environment({
-      host: 'example.com',
-      legacy,
-      cookies: { 'govcy-theme': 'system' }
-    })
-    const api = e.run()
-    assert.equal(e.listeners.size, 0)
-    api.init({ cookieDomain: null })
-    assert.equal(e.listeners.size, 1)
-    e.system(true)
+    assert.equal(api.getPreference(), 'system')
     assert.equal(api.getResolvedTheme(), 'dark')
-    api.init({ cookieDomain: 'auto' })
-    assert.equal(e.listeners.size, 0)
-    assert.equal(api.setPreference('light'), false)
-    e.system(false)
-    assert.equal(e.attributes['data-bs-theme'], 'dark')
-    api.init({ cookieDomain: null })
     assert.equal(e.listeners.size, 1)
+    e.system(false)
     assert.equal(api.getResolvedTheme(), 'light')
+    assert.equal(api.setPreference('dark'), true)
+    assert(!e.writes[0].includes('Domain='))
+    api.setLocalTheme('light')
+    assert.equal(api.getResolvedTheme(), 'light')
+    assert.equal(api.getPreference(), 'dark')
+    api.setLocalTheme(null)
+    assert.equal(api.getResolvedTheme(), 'dark')
   })
 }
 
@@ -435,19 +396,21 @@ for (const script of [
   'public/js/govcy.theme.js',
   'dist/js/govcy.theme.min.js'
 ]) {
-  test(`built script respects blocked auto host: ${script}`, () => {
+  test(`standalone supports other domains: ${script}`, () => {
     const e = environment({
       host: 'example.com',
+      protocol: 'https:',
       cookies: { 'govcy-theme': 'system' },
       dark: true
     })
     const api = e.run(fs.readFileSync(path.join(root, script), 'utf8'))
-    assert.equal(e.attributes['data-bs-theme'], undefined)
-    assert.equal(api.getPreference(), null)
-    assert.equal(api.setPreference('dark'), false)
-    assert.equal(e.cookieReads(), 0)
-    assert.equal(e.writes.length, 0)
-    assert.equal(e.listeners.size, 0)
+    assert.equal(api.getResolvedTheme(), 'dark')
+    e.system(false)
+    assert.equal(api.getResolvedTheme(), 'light')
+    assert.equal(api.setPreference('dark'), true)
+    assert(!e.writes[0].includes('Domain='))
+    assert(e.writes[0].includes('Secure'))
+    assert.equal(e.listeners.size, 1)
   })
 }
 
